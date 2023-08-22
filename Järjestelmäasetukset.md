@@ -87,6 +87,7 @@ Seuraavat järjestelmäasetukset ovat poistuneet:
 * AutomaticWrongTransfer (replaced by AutomaticConfirmTransfer)
 * GDPR_Policy (replaced by PrivacyPolicyConsent)
 * ManInvInNoissuesCharge
+  * Korvattu Maksutyypeissä Included in NoissueCharge-valinnalla
 * RentalsInNoissuesCharge
 
 ### 23.05.02
