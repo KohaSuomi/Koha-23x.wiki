@@ -1,13 +1,42 @@
 ## Uudet järjestelmäasetukset
 
 23.05
-* ActionLogsTraceDepth
-* AuthorityXSLTOpacDetailsDisplay
-* AutomaticConfirmTransfer
-* CatalogConcerns
-* CatalogerEmails
-* ContentWarningField
-* EmailFieldPrecedence
+
+### ActionLogsTraceDepth
+
+Asetuksella saa tallennettua action_logs-tauluun uuteen trace-sarakkeeseen tarkemmin tiedon, missä päin Kohaa toiminto on tehty.
+
+action_id | timestamp | user | module | action | object | info | interface | script | trace
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- 
+34 | 2023-08-22 10:01:04 | 51 | CIRCULATION | RETURN | 19 | 193 | intranet |   | [{"line":2476,"package":"C4::Circulation","subroutine":"C4::Log::logaction","filename":"/kohadevbox/koha/C4/Circulation.pm"},{"package":"CGI::Compile::ROOT::kohadevbox_koha_circ_returns_2epl","line":359,"subroutine":"C4::Circulation::AddReturn","filename":"/kohadevbox/koha/circ/returns.pl"},{"filename":"/kohadevbox/koha/circ/returns.pl","subroutine":"(eval)","package":"CGI::Compile::ROOT::kohadevbox_koha_circ_returns_2epl","line":2}]
+35 | 2023-08-22 10:01:44 | 51 | CIRCULATION | ISSUE | 19 | 193 | intranet |   | [{"subroutine":"C4::Log::logaction","filename":"/kohadevbox/koha/C4/Circulation.pm","line":1806,"package":"C4::Circulation"},{"subroutine":"C4::Circulation::AddIssue","filename":"/kohadevbox/koha/circ/circulation.pl","package":"CGI::Compile::ROOT::kohadevbox_koha_circ_circulation_2epl","line":402},{"package":"CGI::Compile::ROOT::kohadevbox_koha_circ_circulation_2epl","line":2,"filename":"/kohadevbox/koha/circ/circulation.pl","subroutine":"(eval)"}]
+
+Asetukseen asetetaan numero sen mukaan, kuinka "syvälle" halutaan seurata. Esimerkissä taso on 3.
+
+### AuthorityXSLTOpacDetailsDisplay
+
+Asetuksella voi määrittää, käytetäänkö OPACissa auktoriteettien näyttämisessä XSLT:tä ja mistä määritykset haetaan.
+
+### AutomaticConfirmTransfer
+
+Korvaa AutomaticWrongTransfer-järjestelmäasetuksen.
+
+### CatalogConcerns
+
+Asetuksella saa päälle "Kuvailutietueiden virheet" -toiminnon, jolla virkailijat (ja asiakkaat opacissa) voivat ilmoittaa kuvailutietuissa olevista virheistä. Kun asetus on päällä, tulee etusivulle uusi osio, jossa ilmoituksia voi hallita.
+
+### CatalogerEmails
+
+Asetukseen määritetään, mihin sähköpostiosoitteeseen lähetetään ilmoitus kuvailutietueiden virheilmoituksista ja niiden muutoksista.
+
+### ContentWarningField
+
+Asetuksessa voi määrittää, mihin MARC-kenttään voi tallentaa sisältövaroituksia (content warning).
+
+### EmailFieldPrecedence
+
+Asetuksella voi määrittää, mitä kenttiä katsotaan ja missä järjestyksessä, kun [EmailFieldPrimary](https://koha-community.org/manual/23.05/en/html/patronspreferences.html#emailfieldprimary-label)-asetuksessa (tällä hetkellä asetuksen nimi on AutoEmailPrimaryAddress) on valittuna "ensimmäistä kelvollista".
+
 * EmailFieldPrimary
 * HoldsQueuePrioritizeBranch
 * LinkerConsiderThesaurus
