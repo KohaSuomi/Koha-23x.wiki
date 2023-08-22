@@ -61,7 +61,12 @@ Asetuksella voidaan laittaa päälle OPACissa toiminto, joka laskee asiakkaan "s
 
 Asetuksella voi määrittää, pitääkö asiakkaan hyväksyä yksityisyyskäytäntö OPACiin kirjautuessa. Asetus voi olla "pakottava", "salliva" tai pois päältä. Jos päällä on pakottava, asiakkaan on pakollista hyväksyä yksityisyyskäytäntö, jotta voi käyttää OPACia. Jos se on salliva, pääsee kirjautumaan ilman hyväksyntää.
 
-* StripWhitespaceChars
+### StripWhitespaceChars
+
+Asetuksella voi määrittää poistetaanko kuvailutietueen MARC-kentistä ylimääräiset välilyönnit, tabulaattorit, rivivaihdot ja enterit. Asetus ei vaikuta kiinteämittaisiin kenttiin.
+
+[StripWhitespaceChars](https://koha-community.org/manual/23.05/en/html/catalogingpreferences.html#stripwhitespacechars)
+
 * UpdateNotForLoanStatusOnCheckout
 
 23.05.02
