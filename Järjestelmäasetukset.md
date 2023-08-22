@@ -90,6 +90,6 @@ Seuraavat järjestelmäasetukset ovat poistuneet:
   * Korvattu Maksutyypeissä Included in NoissueCharge-valinnalla
 * RentalsInNoissuesCharge
 
-### 23.05.02
+### Versio 23.05.02
 
 * AllowOfflineCirculation
