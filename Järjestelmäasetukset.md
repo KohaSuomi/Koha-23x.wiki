@@ -37,12 +37,30 @@ Asetuksessa voi määrittää, mihin MARC-kenttään voi tallentaa sisältövaro
 
 Asetuksella voi määrittää, mitä kenttiä katsotaan ja missä järjestyksessä, kun [EmailFieldPrimary](https://koha-community.org/manual/23.05/en/html/patronspreferences.html#emailfieldprimary-label)-asetuksessa (tällä hetkellä asetuksen nimi on AutoEmailPrimaryAddress) on valittuna "ensimmäistä kelvollista".
 
-* EmailFieldPrimary
-* HoldsQueuePrioritizeBranch
-* LinkerConsiderThesaurus
-* OpacCatalogConcerns
-* OPACShowSavings
-* PrivacyPolicyConsent
+### EmailFieldPrimary
+
+Korvaa AutoEmailPrimaryAddress-järjestelmäasetuksen.
+
+### HoldsQueuePrioritizeBranch
+
+Asetuksella voi määrittää priorisoidaanko varausjonon täyttyminen, kun asiakkaan kotikirjasto vastaa joko niteen kotikirjastoa/sijaintikirjastoa.
+
+### LinkerConsiderThesaurus
+
+Asetuksella määritetään, verrataanko 6xx-kenttien arvoja auktoriteetti-thesaurukseen. Niitä voi olla useampi.
+
+### OpacCatalogConcerns
+
+Asetuksella määritetään, voiko OPACin käyttäjät tehdä ilmoituksia kuvailutietueiden virheistä.
+
+### OPACShowSavings
+
+Asetuksella voidaan laittaa päälle OPACissa toiminto, joka laskee asiakkaan "säästämän" summan, kun hän lainannut teokset ostamisen sijaan. Summa lasketaan käyttäen niteiden korvaushintaa.
+
+### PrivacyPolicyConsent
+
+Asetuksella voi määrittää, pitääkö asiakkaan hyväksyä yksityisyyskäytäntö OPACiin kirjautuessa. Asetus voi olla "pakottava", "salliva" tai pois päältä. Jos päällä on pakottava, asiakkaan on pakollista hyväksyä yksityisyyskäytäntö, jotta voi käyttää OPACia. Jos se on salliva, pääsee kirjautumaan ilman hyväksyntää.
+
 * StripWhitespaceChars
 * UpdateNotForLoanStatusOnCheckout
 
