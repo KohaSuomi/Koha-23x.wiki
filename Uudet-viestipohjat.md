@@ -66,7 +66,64 @@ Please note that the attached file is a MARC bibliographic records file which ca
 <hr></li>[% END %]</ol>
 ```
 
-* TICKET_ACKNOWLEDGE
-* TICKET_NOTIFY
-* TICKET_RESOLVE
-* TICKET_UPDATE
+## TICKET_ACKNOWLEDGE
+
+Viestipohja liittyy uuteen Kuvailutietojen virheet -toimintoon. Tämä viesti lähtee virheilmoituksen tehneelle.
+
+```
+[%- PROCESS 'html_helpers.inc' -%]
+Dear [%- INCLUDE 'patron-title.inc' patron => ticket.reporter -%],<br>
+<br>
+Thank you for your report concerning [%- INCLUDE 'biblio-title.inc' biblio=ticket.biblio link = 0 -%].<br>
+<br>
+You reported: <br>
+[%- ticket.body -%]<br>
+<br>
+Thank you
+```
+## TICKET_NOTIFY
+
+Viestipohja liittyy uuteen Kuvailutietojen virheet -toimintoon. Tämä viesti lähtee CatalogerEmails-järjestelmäasetuksessa määritettyyn osoitteeseen, kun tehdään uusi virheilmoitus.
+
+```
+[%- PROCESS 'html_helpers.inc' -%]
+[%- USE Koha -%]
+Dear cataloger,<br>
+[%- INCLUDE 'patron-title.inc' patron => ticket.reporter -%] reported the following concern with <a href='[%- Koha.Preference('staffClientBaseURL') -%]/cgi-bin/koha/catalogue/detail.pl?biblionumber=[% ticket.biblio.biblionumber %]' >[%- INCLUDE 'biblio-title.inc' biblio=ticket.biblio link = 0 -%]</a><br>
+<br>
+[%- ticket.body -%]<br>
+<br>
+You can mark this concern as resolved from the <a href='[%- Koha.Preference('staffClientBaseURL') -%]/cgi-bin/koha/cataloguing/concerns.pl'>concern management page</a>.
+```
+
+## TICKET_RESOLVE
+
+Viestipohja liittyy uuteen Kuvailutietojen virheet -toimintoon. Tämä viesti lähtee virheilmoituksen tekijälle, kun ongelma ratkaistaan.
+
+```
+[%- PROCESS 'html_helpers.inc' -%]
+Dear [%- INCLUDE 'patron-title.inc' patron => ticket_update.ticket.reporter -%],<br>
+<br>
+The library has now marked your concern with [%- INCLUDE 'biblio-title.inc' biblio=ticket_update.ticket.biblio link = 0 -%] as resolved.<br>
+<br>
+The following comment was left: <br>
+[%- ticket_update.message -%]<br>
+<br>
+Thank you
+```
+
+## TICKET_UPDATE
+
+Viestipohja liittyy uuteen Kuvailutietojen virheet -toimintoon. Tämä viesti lähtee virheilmoituksen tekijälle, kun virheilmoitukseen lisätään kommentti.
+
+```
+[%- PROCESS 'html_helpers.inc' -%]
+Dear [%- INCLUDE 'patron-title.inc' patron => ticket_update.ticket.reporter -%],<br>
+<br>
+The library has added an update to the concern you reported against [%- INCLUDE 'biblio-title.inc' biblio=ticket_update.ticket.biblio link = 0 -%].<br>
+<br>
+The following comment was left: <br>
+[%- ticket_update.message -%]<br>
+<br>
+Thank you
+```
