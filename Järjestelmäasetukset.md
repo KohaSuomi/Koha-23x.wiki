@@ -1,6 +1,6 @@
-## Uudet järjestelmäasetukset
+# Uudet järjestelmäasetukset
 
-23.05
+## Versio 23.05
 
 ### ActionLogsTraceDepth
 
@@ -63,23 +63,32 @@ Asetuksella voi määrittää, pitääkö asiakkaan hyväksyä yksityisyyskäyt�
 
 ### StripWhitespaceChars
 
-Asetuksella voi määrittää poistetaanko kuvailutietueen MARC-kentistä ylimääräiset välilyönnit, tabulaattorit, rivivaihdot ja enterit. Asetus ei vaikuta kiinteämittaisiin kenttiin.
+Asetuksella voi määrittää poistetaanko kuvailutietueen MARC-kentistä ylimääräiset välilyönnit, sarkaimet ja rivivaihdot. Asetus ei vaikuta kiinteämittaisiin kenttiin.
 
 [StripWhitespaceChars](https://koha-community.org/manual/23.05/en/html/catalogingpreferences.html#stripwhitespacechars)
 
-* UpdateNotForLoanStatusOnCheckout
+### UpdateNotForLoanStatusOnCheckout
 
-23.05.02
-* DefaultPatronSearchMethod
+Meille vanha asetus, jolla voi määrittää, mitä tapahtuu niteiden notforloan-tilalle lainaamisen yhteydessä.
+
+## Versio 23.05.02
+
+### DefaultPatronSearchMethod
+
+Asetuksella määritetään, käytetäänkö asiakashaussa Alkaa- vai Sisältyy-hakua.
 
 ## Poistuneet järjestelmäasetukset
 
-23.05
+Seuraavat järjestelmäasetukset ovat poistuneet:
+
+### Versio 23.05
+
 * AutoEmailPrimaryAddress (replaced by EmailFieldPrimary)
 * AutomaticWrongTransfer (replaced by AutomaticConfirmTransfer)
 * GDPR_Policy (replaced by PrivacyPolicyConsent)
 * ManInvInNoissuesCharge
 * RentalsInNoissuesCharge
 
-23.05.02
+### 23.05.02
+
 * AllowOfflineCirculation
