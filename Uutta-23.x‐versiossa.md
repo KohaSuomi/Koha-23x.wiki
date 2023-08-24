@@ -114,3 +114,79 @@ Asiakkaiden hakusivulle lisätty mahdollisuus viedä asiakkaita erämuokkaukseen
 #### Asiakkaan infoboksiin lisätty categorycodelle oma tunniste
 
 Asiakkaan infoboksiin lisätty categorycodelle oma tunniste/luokka, jolloin sen saa halutessaan helpommin piilotettua esim. css:llä.
+
+### Raportit
+
+#### Tallennettujen raporttien muokkaussivulle "Tallenna ja aja" -nappula
+
+Tallennettujen raporttien muokkaussivulle on lisätty Tallenna-napin viereen _Tallenna ja aja_ -nappula.
+
+#### statistics-tauluun uusi sarake "interface"
+
+statistics-tauluun on lisätty uusi sarake nimeltään _interface_, johon tallennetaan, missä liittymässä (virkailija, opac..) tapahtuma on tehty.
+
+#### action_logs-tauluun lisätty trace-sarake
+
+action_logs-tauluun on lisätty uusi sarake _trace_, johon voidaan tallentaa tarkemmin, missäpäin Kohaa kyseinen tapahtuma on tarkemmin ottaen tapahtunut. ActionLogsTraceDepth-järjestelmäasetukseen pitää määrittää lokituksen "syvyys" numerolla, eli esim. 3.
+
+
+#### Tallennettujen raporttien muokkaukseen/lisäkseen lisätty täydennys
+
+Tallennettujen raporttien muokkaukseen/lisäykseen on lisätty toiminto, joka täydentää/ehdottaa taulujen ja sarakkeiden nimiä sekä SQL-käskyjä (WHERE, FROM).
+
+### SIP2
+
+#### Maksut voidaan näyttää SIP-lainauksessa/palautuksessa
+
+#### Näytetään vanhentuneen asiakkaan tietojen vanhentumispäivä
+
+#### Tuki asiakkaan statukselle "liian monta kadonnutta nidettä"
+
+### Tiedonhaku
+
+#### Tietueen tiedot indeksissä näkyville
+
+Elasticsearchiin lisätty ominaisuus, että käyttäjä voi katsoa tietueen indeksiin tallennetut tiedot.
+
+#### Järjestäminen nimekkeen mukaan vain kentän 245 mukaan
+
+This changes the behavour of title search and sorting (Title (A-Z)) in the OPAC and staff interface when using Elasticsearch or Open Search. The title search now only uses 245 (for MARC 21) and 200 (for UNIMARC). Previously other title fields may have affected the search order, for example 240$a in MARC21.
+
+To make this change for existing installations, reset the search engine mappings (Administration > Catalog > Search engine configuration (Elasticsearch) > Reset mappings (scroll down to the bottom of the page)) and rebuild the search index (koha-elasticsearch –rebuild -d -b -a ). If you have customized the search engine configuration, remember to record or back these up BEFORE resetting the mappings.
+
+### Kausijulkaisut
+
+#### Uudet kausijulkaisutilat "sidottavana", "sidottu" ja "lainattavana"
+
+
+### Virkailijaliittymä
+
+#### Uusi käyttäjäoikeus kirjautumiskirjaston vaihtamiseen
+
+This enhancement adds a new loggedinlibrary permission to allow or prevent staff members to set the library where they log in.
+
+#### Taustatöihin indeksointeihin näkyviin tietuenumerot
+
+#### Kuvailupohjan nimi näkyviin Perustiedot-näytölle
+
+With this patch the MARC framework shows at the end of the bibliographic description on the catalog detail page in the staff interface.
+
+### Työkalut
+
+#### Näkyvämpi korostus tietueisiin, joita ei voi erämuokata/poistaa
+
+This enhancement more clearly emphasises records that cannot be modified or deleted in the ‘Batch record deletion’, ‘Batch item modification’, and ‘Batch item deletion’ tools. Rows are now highlighted in yellow, with a red ‘X’ in the first column (hovering over the red ‘X’ shows the reason it cannot be modified or deleted).
+
+#### Niteiden muokkaukseen eräajona mahdollisuus merkitä niteet palautetuksi
+
+#### Sivut-toiminnosta pois "Näyttöjärjestys"-vaihtoehto turhana
+
+#### Tietueiden erämuokkaukseen linkki MARC-muokkauspohjiin
+
+#### Niteiden erämuokkauksen tulostaulukko vietäväksi
+
+https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32970
+
+
+
+
