@@ -190,3 +190,9 @@ https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32970
 
 
 
+### Bugikorjauksia
+
+#### Poistetun tietueen tiedot säilytetään tilauksen tiedoissa
+
+Tilaus-tauluun on lisätty uusi sarake deleted_biblionumber, johon säilötään tietueen biblionumber, jos tilaukseen liittyvä tietue poistetaan. Tämä yksinään ei vielä auta siihen, että poistetun tietueen nimekettä ei näy tilauskorissa. Siitä on erillinen bugiraportti.
+
