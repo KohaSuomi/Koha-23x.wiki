@@ -11,13 +11,13 @@ Poimintoja release noteseista
 #### Usean tilauksen vastaanotto samalla kertaa
 
 
-    This development changes the order receive page so multiple orders can be selected and processed at once.
+This development changes the order receive page so multiple orders can be selected and processed at once.
 
-    Selected orders can be browsed using the added ‘Next order’ and ‘Previous order’ buttons.
+Selected orders can be browsed using the added ‘Next order’ and ‘Previous order’ buttons.
 
-    After editing each order, without reloading the page or having to search for them again, a convenient ‘Confirm’ button allows us to receive all orders at once.
+After editing each order, without reloading the page or having to search for them again, a convenient ‘Confirm’ button allows us to receive all orders at once.
 
-    This opens the door for new enhancements like adding default actions on all selected orders, etc.
+This opens the door for new enhancements like adding default actions on all selected orders, etc.
 
 #### Lisäkentät tilauksiin
 
