@@ -196,3 +196,10 @@ https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32970
 
 Tilaus-tauluun on lisätty uusi sarake deleted_biblionumber, johon säilötään tietueen biblionumber, jos tilaukseen liittyvä tietue poistetaan. Tämä yksinään ei vielä auta siihen, että poistetun tietueen nimekettä ei näy tilauskorissa. Siitä on erillinen bugiraportti.
 
+#### Tilauksia tilin mukaan -raportin päivämäärät
+
+Tilauksia tilin mukaan -raportin päivämäärät näkyvät tällä hetkellä iso-muodossa (vvvv-kk-pp), se on korjattu näkymään päivämäärämuotovalinnan mukaiseksi.
+
+#### Asiakastyyppien ylläpidosta puuttuu Sarakkeet-valikosta sarakkeita
+
+Asiakastyyppien ylläpidosta puuttuu Sarakkeet-valikosta sarakkeita. 
