@@ -81,3 +81,51 @@ body#pat_memberentrygen.pat textarea#patron_attr_3 { pointer-events: none; }
 body#pat_memberentrygen.pat fieldset#non_patron_guarantor.rows { display:none; }
 ```
 
+```
+/* Säädä Lisää viesti -popupissa valikon leveys kapeammaksi lainaus- ja tiedot-näytöillä */
+body#pat_moremember.pat.modal-open select#select_patron_messages { width: 556px; }
+body#circ_circulation.circ.modal-open select#select_patron_messages { width: 556px; }
+```
+
+```
+/* Piilota ennakkoilmoituksen valinnasta 0 päivän keston. Käy lisäksi valitsemassa asiakastyyppien ylläpidossa asiakastyyppien viestiasetuksiin jotain muuta kuin 0 oletukseksi. Valinta tehtävä kaikille asiakastyypeille erikseen. */
+body#pat_memberentrygen.pat fieldset#memberentry_messaging_prefs.rows option[value='0'] { display:none; }
+```
+
+```
+/* Piilota alennus, peruuta veloitus, luo hyvitys ja mitätöi maksutapahtuma -napit asiakkaan tilitapahtumat sivulta */
+body#pat_borraccount button.discount-action { display: none; }
+body#pat_borraccount button.cancel-action { display: none; }
+body#pat_borraccount button.refund-action { display: none; }
+body#pat_borraccount a.void-action { display: none; }
+```
+
+```
+/* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
+body#pat_memberentrygen.pat #memberentry_userid {display:none}
+```
+
+```
+/*Käyttäjänimi-kentän piilotus salasananvaihto-sivulla*/
+/* /cgi-bin/koha/members/member-password.pl?member=?????? */
+/* Toimii 9.2.2023 */
+form[action="/cgi-bin/koha/members/member-password.pl"] ol li:nth-child(1) {
+  display: none;
+}
+```
+
+```
+/* Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta */
+body#pat_memberentrygen.pat select#primary_contact_method.noEnterSubmit { display: none; }
+body#pat_memberentrygen.pat label[for="primary_contact_method"] { display: none; }
+```
+
+```
+/* Noutomuistutuksen piilotus asiakkaan muokkauksesta */
+body#pat_memberentrygen #memberentry_messaging_prefs table tbody tr:last-child { display:none; }
+```
+
+```
+/* Noutomuistutuksen piilotus tiedot-sivulta */
+body#pat_moremember #patron-messaging-prefs table tbody tr:last-child { display:none; }
+```
