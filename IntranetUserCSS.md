@@ -71,3 +71,13 @@ fieldset#memberentry_contact.rows div.hint { display: none; }
 body#pat_moremember a[href*="&step="] { display: none; }
 ```
 
+```
+/* Kirjoitussuojaa sotu-avain kenttä asiakkaan muokkauksessa. Vaihda patron_attr-kohtaan sopiva numero kimpan mukaan. */
+body#pat_memberentrygen.pat textarea#patron_attr_3 { pointer-events: none; }
+```
+
+```
+/* Piilota Ei asiakas -takaaja -kohta asiakkaan muokkauksesta */
+body#pat_memberentrygen.pat fieldset#non_patron_guarantor.rows { display:none; }
+```
+
