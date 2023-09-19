@@ -28,3 +28,46 @@
 /* Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto */ 
 #printsummary {display: none}
 ```
+
+```
+/* Piilota Tarkasta edelliset lainat -kohta asiakkaan muokkauksesta */
+body#pat_memberentrygen.pat label[for="checkprevcheckout"] { display:none; }
+body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
+```
+
+```
+/* Piilota asiakkaan tiedot -sivulta "Tarkasta edelliset lainat" -kohta */
+body#pat_moremember.pat li#patron-checkprev { display: none; }
+```
+
+```
+/* Piilota Luo hyvitys -välilehti asiakkaan maksuista */
+li.manualcredit { display: none; }
+body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
+  display: none;}
+```
+
+```
+/* Piilota asiakkaan muokkauksessa Yhteystiedot-boksista vihjeet näkyvistä */ 
+fieldset#memberentry_contact.rows div.hint { display: none; }
+```
+
+```
+/* Asiakkaan tiedot -sivulla lainat-taulu */
+/* Piilota Poista myöhästymismaksut palautettaessa -täppä */
+#pat_moremember #issues-table label[for="exemptfine"] { display:none; }
+#pat_moremember #issues-table input#exemptfine { display:none; }
+```
+
+```
+/* Lainaus-sivulla Asiakkaan lainat-taulu */
+/* Piilota Poista myöhästymismaksut palautettaessa -täppä */
+#circ_circulation #issues-table label[for="exemptfine"] { display:none; }
+#circ_circulation #issues-table input#exemptfine { display:none; }
+```
+
+```
+/* Piilota asiakkaan tiedot -näytöltä osioiden muokkaa-napit. Jatkossa muokkaus onnistuu vain yläreunan Muokkaa-napista */
+body#pat_moremember a[href*="&step="] { display: none; }
+```
+
