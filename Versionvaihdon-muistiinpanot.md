@@ -1,3 +1,8 @@
+# Ratkaistavat ongelmat
+
+* .po-filut pois Koha-hakemiston alta
+* kuinka saadaan sassista konvertoidut css-filut mukaan?
+
 # Tietokantamuutokset
 
 Tehdään seuraavat muutokset:
