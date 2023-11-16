@@ -113,31 +113,47 @@ Sarakkeen voi piilottaa Ylläpito -> Taulujen asetukset -> Asiakkaat -> Sivu: ma
 
 #### Korin ja listan sähköpostiviesti muokattavaksi
 
-This patch creates notices using Template Toolkit syntax for sending emails containing cart (named CART) and list (named LIST) contents. This provides libraries more flexibility around what the emails contain and means they can be more translatable.
+Korin ja listan sähköpostiviesti on muutettu muokattavaksi käyttäen Template Toolkit syntaksia. Viestipohjien nimet ovat CART ja LIST. Tämä antaa mahdollisuuden paremmin muokata sähköpostin sisältöä ja tehdä niistä erilaisia käännöksiä.
 
 #### MEMBERSHIP_EXPIRY-viesti myös tekstiviestinä
 
-Send MEMBERSHIP_EXPIRY notice by SMS
+MEMBERSHIP_EXPIRY-viestit voi lähettää nyt myös tekstiviestinä.
 
 ### Asiakkaat
 
 #### Lisää viesti -viestit muokattavaksi jälkikäteen
 
-Lisää viesti -viestit muokattavaksi jälkikäteen.
+Lisää viesti -viestit on muutettu jälkikäteen muokattavaksi. Viestin vieressä on Muokkaa-nappi, josta avautuu sama ikkuna kuin viestiä lisätessä.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/47ba8413-9af3-4e08-b984-436ce6468d05)
+
 
 #### Asiakkaiden hakusivulle mahdollisuus erämuokkaukseen
 
-Asiakkaiden hakusivulle lisätty mahdollisuus viedä asiakkaita erämuokkaukseen.
+Asiakkaiden hakusivulle on lisätty mahdollisuus viedä asiakkaita erämuokkaukseen.
 
-#### Asiakkaan infoboksiin lisätty categorycodelle oma tunniste
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/dd623050-4342-495b-a56e-5462d1d8fbd3)
 
-Asiakkaan infoboksiin lisätty categorycodelle oma tunniste/luokka, jolloin sen saa halutessaan helpommin piilotettua esim. css:llä.
+
+#### Asiakkaan infoboksiin lisätty categorycodelle/asiakastyypille oma tunniste
+
+Asiakkaan infoboksiin lisätty categorycodelle eli asiakastyypille oma tunniste/luokka, jolloin sen saa halutessaan helpommin piilotettua esim. css:llä.
 
 ### Raportit
 
 #### Tallennettujen raporttien muokkaussivulle "Tallenna ja aja" -nappula
 
-Tallennettujen raporttien muokkaussivulle on lisätty Tallenna-napin viereen _Tallenna ja aja_ -nappula.
+Tallennettujen raporttien muokkaussivulle on lisätty Tallenna-napin viereen _Tallenna ja aja_ -nappula. Nappi tulee näkyviin vasta ensimmäisen tallennuksen jälkeen.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/9423036d-1da2-48d6-9d86-3cbb51a6aead)
+
+#### Tallennettujen raporttien muokkaukseen/lisäkseen lisätty täydennys-toiminto
+
+Tallennettujen raporttien muokkaukseen/lisäykseen on lisätty toiminto, joka täydentää/ehdottaa taulujen ja sarakkeiden nimiä sekä SQL-käskyjä (WHERE, FROM). Sarakkeita ehdotetaan, jos ensin kirjoitetaan taulun nimi, esim. borrowers.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/9c52a14e-68ba-49f7-8515-dae9f21fcfba)
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/fa34328c-fc02-4ba5-ac7d-82047edfbca5)
 
 #### statistics-tauluun uusi sarake "interface"
 
@@ -148,9 +164,7 @@ statistics-tauluun on lisätty uusi sarake nimeltään _interface_, johon tallen
 action_logs-tauluun on lisätty uusi sarake _trace_, johon voidaan tallentaa tarkemmin, missäpäin Kohaa kyseinen tapahtuma on tarkemmin ottaen tapahtunut. ActionLogsTraceDepth-järjestelmäasetukseen pitää määrittää lokituksen "syvyys" numerolla, eli esim. 3.
 
 
-#### Tallennettujen raporttien muokkaukseen/lisäkseen lisätty täydennys
 
-Tallennettujen raporttien muokkaukseen/lisäykseen on lisätty toiminto, joka täydentää/ehdottaa taulujen ja sarakkeiden nimiä sekä SQL-käskyjä (WHERE, FROM).
 
 ### SIP2
 
