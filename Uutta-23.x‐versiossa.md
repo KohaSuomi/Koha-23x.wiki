@@ -96,17 +96,18 @@ Tähän liittyen on poistettu kolme järjestelmäastusta: ManInvInNoissuesCharge
 
 #### Maksuissa Tapahtumat-välilehdelle näkyviin signum (luokka)
 
-This enhancement adds the item call number to the ‘transactions’ and ‘make a payment’ tabs in the patron’s account, if the charge is linked to a particular item.
+Asiakkaan maksuihin on lisätty luokka/signum-sarake Tapahtumat- ja Maksa maksuja -välilehdille, jos maksuun liittyy jokin tietty nide.
 
-If needed, it is possible to hide this column by going to Administration > Table settings > Patrons > Page: fines >
-Table id: account-fines or Administration > Table settings > Patrons > Page: pay > Table id: pay-fines-table.
+Tapahtumat-välilehti
 
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/b46ca954-06e5-4ff7-aeec-8485483f6899)
 
-### Varaukset
+Maksa maksuja -välilehti
 
-#### Kokoelmakoodi holds to pull -raportille
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/139beda1-7b3b-4e39-989d-c3c398fde0c1)
 
-This enhancement removes an inconsistency in the holds to pull display by adding collection code to the displayed columns.
+Sarakkeen voi piilottaa Ylläpito -> Taulujen asetukset -> Asiakkaat -> Sivu: maksut -> taulun id: account-fines tai Ylläpito -> Taulujen asetukset -> Asiakkaat -> Sivu: maksa -> taulun id: pay-fines-table
+
 
 ### Viestit
 
