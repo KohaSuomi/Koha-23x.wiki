@@ -73,23 +73,26 @@ Niteen datelastseen-arvo on muutettu pelkästä päivämäärästä sisältämä
 
 ### Lainaus ja palautus
 
-#### Uusinnan tyyppi talteen (automaattinen/manuaalinen)
-
-This ensures that the type of a renewal, automatic or manual, is stored in the new column renewal_type of the checkout_renewals table.
-
 #### Rajoitteisiin näkymään lisäämispäivä
 
 Asiakkaan tiedoissa Huomio-laatikossa näkyy asiakkaan rajoitteen lisäyspäivä:
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/1108e73f-0fb2-4778-b041-21df6d377d5a)
 
-#### Sähköpostikuitin uudelleenlähetys
+#### Sähköpostimaksukuitin uudelleenlähetys
 
-[31448](http://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31448) Add option to re-send email receipt when UseEmailReceipts is enabled
+Jos käytössä on UseEmailReceipts-järjestelmäasetus eli lähetetäänkö asiakkaalle viesti maksetuista ja poistetuista maksuista, voi nyt lähettää sähköpostiviestin uudelleen asiakkaalle Maksut-osiossa Tapahtumat-välilehdeltä maksusuorituksen/poiston riviltä. Siellä on nappi _Receipt_, josta voi valita tulostetaanko se vai lähetetäänkö sähköpostina.
 
-#### Maksutyyppien määrittelyyn valinta, lasketaanko se mukaan noissuecharge-rajaan
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/c1ea397f-1c85-40c8-92fd-90c59e5be070)
 
-This enhancement allows a user to select which debit types should be included in deciding whether a patron should be restricted from checkouts (noissuescharge system preference). Three existing system preferences have been deleted (ManInvInNoissuesCharge, RentalsInNoissuesCharge, HoldsInNoissuesCharge) and the management of the debit types now sits in the Debit Types area of system preferences. The user can edit each debit type and select whether it should be included in the noissuescharge calculation, giving users much more flexibility over restrictions.
+#### Maksutyyppien määrittelyyn tyyppikohtainen valinta, lasketaanko se mukaan noissuecharge-rajaan
+
+Maksutyyppeihin pystyy valitsemaan tyyppikohtaisesti, lasketaanko se mukaan noissuecharge-järjestelmäasetukseen määritettyyn rajaan eli käytännössä julkisoikeudellisiin maksuihin.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/df424a84-a7f1-4f30-846a-bceea648e7d5)
+
+
+Tähän liittyen on poistettu kolme järjestelmäastusta: ManInvInNoissuesCharge, RentalsInNoissuesCharge, HoldsInNoissuesCharge
 
 #### Maksuissa Tapahtumat-välilehdelle näkyviin signum (luokka)
 
