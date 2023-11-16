@@ -12,6 +12,18 @@ Poimintoja release noteseista
 
 Hankinnassa pystyy tilausten vastaanotossa ottamaan käsittelyyn kerralla useamman valitun tilauksen. Valittuja tilauksia voi selailla _Seuraava tilaus_ ja _Edellinen tilaus_ -napeilla. Kun kaikki tilaukset on käsitelty ilman että sivua pitää päivitellä tai tehdä uusia hakuja, voi ne kaikki ottaa kerralla vastaan "Vahvista"-napilla.
 
+Ensin valitaan vastaanotettavat tilaukset ja laitetaan niiden kohdalle raksi. Sitten klikataan "Receive selected"
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/6d9666bb-38b6-4ec0-b0e9-73be3c3e2156)
+
+Aukeaa yhteenvetosivu valituista tilauksista. Edit-napista pääsee vastaanottamaan kyseisen rivin tilausta.
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/f280867b-c4d1-4540-a11e-88f238a4a12d)
+
+Tilaukset avautuu poppariin, jossa voi tehdä vastaanoton kaikille valituille siirtymällä aina seuraavaan tilaukseen Next order -napista. Kun kaikki tilaukset on käyty läpi (valittu kuinka monta otetaan vastaan ja tarkistettu hinnat yms.), voi kaikki muutokset/valinnat tallentaa Save changes -napista.
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/d4177fd5-7655-4c3e-8a77-7148bb9324a9)
+
+Palataan takaisin yhteenvetosivulle, jossa näkyy nyt, mitä ja kuinka monta mitäkin ollaan ottamassa vastaan. Vastaanotto vahvistetaan Confirm-napilla, jonka jälkeen palataan tilauskoriin.
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/0423204e-140e-4e6e-95c8-606b3b6c2928)
+
 
 
 #### Lisäkentät tilauksiin
@@ -42,6 +54,7 @@ Toimittajatietoon voi lisätä linkin esim. toimittajan verkkokauppaan. Tietoihi
 ContentWarningField-järjestelmäasetuksella voidaan määrittää tietty marc-kenttä sisältämään "Sisältövaroituksen". Suositeltava kenttä on 59X. Kun kenttään kirjoittaa tietoja, näytetään se sekä tietueen perustiedot-näytöllä että hakutulosnäytöllä otsikolla "Sisältövaroitus".
 
 Tässä on kirjoitettu varoitus 590a-kenttään.
+
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/5ce5cf83-5035-4a1c-badd-cb0cb255e425)
 
 #### Hakukenttä tietueen kuvailusivulle
