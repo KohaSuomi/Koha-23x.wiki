@@ -59,20 +59,17 @@ Tässä on kirjoitettu varoitus 590a-kenttään.
 
 #### Hakukenttä tietueen kuvailusivulle
 
-This adds the search header to the cataloging editor page. With the recent staff interface redesign, this takes up very little space.
+Tietueen muokkaukseen on lisätty sama hakukenttä kuin mitä muillakin sivuilla on.
 
-#### Välilyöntien, rivinvaihtojen ja sarkaimien automaattinen poisto
+#### Välilyöntien, rivinvaihtojen ja sarkaimien automaattinen poisto kuvailutietueesta
 
-This adds a new system preference StripWhitespaceChars which, when enabled, will strip leading and trailing whitespace characters from all fields when cataloguing both bibliographic records and authority records. Whitespace characters that will be stripped are:
-
-        spaces
-        newlines
-        carriage returns
-        tabs
+StripWhitespaceChars-järjestelmäasetuksella voidaan laittaa päälle toiminto, joka automaattisesti poistaa kuvailutietueesta välilyönnit, rivinvaihdot ja sarkaimet kentän lopusta.
 
 #### datelastseen-arvoon mukaan kellonaika
 
-This moves the last seen date in items.datelastseen from a date to a datetime, meaning that now not only the date, but also the time will be recorded.
+Niteen datelastseen-arvo on muutettu pelkästä päivämäärästä sisältämään myös kellonajan.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/e3222e24-4b5c-4c75-bf82-6ca7eb8c0a42)
 
 ### Lainaus ja palautus
 
@@ -82,7 +79,9 @@ This ensures that the type of a renewal, automatic or manual, is stored in the n
 
 #### Rajoitteisiin näkymään lisäämispäivä
 
-This enhancement adds the date a restriction was added to patron restriction messages, for example: “Restricted since 31/12/2022: Patron’s account is restricted until 31/12/2022 with the explanation:…”.
+Asiakkaan tiedoissa Huomio-laatikossa näkyy asiakkaan rajoitteen lisäyspäivä:
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/1108e73f-0fb2-4778-b041-21df6d377d5a)
 
 #### Sähköpostikuitin uudelleenlähetys
 
