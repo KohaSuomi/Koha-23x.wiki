@@ -214,19 +214,29 @@ Kausijulkaisujen vastaanottoon on lisätty kolme uutta tilaa "sidottavana", "sid
 
 #### Uusi käyttäjäoikeus kirjautumiskirjaston vaihtamiseen
 
-This enhancement adds a new loggedinlibrary permission to allow or prevent staff members to set the library where they log in.
+Käyttäjäoikeuksiin on lisätty uusi oikeus loggedinlibrary, jolla voidaan määrittää, saako virkailija vaihtaa kirjautumiskirjastonsa.
+
+Tarkistettava konversiossa, tuleeko tähän valinta oletuksena vai ei.
 
 #### Taustatöihin indeksointeihin näkyviin tietuenumerot
 
+Taustatöissä Elasticsearchin uudelleenindeksoinnissa raportti-osioon tulee jatkossa tietueen numero, jota indeksointi koskee.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/f53b66ce-8254-4643-ae6e-fc2f04f1d9ae)
+
 #### Kuvailupohjan nimi näkyviin Perustiedot-näytölle
 
-With this patch the MARC framework shows at the end of the bibliographic description on the catalog detail page in the staff interface.
+Perustiedot-näytölle tulee jatkossa näkyviin, mitä kuvailupohjaa tietue käyttää:
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/c78f9fd5-f64f-4fe8-a953-271ada245d4f)
 
 ### Työkalut
 
 #### Näkyvämpi korostus tietueisiin, joita ei voi erämuokata/poistaa
 
-This enhancement more clearly emphasises records that cannot be modified or deleted in the ‘Batch record deletion’, ‘Batch item modification’, and ‘Batch item deletion’ tools. Rows are now highlighted in yellow, with a red ‘X’ in the first column (hovering over the red ‘X’ shows the reason it cannot be modified or deleted).
+Erämuokkauksiin ja -poistoihin tulee näkyvämmin esille, mikäli tietuetta ei voi poistaa tai muokata. Kyseiset rivit ovat keltaisia ja ensimmäisessä sarakkeessa on punainen X (jos hiiren vie sen päälle, näkee syyn, miksei toimintoa voi tehdä)
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/80d8a18e-625f-4b60-9d77-2b2391fddab3)
 
 #### Niteiden muokkaukseen eräajona mahdollisuus merkitä niteet palautetuksi
 
