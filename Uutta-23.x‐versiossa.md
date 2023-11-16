@@ -10,37 +10,39 @@ Poimintoja release noteseista
 
 #### Usean tilauksen vastaanotto samalla kertaa
 
+Hankinnassa pystyy tilausten vastaanotossa ottamaan käsittelyyn kerralla useamman valitun tilauksen. Valittuja tilauksia voi selailla _Seuraava tilaus_ ja _Edellinen tilaus_ -napeilla. Kun kaikki tilaukset on käsitelty ilman että sivua pitää päivitellä tai tehdä uusia hakuja, voi ne kaikki ottaa kerralla vastaan "Vahvista"-napilla.
 
-This development changes the order receive page so multiple orders can be selected and processed at once.
 
-Selected orders can be browsed using the added ‘Next order’ and ‘Previous order’ buttons.
-
-After editing each order, without reloading the page or having to search for them again, a convenient ‘Confirm’ button allows us to receive all orders at once.
-
-This opens the door for new enhancements like adding default actions on all selected orders, etc.
 
 #### Lisäkentät tilauksiin
 
-This adds the option to add additional user defined fields to the order lines in the acquisition module. The fields can be set up as free text fields or pull down lists driven by authorised values. They can also pull information from the MARC record or allow you to create and edit a field in the MARC record.
+Tämä lisää mahdollisuuden lisätä tilauksiin (esim. uudesta tyhjästä tietueesta) lisäkenttiä. Kentät voivat olla vapaatekstikenttiä tai auktorisoitujen arvojen alasvetovalikoita. Niillä voidaan myös joko tuoda tietoja marc-tietueesta tai niillä voi tallentaa tietoa tiettyyn marc-kenttään.
+
+Esim. tässä lisätään ikärajatieto 049c-kenttään, kun tilaus luodaan uudesta tyhjästä tietueesta.
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/1bd02d37-8b31-4b1f-ab32-536ddec8ede4)
+
 
 #### Toimittajille aliakset
 
-This allows to create aliases for a vendor. The aliases can be former names or different spellings of the name. Once added they will display on the vendor detail page. And they will be included in search when searching by a vendor’s name.
+Toimittajille voi lisätä aliaksia, jotka voivat olla esim. entisiä nimiä tai erilaisia kirjoitusasuja toimittajan nimestä. Aliakset näytetään toimittajan tiedoissa ja niillä voi hakea toimittajaa.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/ad1bd7fd-eb38-4d66-87ee-8cb6e43e212f)
+
 
 #### Toimittajille "käyttöliittymät"
 
-This adds the ability to create interfaces for vendors.
-An interface is a website, software, or portal that you use to manage orders or gather statistics from the vendor or organisation. Interfaces can also include usernames and passwords, that will be encrypted for storage, but can be decrypted and made visible in the staff interface.
-The type of an interface can be set using the VENDOR_INTERFACE_TYPE authorised values category.
+Toimittajatietoon voi lisätä linkin esim. toimittajan verkkokauppaan. Tietoihin voi lisätä käyttäjätunnuksen, salasanan ja sähköpostiosoitteen. Salasanat kryptataan, mutta ne voi saada näkyville käyttöliittymässä. Käyttöliittymälle voi myös valita alasvetovalikosta "tyypin", joita voi hallinnoida auktorisoiduissa arvossa VENDOR_INTERFACE_TYPE.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/6032359f-5c20-4f3a-abc7-758575d0d96a)
 
 ### Kuvailu
 
 #### Sisältövaroitus
 
+ContentWarningField-järjestelmäasetuksella voidaan määrittää tietty marc-kenttä sisältämään "Sisältövaroituksen". Suositeltava kenttä on 59X. Kun kenttään kirjoittaa tietoja, näytetään se sekä tietueen perustiedot-näytöllä että hakutulosnäytöllä otsikolla "Sisältövaroitus".
 
-This new feature allows librarians to pick a note field to use to store ‘Content warnings’ about biblio records.
-
-The new ContentWarningField system preference can be set to any MARC field, though for MARC21 an 59X is recommended. One can add said field to the frameworks and it will be displayed appropriately with the label ‘Content warning:’ in OPAC and staff interface on both detail and results pages. We hide subfield x from the OPAC as it is often used as a ‘private note’ in other note fields and we also handle turning the content of a ‘u’ subfield into a clickable link if you wish to use that. Other subfields as just displayed in line when present.
+Tässä on kirjoitettu varoitus 590a-kenttään.
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/5ce5cf83-5035-4a1c-badd-cb0cb255e425)
 
 #### Hakukenttä tietueen kuvailusivulle
 
