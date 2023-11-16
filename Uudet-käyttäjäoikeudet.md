@@ -1,0 +1,1 @@
+loggedinlibrary - sallitaan käyttäjän vaihtaa oma kirjautumiskirjasto
