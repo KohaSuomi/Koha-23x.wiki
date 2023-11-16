@@ -164,31 +164,50 @@ statistics-tauluun on lisätty uusi sarake nimeltään _interface_, johon tallen
 action_logs-tauluun on lisätty uusi sarake _trace_, johon voidaan tallentaa tarkemmin, missäpäin Kohaa kyseinen tapahtuma on tarkemmin ottaen tapahtunut. ActionLogsTraceDepth-järjestelmäasetukseen pitää määrittää lokituksen "syvyys" numerolla, eli esim. 3.
 
 
-
-
 ### SIP2
 
 #### Maksut voidaan näyttää SIP-lainauksessa/palautuksessa
 
+SIP-rajapintaan on lisätty toiminto, jolla voidaan näyttää asiakkaalle lainatessa hänen voimassa olevat maksut ja palauttaessa, kuinka paljon maksuja asiakkaalla on palautetusta niteestä.
+
+Toiminto määritetään päälle sip-konfiguraatiossa show_outstanding_amount-kohdassa.
+
 #### Näytetään vanhentuneen asiakkaan tietojen vanhentumispäivä
 
-#### Tuki asiakkaan statukselle "liian monta kadonnutta nidettä"
+Toiminnolla välitetään SIPin kautta tieto, milloin asiakkaan kirjastokortti/tiedot ovat vanhentuneet.
 
 ### Tiedonhaku
 
 #### Tietueen tiedot indeksissä näkyville
 
-Elasticsearchiin lisätty ominaisuus, että käyttäjä voi katsoa tietueen indeksiin tallennetut tiedot.
+Elasticsearchiin lisätty ominaisuus, että käyttäjä voi katsoa perustiedot-näytöllä tietueen indeksiin tallennetut tiedot.
 
 #### Järjestäminen nimekkeen mukaan vain kentän 245 mukaan
 
-This changes the behavour of title search and sorting (Title (A-Z)) in the OPAC and staff interface when using Elasticsearch or Open Search. The title search now only uses 245 (for MARC 21) and 200 (for UNIMARC). Previously other title fields may have affected the search order, for example 240$a in MARC21.
+Nimekkeiden järjestäminen nimekkeen mukaan on muutettu tapahtumaan kentän 245 perusteella. Aiemmin järjestäminen tapahtui usean muun kentän mukaan ennen kenttää 245.
 
-To make this change for existing installations, reset the search engine mappings (Administration > Catalog > Search engine configuration (Elasticsearch) > Reset mappings (scroll down to the bottom of the page)) and rebuild the search index (koha-elasticsearch –rebuild -d -b -a ). If you have customized the search engine configuration, remember to record or back these up BEFORE resetting the mappings.
+Jotta järjestäminen toimii oikein, pitää Elasticsearchin mäppäykset resetoida ja tehdä uudelleenindeksointi ((koha-elasticsearch –rebuild -d -b -a )). Ennenkuin mäppäykset resetoidaan, pitää varmistaa, että omat muutokset mäppäyksiin on tallessa.
+
+#### Nidehakuun uusia sarakkeita
+
+Nidehakuun on lisätty teoksen nimitietojen yhteyteen alanimeke, osan nimi, osan numero ja aineiston yleismääre.
+
+#### Nidehakuun mahdollisuus rajata saatavuuden mukaan
+
+Nidehaun hakurajauksiin on lisätty Saatavuus-vaihtoehto, jossa voi rajata haun koskemaan lainassa olevia tai ei lainassa olevia.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/9f58d091-550d-475d-92e4-a3ac44fe1606)
+
 
 ### Kausijulkaisut
 
 #### Uudet kausijulkaisutilat "sidottavana", "sidottu" ja "lainattavana"
+
+Kausijulkaisujen vastaanottoon on lisätty kolme uutta tilaa "sidottavana", "sidottu" ja "lainattavana", jotka tulevat näkyville vasta, kun numero on otettu vastaan ja sitä mennään muokkaamaan uudelleen. Tilat näkyvät vain kausijulkaisujen hallinnassa.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/de230ad5-9f4d-4b37-b070-70d267d8c237)
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/65fcfe2f-f4ef-47ef-8fa8-1f02b88321b3)
 
 
 ### Virkailijaliittymä
