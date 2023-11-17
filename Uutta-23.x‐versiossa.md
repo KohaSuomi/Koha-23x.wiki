@@ -4,7 +4,7 @@
 
 Poimintoja release noteseista
 
-## Versio 23.05 ja 23.05.02
+## Versio 23.05 ja 23.05.02 sekä 23.05.05
 
 ### Hankinta
 
@@ -281,3 +281,9 @@ Tilauksia tilin mukaan -raportin päivämäärät näkyvät tällä hetkellä is
 Asiakastyyppien ylläpidosta puuttuu nykyisessä versiossa Sarakkeet-valikosta sarakkeita. Ne on lisätty näkyville.
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/a809e14b-52b7-42c4-b076-705c634822ad)
+
+#### Myöhässä olevien lainojen määrä asiakashaussa
+
+Asiakashaussa näkyy asiakkaan kohdalla hänen lainojensa määrä ja kuinka monta niistä on myöhässä. Jossain päivityksessä näkymä on muuttunut niin, että sarakkeessa näytetään vain myöhässä olevien määrä, jos niitä on. Se on nyt korjattu takaisin näyttämään myös asiakkaan kaikkien lainojen määrä.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/3b984195-0bb8-4333-9562-228fc7120c59)
