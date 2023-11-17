@@ -188,7 +188,7 @@ Nimekkeiden järjestäminen nimekkeen mukaan on muutettu tapahtumaan kentän 245
 
 Jotta järjestäminen toimii oikein, pitää Elasticsearchin mäppäykset resetoida ja tehdä uudelleenindeksointi ((koha-elasticsearch –rebuild -d -b -a )). Ennenkuin mäppäykset resetoidaan, pitää varmistaa, että omat muutokset mäppäyksiin on tallessa.
 
-#### Nidehakuun uusia sarakkeita
+#### Nidehakuun lisää tietoja nimekkeestä
 
 Nidehakuun on lisätty teoksen nimitietojen yhteyteen alanimeke, osan nimi, osan numero ja aineiston yleismääre.
 
@@ -216,7 +216,7 @@ Kausijulkaisujen vastaanottoon on lisätty kolme uutta tilaa "sidottavana", "sid
 
 Käyttäjäoikeuksiin on lisätty uusi oikeus loggedinlibrary, jolla voidaan määrittää, saako virkailija vaihtaa kirjautumiskirjastonsa.
 
-Tarkistettava konversiossa, tuleeko tähän valinta oletuksena vai ei.
+Tarkistettava konversiossa, tuleeko tähän oikeuteen valinta oletuksena vai ei.
 
 #### Taustatöihin indeksointeihin näkyviin tietuenumerot
 
@@ -240,16 +240,28 @@ Erämuokkauksiin ja -poistoihin tulee näkyvämmin esille, mikäli tietuetta ei 
 
 #### Niteiden muokkaukseen eräajona mahdollisuus merkitä niteet palautetuksi
 
+Niteiden erämuokkaukseen on lisätty toiminto, jolla niteen voi merkitä palautetuksi eli poistaa asiakkaan lainoista palauttamatta. Tällöin nide ei jää kiinni varauksiin eikä sen sijainti muutu.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/d884dd9c-1d1a-43f7-ab13-a2841386f732)
+
 #### Sivut-toiminnosta pois "Näyttöjärjestys"-vaihtoehto turhana
+
+Sivut-toiminnosta on poistettu _Näyttöjärjestys_-vaihtoehto turhana.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/2484649c-97c0-4768-8f4b-95329351236e)
+
 
 #### Tietueiden erämuokkaukseen linkki MARC-muokkauspohjiin
 
+Jos yhtään MARC-muokkauspohjaa ei ole lisätty, tulee nyt tietueiden erämuokkaus-sivulle mennessä näkyville nappula/linkki pohjan lisäystoimintoon.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/a28b790d-b366-4608-9a0e-e93f3764bc46)
+
 #### Niteiden erämuokkauksen tulostaulukko vietäväksi
 
-https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32970
+Niteiden erämuokkauksen tulostaulukko taustatöissä on nyt mahdollista viedä samaan tyyliin kuin muutkin taulukot.
 
-
-
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/10f33c13-d356-4b31-ad40-21c49eebe44e)
 
 ### Bugikorjauksia
 
@@ -263,4 +275,6 @@ Tilauksia tilin mukaan -raportin päivämäärät näkyvät tällä hetkellä is
 
 #### Asiakastyyppien ylläpidosta puuttuu Sarakkeet-valikosta sarakkeita
 
-Asiakastyyppien ylläpidosta puuttuu Sarakkeet-valikosta sarakkeita. 
+Asiakastyyppien ylläpidosta puuttuu nykyisessä versiossa Sarakkeet-valikosta sarakkeita. Ne on lisätty näkyville.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/a809e14b-52b7-42c4-b076-705c634822ad)
