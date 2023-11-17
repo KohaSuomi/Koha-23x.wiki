@@ -2,6 +2,8 @@
 
 [Yhteisön version 23.05.02 Release notes](https://koha-community.org/koha-23-05-02-released/)
 
+[Yhteisön version 23.05.05 Release notes](https://koha-community.org/koha-23-05-05-released/)
+
 Poimintoja release noteseista
 
 ## Versio 23.05 ja 23.05.02 sekä 23.05.05
