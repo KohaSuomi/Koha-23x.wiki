@@ -4,7 +4,7 @@
 
 Poimintoja release noteseista
 
-## Versio 23.05
+## Versio 23.05 ja 23.05.02
 
 ### Hankinta
 
@@ -108,6 +108,9 @@ Maksa maksuja -välilehti
 
 Sarakkeen voi piilottaa Ylläpito -> Taulujen asetukset -> Asiakkaat -> Sivu: maksut -> taulun id: account-fines tai Ylläpito -> Taulujen asetukset -> Asiakkaat -> Sivu: maksa -> taulun id: pay-fines-table
 
+#### Kohan sisäinen offline-lainaustoiminto poistuu
+
+Kohassa on ollut sisäinen offline-lainaustoiminto, mutta se poistuu käytöstä. Jatkossa toimii edelleen Firefox-liitännäinen KOCT ja Windows-sovellus KOC.
 
 ### Viestit
 
