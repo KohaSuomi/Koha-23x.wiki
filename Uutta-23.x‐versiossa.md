@@ -268,6 +268,21 @@ Niteiden erämuokkauksen tulostaulukko taustatöissä on nyt mahdollista viedä 
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/10f33c13-d356-4b31-ad40-21c49eebe44e)
 
+#### Eräpäivien siirtoon eräajona mukaan nidetyyppi
+
+Eräpäivien siirto eräajona -työkaluun on lisätty rajausvaihtoehtoihin mukaan myös nidetyyppi. [Bugi 26978](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26978)
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/3bcc2051-fd9e-4d59-8a21-a74a6b0acba9)
+
+
+### Autentikointi
+
+#### Kaksivaiheisen kirjautumisen tunnisteen vanhenemisaika säädettäväksi
+
+Kaksivaiheisen kirjautumisen tunniste on voimassa 30 sekuntia, jonka jälkeen se vanhenee. Kohaan lisättiin koha-confiin mahdollisuus säätää tunnisteen vanhenemisaikaa tarvittaessa pidemmäksi.
+
+[Bugi 30843](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30843)
+
 ### Bugikorjauksia
 
 #### Poistetun tietueen tiedot säilytetään tilauksen tiedoissa
