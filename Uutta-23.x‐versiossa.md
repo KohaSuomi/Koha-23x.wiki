@@ -4,7 +4,9 @@
 
 [Yhteisön version 23.05.05 Release notes](https://koha-community.org/koha-23-05-05-released/)
 
-Poimintoja release noteseista
+[What's new in Koha version 23.11](https://koha-community.org/manual/latest/en/html/whatsnew.html)
+
+Alla poimintoja release noteseista
 
 ## Versio 23.05 ja 23.05.02 sekä 23.05.05
 
