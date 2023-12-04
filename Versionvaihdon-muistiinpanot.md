@@ -3,6 +3,11 @@
 * .po-filut pois Koha-hakemiston alta
 * kuinka saadaan sassista konvertoidut css-filut mukaan?
 
+# Elasticsearch
+
+* version 6 tuki päättyy, meillä käytössä tällä hetkellä 6.8.9
+* versio päivitettävä verioon 7 tai 8
+
 # Tietokantamuutokset
 
 Tehdään seuraavat muutokset:
