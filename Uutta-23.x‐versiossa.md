@@ -6,9 +6,10 @@
 
 [What's new in Koha version 23.11](https://koha-community.org/manual/latest/en/html/whatsnew.html)
 
-Alla poimintoja release noteseista
+[Yhteisön version 23.11 Release notes](https://koha-community.org/koha-23-11-released/)
 
-## Versio 23.05 ja 23.05.02 sekä 23.05.05
+
+## Poimintoja 
 
 ### Hankinta
 
@@ -51,6 +52,38 @@ Toimittajatietoon voi lisätä linkin esim. toimittajan verkkokauppaan. Tietoihi
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/6032359f-5c20-4f3a-abc7-758575d0d96a)
 
+#### Toimittajan tietoihin ongelmien seuranta
+
+Toimittajatiedoissa voi seurata jatkossa toimittajaan liittyviä ongelmia/ongelmatilanteita. Toiminto on ehkä hyödyllisin e-palveluiden toimittajien ongelmien seurantaan.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/e527f6af-1112-431d-b3e7-01525564f024)
+
+#### Myöhässä olevien tilausten järjestäminen korin luontipäivän mukaan
+
+Myöhässä olevat tilaukset -sivun taulukon voi järjestää jatkossa myös korin tekopäivän mukaan.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/4b52aa51-4ae3-4c50-8f67-9df92ddb0430)
+
+#### Hankintahaun Hankinnan tila -valikkoon mukaan "Mikä tahansa tila" -vaihtoehto
+
+Hankintahakuun on lisätty Hankinnan tila -valikkoon uusi "Mikä tahansa tila" -vaihtoehto.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/89ec7b3f-ff1c-4ad9-8c36-e1a5cf314a47)
+
+#### Suljettujen korien tilausten peruminen
+
+CancelOrdersInClosedBaskets-järjestelmäasetuksella voi määrittää, saako suljettujen korien tilauksia perua.
+
+#### Syötettyjen summien desimaalierottimen tarkistus
+
+Hankinnassa summakenttissä tarkistetaan, että desimaalierottimena on käytetty pistettä.
+
+#### Tilausrivien tilausmäärän muokkaaminen
+
+Yksittäisen tilausrivin tilausmäärää eli tilattujen kappaleiden määrää voi jatkossa muokata. Se onnistuu muokkaamalla tilausriviä ja lisäämällä niteen kuten tilausta tehdessä.
+
+
+
 ### Kuvailu
 
 #### Sisältövaroitus
@@ -74,6 +107,12 @@ StripWhitespaceChars-järjestelmäasetuksella voidaan laittaa päälle toiminto,
 Niteen datelastseen-arvo on muutettu pelkästä päivämäärästä sisältämään myös kellonajan.
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/e3222e24-4b5c-4c75-bf82-6ca7eb8c0a42)
+
+#### Nappi, jolla pääsee helposti siirtymään normaalin ja edistyneen editorin välillä kuvailussa
+
+Kuvailuun on lisätty tietueen muokkaukseen nappi, jolla pystyy helposti vaihtamaan normaalin ja edistyneen editorin välillä.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/65c293fe-a093-4f89-b391-4e18e74b1647)
 
 ### Lainaus ja palautus
 
