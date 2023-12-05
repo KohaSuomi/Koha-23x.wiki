@@ -155,6 +155,12 @@ Sarakkeen voi piilottaa Ylläpito -> Taulujen asetukset -> Asiakkaat -> Sivu: ma
 
 Kohassa on ollut sisäinen offline-lainaustoiminto, mutta se poistuu käytöstä. Jatkossa toimii edelleen Firefox-liitännäinen KOCT ja Windows-sovellus KOC.
 
+#### Ennakkovaraukset-ominaisuus
+
+Uusi ominaisuus "bookings", jolla voi käyttäjä tehdä eräänlaisen ennakkovarauksen hyllyssä olevaan teokseen tietylle päivälle ja lainaksi tietylle aikavälille. Ennakkovarattavuus valitaan niteelle Niteet-välilehdellä. Muutosta ei voi tehdä erämuokkauksessa.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/3e947425-6ebc-4a04-917f-0ca269de361b)
+
 ### Viestit
 
 #### Korin ja listan sähköpostiviesti muokattavaksi
