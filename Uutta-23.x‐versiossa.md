@@ -161,6 +161,23 @@ Uusi ominaisuus "bookings", jolla voi käyttäjä tehdä eräänlaisen ennakkova
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/3e947425-6ebc-4a04-917f-0ca269de361b)
 
+Kun tietueessa on ennakkovarattava nide, tulee näkyville Bookings-välilehti, jossa voi tehdä ennakkovarauksen:
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/fd9d64b4-c052-4af8-90aa-9520b9b9e6a0)
+
+#### Niteen hyllypaikan muuttaminen toiseksi lainatessa
+
+UpdateItemLocationOnCheckout-järjestelmäasetuksella pystyy määrittämään tietyt hyllypaikat muuttumaan toiseksi nidettä lainatessa. Vastaava toiminto on ollut jo ennestään palautuksessa.
+
+#### UpdateNotForLoanStatusOnCheckin -järjestelmäasetukseen voi tehdä nidetyyppikohtaisia sääntöjä
+
+UpdateNotForLoanStatusOnCheckin -järjestelmäasetukseen voi tehdä nidetyyppikohtaisia sääntöjä. Esim.
+
+28VRK<br />
+-1: 0
+
+
+
 ### Viestit
 
 #### Korin ja listan sähköpostiviesti muokattavaksi
