@@ -205,6 +205,23 @@ Tällä hetkellä varauksenteko-sivulla ei näy asiakkaasta mitään tietoa vara
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/7ae73339-a59b-48ef-93ac-e561f9c94084)
 
+#### Noudettavien varausten huomautukseen mukaan tieto, mistä lähtien ne ovat olleet noudettavissa
+
+Lainauksessa ja Tiedot-sivulla huomautus noudettavissa olevista varauksista sisältää jatkossa myös tiedon, mistä päivästä lähtien varaukset ovat olleet noudettavissa.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/060bce26-41da-4939-a85b-52958bc53c20)
+
+#### Kuljetuksen syy palautustaulukkoon
+
+Kuljetuksen syy näkyviin palautustaulukkoon.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/7eca2cda-c97a-46a9-82f7-509298a79a36)
+
+#### Uusi tai palauta valitut niteet -nappi jaettu omiksi napeikseen
+
+Tähän mennessä on ollut yksi Uusi tai palauta valitut niteet -nappi asiakkaan lainojen alapuolella, mikä on ollut hieman hämmentävää, jos käytössä ei ole palautustoimintoa lainat-taulussa. Nyt ne on erotettu toisistaan omiksi napeikseen.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/e5ccf65f-dd2b-45d2-894f-8fc7255940bc)
 
 
 ### Viestit
