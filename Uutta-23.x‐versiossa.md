@@ -223,6 +223,9 @@ Tähän mennessä on ollut yksi Uusi tai palauta valitut niteet -nappi asiakkaan
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/e5ccf65f-dd2b-45d2-894f-8fc7255940bc)
 
+#### Debit- ja credit-maksuihin Tiedot-napin taakse tieto käsitelleestä virkailijasta
+
+Asiakkaan maksut-osiossa Tapahtumat-välilehdellä on lisätty debit- ja credit-maksuihin Tiedot-napin taakse tieto maksua käsitelleestä virkailijasta. Jos kuitenkin on käytössä HidePatronName-järjestelmäasetus, näkyy vain teksti tyyliin "A patron from library Centerville" (samalla tavalla kuin varauksenteossa nyt).
 
 ### Viestit
 
