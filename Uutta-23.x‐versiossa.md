@@ -227,6 +227,14 @@ Tähän mennessä on ollut yksi Uusi tai palauta valitut niteet -nappi asiakkaan
 
 Asiakkaan maksut-osiossa Tapahtumat-välilehdellä on lisätty debit- ja credit-maksuihin Tiedot-napin taakse tieto maksua käsitelleestä virkailijasta. Jos kuitenkin on käytössä HidePatronName-järjestelmäasetus, näkyy vain teksti tyyliin "A patron from library Centerville" (samalla tavalla kuin varauksenteossa nyt).
 
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/b4bc5611-dff1-4e15-b49d-bbb289dde563)
+
+#### Manuaalisesti lisättäviin maksuihin mukaan määrä-kenttä
+
+Uusin debit-tyyppisiin maksuihin tulee maksua lisätessä uusi kenttä _Määrä_, jolloin voi täydentää vain yksikköhinnan ja määrän ja Koha laskee kokonaissumman.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/ddfc16fb-ed14-46d7-bcf6-7dd88d2c903d)
+
 ### Viestit
 
 #### Korin ja listan sähköpostiviesti muokattavaksi
@@ -236,6 +244,13 @@ Korin ja listan sähköpostiviesti on muutettu muokattavaksi käyttäen Template
 #### MEMBERSHIP_EXPIRY-viesti myös tekstiviestinä
 
 MEMBERSHIP_EXPIRY-viestit voi lähettää nyt myös tekstiviestinä.
+
+### Varaukset
+
+#### Varauksen teosta vahvistusviesti
+
+EmailPatronWhenHoldIsPlaced -järjestelmäasetuksessa voi määrittää, lähetetäänkö asiakkaalle vahvistusviesti sen jälkeen, kun hän on tehnyt varauksen. Viestissä käytetään HOLDPLACED_PATRON-viestipohjaa.
+
 
 ### Asiakkaat
 
