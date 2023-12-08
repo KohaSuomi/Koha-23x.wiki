@@ -180,13 +180,6 @@ UpdateNotForLoanStatusOnCheckin -järjestelmäasetukseen voi tehdä nidetyyppiko
 
 Myöhästymisilmoituksesta johtuvan rajoitteen poistoon on tullut  AutoRemoveOverduesRestrictions-järjestelmäasetukseen uusi vaihtoehto "poista, jos asiakkaalla ei ole enää lainassa niteitä, jotka aiheuttavat rajoituksen". Käytännössä siis tarkistetaan, ovatko myöhässä olevat niteet niin paljon myöhässä, että niistä on jo lähtenyt myöhästymisilmoitus. Jos eivät ole, rajoite poistetaan.
 
-#### Tietueen varaukset -sivulla varaustaulu muutettu dataTable-muotoon
-
-Tietueen varaukset-sivulla varaustaulu on muutettu dataTable-muotoon, jolloin sarakkeet ovat järjestettävissä ja sarakkeita pystyy piilottamaan taulujen astuksissa.
-
-Pitää testata, miten hyvin muutos auttaa vanhaan ongelmaan, jossa paljon varauksia sisältävien nimekkeiden varaukset-sivu aukeaa hitaasti tai ei aukea ollenkaan. Jos ei auta, tuodaan nykyinen sivutus dataTables-pohjalle mukaan.
-
-![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/fa9773a9-8a5f-40eb-824e-02832b2ae74b)
 
 #### Kokoelmakoodi näkyviin hakutuloslistan Sijainti-sarakkeeseen
 
@@ -199,11 +192,6 @@ Näytä lainat reaaliaikaisesti -valintaan on lisätty LoadCheckoutsTableDelay-j
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/6ec72b00-908f-4aa8-82b8-f40453fd02e5)
 
-#### Kirjastokortin numero näkyviin varauksenteko-sivulle
-
-Tällä hetkellä varauksenteko-sivulla ei näy asiakkaasta mitään tietoa varausta tehdessä, jos   HidePatronName-järjestelmäasetus on päällä. Nyt on tehty muutos, että varauksenteko-sivulla näytetään myös kirjastokortin numero, joka näkyy myös silloin, kun kyseinen järjestelmäasetus on päällä.
-
-![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/7ae73339-a59b-48ef-93ac-e561f9c94084)
 
 #### Noudettavien varausten huomautukseen mukaan tieto, mistä lähtien ne ovat olleet noudettavissa
 
@@ -250,6 +238,14 @@ MEMBERSHIP_EXPIRY-viestit voi lähettää nyt myös tekstiviestinä.
 #### Varauksen teosta vahvistusviesti
 
 EmailPatronWhenHoldIsPlaced -järjestelmäasetuksessa voi määrittää, lähetetäänkö asiakkaalle vahvistusviesti sen jälkeen, kun hän on tehnyt varauksen. Viestissä käytetään HOLDPLACED_PATRON-viestipohjaa.
+
+#### Tietueen varaukset -sivulla varaustaulu muutettu dataTable-muotoon
+
+Tietueen varaukset-sivulla varaustaulu on muutettu dataTable-muotoon, jolloin sarakkeet ovat järjestettävissä ja sarakkeita pystyy piilottamaan taulujen astuksissa.
+
+Pitää testata, miten hyvin muutos auttaa vanhaan ongelmaan, jossa paljon varauksia sisältävien nimekkeiden varaukset-sivu aukeaa hitaasti tai ei aukea ollenkaan. Jos ei auta, tuodaan nykyinen sivutus dataTables-pohjalle mukaan.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/fa9773a9-8a5f-40eb-824e-02832b2ae74b)
 
 
 ### Asiakkaat
@@ -331,6 +327,15 @@ Nidehaun hakurajauksiin on lisätty Saatavuus-vaihtoehto, jossa voi rajata haun 
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/9f58d091-550d-475d-92e4-a3ac44fe1606)
 
+#### Kentän 520 huomautus näkyviin
+
+Kenttään 520 lisätty huomautus sisällöstä, tiivistelmästä yms. näkyy nyt perustiedot-näytöllä:
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/67b6978e-81d3-43df-a308-8cc3e1aae844)
+
+#### 264abab näkymään oikeassa järjestyksessä perustiedot-näytölle ja hakutuloksiin
+
+Jos kentän 264ab-kenttiä toistaa järjestyksessä abab, näkyy kenttien sisältö jatkossa samassa järjestyksessä perustiedot-näytöllä ja hakutuloslistalla.
 
 ### Kausijulkaisut
 
