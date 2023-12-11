@@ -251,6 +251,36 @@ Ilmoitus- ja kuittipohjiin pystyy lisäämään kuitteja, jotka tulevat näkyvii
 
 RedirectGuaranteeEmail-järjestelmäasetuksella voi laittaa päälle toiminnon, joka lähettää taattavalle lähtevät sähköpostiviestit myös takaajalle. Kyseessä on ns. globaali asetus, joten ei pysty valitsemaan, mitkä viestit lähtevät myös takaajalle ja minkä ikäisiä taattavia se koskee.
 
+#### TrackLastPatronActivity -järjestelmäasetukseen valinta, mitkä aktiivisuudet huomioidaan
+
+TrackLastPatronActivity -järjestelmäasetukseen on lisätty valinta, mitkä asiakkaan aktiivisuudet huomioidaan, kun päivitetään asiakkaan lastseen-arvoa. Asetuksen nimeksi muuttui TrackLastPatronActivityTriggers.
+
+– Kaikki toiminnot
+– Niteen palautus
+– Niteen lainaus
+– Yhteys Kohaan SIP:n ja ILS-DI:n välityksellä
+– Kirjautuminen sisään (sekä virkailijaliittymä että verkkokirjasto (OPAC))
+– Varauksen tekeminen
+– Artikkelipyynnön tekeminen
+– Niteen lainan uusinta
+
+#### Suojatut asiakkaat
+
+Asiakastiedon voi määrittää "suojatuksi", jolloin sitä ei pysty vahingossa poistamaan. Tätä kannattaa käyttää lähinnä erilaisille API-tunnuksille.
+
+Kirjastotiedot-osioon asiakkaan muokkauksessa on tullut uusi vaihtoehto, jolla asiakkaan voi määrittää suojatuksi:
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/3468d6ec-0720-411c-91e9-6c102ca0aa78)
+
+#### Asiakasmääreisiin mahdollisuus määrittää, haetaanko niitä Perushaussa
+
+Asiakasmääreisiin pystyy määrittämään, haetaanko niitä Perushaussa vai ei. Jos asiakasmäärelle laitetaan valinta "Search by default", perushaku kohdistuu tällöin myös kyseiseen asiakasmääreeseen.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/a76e3e50-387d-40f7-857e-cf30ef229b06)
+
+Jos valintaa ei ole, lisätään vain asiakashaussa Hakukenttä-valikkoon kyseinen asiakasmääre ja haun voi kohdistaa juuri siihen määreeseen.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/5fa156b8-b356-4fd4-9a18-3a5a541ed69a)
+
 
 ### Varaukset
 
