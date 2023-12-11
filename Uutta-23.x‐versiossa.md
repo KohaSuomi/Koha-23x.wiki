@@ -281,7 +281,6 @@ Jos valintaa ei ole, lisätään vain asiakashaussa Hakukenttä-valikkoon kysein
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/5fa156b8-b356-4fd4-9a18-3a5a541ed69a)
 
-
 ### Varaukset
 
 #### Varauksen teosta vahvistusviesti
@@ -340,6 +339,13 @@ statistics-tauluun on lisätty uusi sarake nimeltään _interface_, johon tallen
 #### action_logs-tauluun lisätty trace-sarake
 
 action_logs-tauluun on lisätty uusi sarake _trace_, johon voidaan tallentaa tarkemmin, missäpäin Kohaa kyseinen tapahtuma on tarkemmin ottaen tapahtunut. ActionLogsTraceDepth-järjestelmäasetukseen pitää määrittää lokituksen "syvyys" numerolla, eli esim. 3.
+
+#### Raportit voi ajaa käyttäen viestipohjan määrittelyjä
+
+Viestipohjiin voi luoda uudentyyppisiä pohjia, joita voi käyttää raportteja ajaessa. Pohjaan voi käyttää Template Toolkitia ja HTML-mukautuksia, kuten otsikkoja yms., jotka näkyvät raportin tuloksissa, kun se ajetaan käyttäen raporttipohjaa.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/999ae129-d192-4466-bbfd-f9d918d519a2)
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/1670fb71-938d-4f6a-a6b2-a40d47fcbc7d)
 
 
 ### SIP2
@@ -417,6 +423,15 @@ Perustiedot-näytölle tulee jatkossa näkyviin, mitä kuvailupohjaa tietue käy
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/c78f9fd5-f64f-4fe8-a953-271ada245d4f)
 
+#### Uusi Preservation eli Käsittelyerät -toiminto
+
+Kohaan on lisätty uusi Preservation eli Käsittelyerät -toiminti, jolla voi seurata nidejoukkoja erilaisissa käsittelytapahtumissa kuten esim. sitomoon vienneissä, digitoitavana olevista, muovitettavista yms.
+
+Nidejoukko viedään ensin odotuslistalle, josta ne lisätään käsittelyerään, jolloin niille tulee määritetty notforloan-arvo. Kun erä on "valmis", "lähetetään" se kohteeseensa. Kun erän niteet ovat saaneet käsittelynsä, "vastaanotetaan" ne taas ja notforloan-arvo poistuu.
+
+Käsittelyeristä voi tulostaa myös halutessaan kuitteja.
+
+
 ### Työkalut
 
 #### Näkyvämpi korostus tietueisiin, joita ei voi erämuokata/poistaa
@@ -455,6 +470,21 @@ Niteiden erämuokkauksen tulostaulukko taustatöissä on nyt mahdollista viedä 
 Eräpäivien siirto eräajona -työkaluun on lisätty rajausvaihtoehtoihin mukaan myös nidetyyppi. [Bugi 26978](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26978)
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/3bcc2051-fd9e-4d59-8a21-a74a6b0acba9)
+
+#### HTML-muokkauksiin vaihtoehtoja lisätä tietoja virkailijaliittymän sivuille
+
+Työkaluihin HTML-muokkauksiin on lisätty virkailijaliittymää varten uusia kohteita, joihin voi lisätä omaa tekstiä tai ohjeistusta.
+
+* StaffAcquisitionsHome: adds content at the bottom of the acquisitions module home page
+* StaffAuthoritiesHome: adds content at the bottom of the authorities module home page
+* StaffCataloguingHome: adds content at the bottom of the cataloguing module home page
+* StaffListsHome: adds content at the bottom of the lists module home page
+* StaffPatronsHome: adds content at the bottom of the patrons module home page
+* StaffPOSHome: adds content at the bottom of the point of sale module home page
+* StaffSerialsHome: adds content at the bottom of the serials module home page
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/cabdea82-e0e3-48c8-804e-3db63270c5d2)
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/5bd4b66e-da5f-4504-809b-3065430f937f)
 
 
 ### Autentikointi
