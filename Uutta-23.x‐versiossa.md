@@ -233,6 +233,25 @@ Korin ja listan sähköpostiviesti on muutettu muokattavaksi käyttäen Template
 
 MEMBERSHIP_EXPIRY-viestit voi lähettää nyt myös tekstiviestinä.
 
+#### Varauksen noutoilmoituksiin koostemahdollisuus
+
+Varauksen noutoilmoituksiin voi valita koosteilmoituksen. Sitä varten on uusi viestipohja HOLDDGST.
+
+#### Asiakkaalle voi tulostaa itse lisätyn kuitin
+
+Ilmoitus- ja kuittipohjiin pystyy lisäämään kuitteja, jotka tulevat näkyviin asiakkaan tiedoissa Tulosta-valikkoon. Kuittipohjissa valitaan kategoria Patrons (custom slip), jonka jälkeen Print-osioon lisätään kuitin sisältö.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/cdd8cbdd-7047-4058-8da8-ce38c214e731)
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/12549b72-f9b0-4d85-a598-420a3e873001)
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/04e58c71-3b9f-4880-aed7-6d21c2259133)
+
+#### Taattavan viestit kopiona myös takaajalle
+
+RedirectGuaranteeEmail-järjestelmäasetuksella voi laittaa päälle toiminnon, joka lähettää taattavalle lähtevät sähköpostiviestit myös takaajalle. Kyseessä on ns. globaali asetus, joten ei pysty valitsemaan, mitkä viestit lähtevät myös takaajalle ja minkä ikäisiä taattavia se koskee.
+
+
 ### Varaukset
 
 #### Varauksen teosta vahvistusviesti
