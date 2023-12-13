@@ -360,6 +360,18 @@ Toiminto määritetään päälle sip-konfiguraatiossa show_outstanding_amount-k
 
 Toiminnolla välitetään SIPin kautta tieto, milloin asiakkaan kirjastokortti/tiedot ovat vanhentuneet.
 
+#### SIP-sanomaan mukaan viesti onnistuneesta palautuksesta
+
+Ominaisuus lisää show_checkin_message-määrityksen SIPconfig.xml -tiedostoon, se on oletuksena pois päältä. Kun määritys on päällä tulee SIP-palautussanomaan (AF-kenttä) seuraava teksti:
+
+"Item checked-in: {homebranch|permanent_location} - {location}"
+
+UseLocationAsAQInSIP-järjestelmäasetuksessa määritetään, käytetäänkö location-arvona kotikirjastoa vai permanent_location-arvoa.
+
+#### Asiakkaan Huomautus verkkokirjastossa SIP2-näyttöviestiin
+
+SIP2AddOpacMessagesToScreenMessage-järjestelmäasetuksella voi määrittää, välitetäänkö SIP2-sanomassa näyttöviestinä asiakkaan Huomautus verkkokirjastossa. Näyttöviesti alkaa “Messages for you: “.
+
 ### Tiedonhaku
 
 #### Tietueen tiedot indeksissä näkyville
