@@ -372,6 +372,23 @@ UseLocationAsAQInSIP-järjestelmäasetuksessa määritetään, käytetäänkö l
 
 SIP2AddOpacMessagesToScreenMessage-järjestelmäasetuksella voi määrittää, välitetäänkö SIP2-sanomassa näyttöviestinä asiakkaan Huomautus verkkokirjastossa. Näyttöviesti alkaa “Messages for you: “.
 
+#### Add ability to specify fields allowed in a response
+
+At this time, we can specify fields to hide in SIP response at the login level. From a security perspective, it would be useful to also be able to specify which fields are allowed in a response.
+
+#### Limit items types that can be checked out via SIP2
+
+
+This bug proposes to add the ability to define a list of item types in the SIP configuration for an account and prevent those items from being issued by that SIP account
+
+#### Enhance SIP2SortBinMapping to support additional match conditions
+
+This patch updates the sort bin selection logic to allow for multiple
+item field comparisons in a single config rule line.
+
+SIP2SortBinMapping with e.g.:
+       CPL:itype:eq:BK:ccode:eq:TEEN:3
+
 ### Tiedonhaku
 
 #### Tietueen tiedot indeksissä näkyville
