@@ -421,6 +421,21 @@ Kenttään 520 lisätty huomautus sisällöstä, tiivistelmästä yms. näkyy ny
 
 Jos kentän 264ab-kenttiä toistaa järjestyksessä abab, näkyy kenttien sisältö jatkossa samassa järjestyksessä perustiedot-näytöllä ja hakutuloslistalla.
 
+#### Nidehakuun mahdollisuus rajata Vaurioitunut/Damaged-arvon mukaan
+
+Nidehakuun on lisätty mahdollisuus rajata Vaurioitunut/Damaged-arvon mukaan:
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/bc7d21e2-3b41-477f-8146-f6544185045e)
+
+#### Elasticsearch päivitetty versioon 8
+
+Elasticsearch-hakukone on päivitetty versioon 8 aiemman 6.x-version sijaan.
+
+### Itsepalvelulainaus
+
+#### Järjestelmäasetuksia siirretty HMTL-muokkauksiin
+
+SCOMainUserBlock, SelfCheckInMainUserBlock, SelfCheckHelpMessage -järjestelmäasetukset on siirretty muokattavaksi HTML-muokkauksiin työkaluissa.
+
 ### Kausijulkaisut
 
 #### Uudet kausijulkaisutilat "sidottavana", "sidottu" ja "lainattavana"
@@ -431,6 +446,11 @@ Kausijulkaisujen vastaanottoon on lisätty kolme uutta tilaa "sidottavana", "sid
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/65fcfe2f-f4ef-47ef-8fa8-1f02b88321b3)
 
+#### SerialsSearchResultsLimit -järjestelmäasetuksella voi rajoittaa kausijulkaisuhaun tulosten määrää
+
+SerialsSearchResultsLimit-järjestelmäasetuksella voi rajoittaa, kuinka paljon tuloksia kausijulkaisujen tarkka haku tuottaa.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/d39ca2b8-aaae-4010-a6b5-b85478976f1e)
 
 ### Virkailijaliittymä
 
