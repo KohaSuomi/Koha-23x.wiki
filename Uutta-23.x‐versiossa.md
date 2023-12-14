@@ -452,6 +452,25 @@ SerialsSearchResultsLimit-järjestelmäasetuksella voi rajoittaa, kuinka paljon 
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/d39ca2b8-aaae-4010-a6b5-b85478976f1e)
 
+#### Kausijulkaisu-osiossa nimekkeeseen mukaan osan nimi ja numero
+
+Kausijulkaisu-osiossa nimekkeen yhteydessä näkyy jatkossa myös osa nimi (245$n) ja numero (245$p):
+
+Hakutuloksissa:
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/cab03ac0-7452-455a-9502-8775ee828a79)
+
+Kausijulkaisutilauksen tiedoissa:
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/0cf23cd0-4d9a-4c7c-af96-2013f3e5ce29)
+
+#### ID ja tagi jokaiselle MARC-huomautuskentälle
+
+Jokaiselle MARC-huomautuskentälle on lisätty ID ja tagi, jolloin niiden ulkoasua voi helpommin muokata IntranetUserCSS:llä.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/1924f8c0-b932-4e4f-93a7-aa11d17f8108)
+
+
+
 ### Virkailijaliittymä
 
 #### Uusi käyttäjäoikeus kirjautumiskirjaston vaihtamiseen
