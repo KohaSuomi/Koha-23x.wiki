@@ -499,6 +499,33 @@ Nidejoukko viedään ensin odotuslistalle, josta ne lisätään käsittelyerää
 
 Käsittelyeristä voi tulostaa myös halutessaan kuitteja.
 
+#### Viimeisin asiakas -toimintoon mahdollisuus näyttää useampi edellinen asiakas
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/91171fcb-421c-4636-8b80-b25746e54892)
+
+showLastPatron -jäerjestelmäasetuksen kaveriksi on tullut lisäksi showLastPatronCount-asetus, jolla voi määrittää, kuinka monen edellisen asiakkaan tiedot valikossa näytetään.
+
+#### Hakupalkkiin näkyviin valitun toiminnon kuvake
+
+Hakupalkkiin on lisätty näkyviin valitun toiminnon nimen lisäksi myös sen kuvake:
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/8d9e4ae8-8c31-418b-8420-bd0cc329be19)
+
+#### Kirjastovalinnan pakotus kirjautumiseen
+
+ForceLibrarySelection-järjestelmäasetukseen valitaan, pitääkö käyttäjän valita kirjautuessa kirjasto.
+
+#### Nidehakuun mahdollisuus viedä valitut niteet erämuokkaukseen tai -poistoon
+
+Nidehakuun on lisätty mahdollisuus viedä valitut niteet erämuokkaukseen tai -poistoon:
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/12750b61-a76e-4144-a853-988d0541f237)
+
+#### Hyllypaikka näkyville Niteet-välilehdelle
+
+Teoksen tiedoissa Niteet-välilehdelle on lisätty näkyville myös hyllypaikka.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/5e2b0e01-5efd-40da-8d90-192135706a43)
+
 
 ### Työkalut
 
@@ -553,6 +580,10 @@ Työkaluihin HTML-muokkauksiin on lisätty virkailijaliittymää varten uusia ko
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/cabdea82-e0e3-48c8-804e-3db63270c5d2)
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/5bd4b66e-da5f-4504-809b-3065430f937f)
+
+#### MARC-kentät oikeaan järjestykseen, kun kenttä lisätään Tietueiden muokkaus eräajona -työkalulla
+
+MARC-kentät menevät nyt oikeaan järjestykseen, kun tietueelle lisätään kenttiä tietueiden muokkauksella eräajolla.
 
 
 ### Autentikointi
