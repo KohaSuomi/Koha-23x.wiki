@@ -90,6 +90,59 @@ Seuraavat järjestelmäasetukset ovat poistuneet:
   * Korvattu Maksutyypeissä Included in NoissueCharge-valinnalla
 * RentalsInNoissuesCharge
 
-### Versio 23.05.02
+## Versio 23.05.02
 
 * AllowOfflineCirculation
+
+## Versio 23.11
+
+### Uudet järjestelmäasetukset
+
+* AcquisitionsDefaultEMailAddress
+* AcquisitionsDefaultReplyTo
+* AdditionalFieldsInZ3950ResultAuthSearch
+* AuthorLinkSortBy
+* AuthorLinkSortOrder
+* AutomaticCheckinAutoFill
+* CalculateFundValuesIncludingTax
+* CancelOrdersInClosedBaskets
+* ChildNeedsGuarantor
+* CookieConsent
+* CookieConsentedJS
+* DefaultAuthorityTab
+* DefaultPatronSearchMethod
+* EmailPatronWhenHoldIsPlaced
+* ForceLibrarySelection
+* ILLModuleDisclaimerByType
+* ILLPartnerCode
+* LoadCheckoutsTableDelay
+* OpacTrustedCheckout
+* PreservationModule
+* PreservationNotForLoanDefaultTrainIn
+* PreservationNotForLoanWaitingListIn
+* RedirectGuaranteeEmail
+* SCOLoadCheckoutsByDefault
+* SIP2AddOpacMessagesToScreenMessage
+* SerialsDefaultEMailAddress
+* SerialsDefaultReplyTo
+* SerialsSearchResultsLimit
+* TrackLastPatronActivityTriggers
+* UpdateItemLocationOnCheckout
+* showLastPatronCount
+
+### Poistuneet järjestelmäasetukset
+
+
+* AllowOfflineCirculation
+* OPACResultsSidebar
+* OpacMaintenanceNotice
+* OpacSuppressionMessage
+* PatronSelfRegistrationAdditionalInstructions
+* RecordedBooksClientSecret
+* RecordedBooksDomain
+* RecordedBooksLibraryID
+* SCOMainUserBlock
+* SelfCheckHelpMessage
+* SelfCheckInMainUserBlock
+* TrackLastPatronActivity
+
