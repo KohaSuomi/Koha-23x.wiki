@@ -130,32 +130,99 @@ Asetuksella määritetään, lasketaanko budjetissa Käytetty ja Tilattu -sarakk
 
 Asetuksella määritetään, voiko suljettujen tilauskorien tilauksia perua. Jos tähän laittaa, että voi perua, ei tarvitse ensin avata tilauskoria ensin.
 
-* ChildNeedsGuarantor
-* CookieConsent
-* CookieConsentedJS
-* DefaultAuthorityTab
-* DefaultPatronSearchMethod
-* EmailPatronWhenHoldIsPlaced
-* ForceLibrarySelection
-* ILLModuleDisclaimerByType
-* ILLPartnerCode
-* LoadCheckoutsTableDelay
-* OpacTrustedCheckout
-* PreservationModule
-* PreservationNotForLoanDefaultTrainIn
-* PreservationNotForLoanWaitingListIn
-* RedirectGuaranteeEmail
-* SCOLoadCheckoutsByDefault
-* SIP2AddOpacMessagesToScreenMessage
-* SerialsDefaultEMailAddress
-* SerialsDefaultReplyTo
-* SerialsSearchResultsLimit
-* TrackLastPatronActivityTriggers
-* UpdateItemLocationOnCheckout
+#### ChildNeedsGuarantor
+
+Asetuksella määritetään, pitääkö taattavaksi määritetyllä asiakastyypillä olla pakollisena takaajatieto. Asetus on ollut meillä jo ennestää ja se on nyt saatu myös yhteisöön.
+
+#### CookieConsent
+
+Asetuksella määritetään, vaaditaanko käyttäjää hyväksymään evästesuostumuksen virkailijaliittymässä ja verkkokirjastossa.
+
+#### CookieConsentedJS
+
+Tähän asetukseen lisätty JavaScript-koodi ajetaan, jos CookieConsent-asetus on määritetty päälle.
+
+#### DefaultAuthorityTab
+
+Asetuksella määritetään, mille välilehdelle avataan oletuksena, kun tarkastellaan auktoriteettitietuetta.
+
+#### DefaultPatronSearchMethod
+
+Asetuksella määritetään, käytetäänkö Alkaa vai Sisältää -hakutapaa autocomplete-asiakashauissa (eli jos käytössä on PatronAutoComplete -järjestelmäasetus, joka tarjoaa asiakastietoja jo kirjoittaessa).
+
+#### EmailPatronWhenHoldIsPlaced
+
+Asetuksella valitaan, lähetetäänkö asiakkaalle sähköposti, kun hänelle tehdään varaus.
+
+#### ForceLibrarySelection
+
+Asetuksella valitaan, pakotetaanko käyttäjä valitsemaan kirjautumiskirjaston kirjautuessa.
+
+#### ILLModuleDisclaimerByType
+
+Kaukolaina-moduuliin liittyvä asetus, jolla voi määrittää materiaalityyppikohtaisia vastuunrajauslausekkeita.
+
+#### ILLPartnerCode
+
+Asetuksella voi määrittää, minkä asiakastyypin asiakkaat voivat tehdä kaukolainapyyntöjä.
+
+#### LoadCheckoutsTableDelay
+
+Asetuksella voi määrittää viiveen siihen, kuinka nopeasti lainat ladataan näkyville, kun käytössä on "Näytä aina lainat reaaliaikaisesti" -täppä.
+
+#### OpacTrustedCheckout
+
+Asetuksella pystyy määrittämään Kohan verkkokirjastoon päälle asiakkaille lainausmahdollisuuden. Eli he pystyvät lainaamaan verkkokirjastoon kirjauduttuaan itse ilman automaatteja tai virkailijaa.
+
+#### PreservationModule
+
+Asetuksella laitetaan päälle Käsittelyerät-toiminto. Sillä pystyy luomaan eriä esim. sitomoon tai muovitettavaksi lähetettäville nide-erille ja muuttamaan niiden ei lainata -tilan eränä toiseksi.
+
+#### PreservationNotForLoanDefaultTrainIn
+
+Asetuksella määritetään oletusarvo, joka niteille annetaan, kun ne lisätään käsittelyerään.
+
+#### PreservationNotForLoanWaitingListIn
+
+Asetuksella määritetään oletusarvo, joka niteille annetaan, kun ne lisätään käsittelyerän odotuslistalle.
+
+#### RedirectGuaranteeEmail
+
+Asetuksella voi määrittää, lähetetäänkö taattavan viestit myös takaajalle. Ei ota huomioon taattavan ikää.
+
+#### SCOLoadCheckoutsByDefault
+
+Asetuksella määritetään, näytetäänkö Kohan itsepalvelulainauksessa automaattisesti kirjautuneen asiakkaan lainat.
+
+#### SIP2AddOpacMessagesToScreenMessage
+
+Asetuksella määritetään, lähetetäänkö SIP2-sanomassa asiakkaan huomautus verkkokirjasto näyttöviesti-kentässä (screen message field).
+
+#### SerialsDefaultEMailAddress
+
+Asetukseen voi määrittää sähköpostiosoitteen, jota käytetään lähettäjäosoitteena, kun lähetetään viestejä lehtitilauksista ja niiden reklamaatioista. Jos tämä on tyhjä, käytetään ensimmäistä määritettyä osoitetta näistä: kirjaston osoite, KohaAdminEmailAddress.
+
+#### SerialsDefaultReplyTo
+
+Asetukseen voi määrittää sähköpostiosoitteen, jota käytetään vastausoitteena, kun lähetetään viestejä lehtitilauksista ja niiden reklamaatioista. Jos tämä on tyhjä, käytetään ensimmäistä määritettyä osoitetta näistä: kirjaston vastausosoite, kirjaston osoite, ReplytoDefault, KohaAdminEmailAddress.
+
+#### SerialsSearchResultsLimit
+
+Asetuksella määritetään, kuinka monta hakutulosta näytetään lehtitilaushaussa Kausijulkaisut-moduulissa.
+
+#### TrackLastPatronActivityTriggers
+
+Asetuksella valitaa, mitkä tapahtumat päivittävät asiakkaan lastseen-arvon. Aina kun valitut tapahtuu, päivitetään asiakkaan lastseen-arvo sen hetkisellä päivämäärällä ja kellonajalla.
+
+#### UpdateItemLocationOnCheckout
+
+Asetuksella voi määrittää niteen hyllypaikan vaihtumaan toiseksi, kun nide lainataan. Asetukseen määritetään arvopareja, joista jos vasemmanpuoleinen vastaa lainattavaa nidettä, muutetaan hyllypaikka oikeanpuoleiseksi arvoksi.
+
 * showLastPatronCount
 
-### Poistuneet järjestelmäasetukset
+Liittyy asetukseen showLastPatron. Asetuksella voi määrittää, kuinka monen edelliseen asiakkaan tiedot näytetään Viimeisin asiakas -valikossa. 
 
+### Poistuneet järjestelmäasetukset
 
 * AllowOfflineCirculation
 * OPACResultsSidebar
