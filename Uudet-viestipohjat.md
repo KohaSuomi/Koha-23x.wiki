@@ -33,6 +33,39 @@ Please note that the attached file is a MARC bibliographic records file which ca
 <hr></li>[% END %]</ol>
 ```
 
+### Suomeksi
+
+Pohja: email
+HTML: kyllä
+
+```
+[%- USE Branches -%]
+[%- USE AuthorisedValues -%]
+[%- USE Koha -%]
+[%- PROCESS 'html_helpers.inc' -%]
+Hei,<br><br>
+[% borrower.firstname | html %] [% borrower.surname | html %] lähetti sinulle listan.<br>
+Huomio, että liitteenä oleva tiedosto sisältää MARC-tietueita, jotka voidaan ladata bibliografisten tietueiden hallintaohjelmiin kuten EndNote, Reference Manager tai ProCite.<br>
+[% IF ( comment ) %]<hr><br>[% comment | html | html_line_break %]<br><br>[% END %]<hr>
+<ol>[% FOREACH biblio IN biblios %]<li>
+[% biblio.title | html %]
+[% IF ( biblio.subtitle ) %][% FOREACH subtitle IN biblio.subtitle.split(' | ') %][% subtitle | html %][% END %][% END %][% biblio.part_number | html %] [% biblio.part_name | html %]<br>
+[% IF ( biblio.author || biblio.get_marc_contributors.size ) %]Tekijä(t): [% IF ( biblio.author ) %][% biblio.author | html %][% END %][% IF ( biblio.get_marc_contributors ) %][% IF ( biblio.author ) %]; [% END %][% FOREACH author IN biblio.get_marc_contributors %][% FOREACH subfield IN author.MARCAUTHOR_SUBFIELDS_LOOP %][% subfield.separator | html %][% subfield.value | html %][% END %][% UNLESS ( loop.last ) %];[% END %][% END %][% END %]<br>[% END %]
+[% SET biblioitem = biblio.biblioitem %][% IF ( biblioitem.isbn ) %]ISBN: [% FOREACH isbn IN biblioitem.isbn %][% isbn | html %][% UNLESS ( loop.last ) %]; [% END %][% END %]<br>[% END %]
+[% IF ( biblioitem.publishercode ) %]Published by: [% biblioitem.publishercode | html %][% IF ( biblioitem.publicationyear ) %] in [% biblioitem.publicationyear | html %][% END %][% IF ( biblioitem.pages ) %], [% biblioitem.pages | html %][% END %]<br>[% END %]
+[% IF ( biblio.seriestitle ) %]Sarja: [% biblio.seriestitle | html %]<br>[% END %]
+[% IF ( biblio.copyrightdate ) %]Julkaisuvuosi: [% biblio.copyrightdate | html %]<br>[% END %]
+[% IF ( biblio.notes ) %]Huomautukset: [% biblio.notes | html %]<br>[% END %]
+[% IF ( biblio.unititle ) %]Yhtenäistetty nimeke: [% biblio.unititle | html %]<br>[% END %]
+[% IF ( biblio.serial ) %]Kausijulkaisu: [% biblio.serial | html %]<br>[% END %]
+[% IF ( biblio.get_marc_host_only || biblio.get_marc_hostinfo_only ) %]Teoksessa: [% IF biblio.get_marc_host_only.biblionumber %][% INCLUDE 'biblio-title.inc'  biblio=biblio.get_marc_host_only %] [% biblio.get_marc_relatedparts_only %][% ELSE %][% biblio.get_marc_hostinfo_only %][% END %]<br>[% END %]
+[% IF ( biblioitem.url ) %]URL: [% biblioitem.url | html %]<br>[% END %]
+<a href='https://outi.finna.fi/Record/outi.[% biblio.biblionumber | html %]'>Tarkastele teosta Finnassa</a>
+[% IF ( biblio.items.count > 0 ) %]<br>Niteitä: <ul>[% FOREACH item IN biblio.items %]<li>[% Branches.GetName( item.holdingbranch ) | html %]
+[% IF ( item.location ) %], [% AuthorisedValues.GetDescriptionByKohaField( kohafield => 'items.location', authorised_value => item.location ) | html %][% END %][% IF item.itemcallnumber %]([% item.itemcallnumber | html %])[% END %][% item.barcode | html %]</li>[% END %]</ul>[% END %]
+<hr></li>[% END %]</ol>
+```
+
 ## LIST
 
 Myös listan voi lähettää sähköpostilla ja viestin sisältö on ollut aiemmin kovakoodattu. Nyt se on tuotu muokattavaksi työkaluihin viestipohjiin. Alla yhteisön oletusviesti.
