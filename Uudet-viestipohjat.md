@@ -130,6 +130,75 @@ Thank you
 
 
 ### HOLDDGST
+
+Pohja: email
+
+```
+You have one or more holds available for pickup:
+----
+Title: [% hold.biblio.title %]
+Author: [% hold.biblio.author %]
+Copy: [% hold.item.copynumber %]
+Waiting since: [% hold.waitingdate %]
+Waiting at: [% hold.branch.branchname %]
+[% hold.branch.branchaddress1 %]
+[% hold.branch.branchaddress2 %]
+[% hold.branch.branchaddress3 %]
+[% hold.branch.branchcity %] [% hold.branch.branchzip %]
+----
+Thank you!
+```
+
 ### HOLDPLACED_PATRON
+
+Pohja: email
+
+```
+Hello [% borrower.firstname %] [% borrower.surname %] ([% borrower.cardnumber %]),
+Your hold on [% hold.biblio.title %] ([% hold.biblio.id %]) has been confirmed.
+You will be notified by the library when your item is available for pickup.
+Thank you!
+```
+
 ### MEMBERSHIP_RENEWED
+
+Pohja: email
+
+```
+[%- USE Price -%]
+Dear [% borrower.title %] [% borrower.firstname %] [% borrower.surname %],
+
+Your library account has been renewed. The new expiry date is: [% borrower.dateexpiry %].
+[% IF borrower.category.enrolmentfee > 0 %]
+An enrollment fee of [% borrower.category.enrolmentfee | $Price with_symbol => 1 %] has been applied.
+[% END %]
+Thank you,
+
+Your library,
+
+[% branch.branchname %]
+```
+
 ### PRES_TRAIN_ITEM
+
+Pohja: Print
+
+```
+[%~ USE AuthorisedValues ~%]
+[%~ SET train = train_item.train ~%]
+[%~ SET item = train_item.catalogue_item ~%]
+Train name: [% train.name %]
+Sent on: [% train.sent_on | $KohaDates %]
+
+[% train.default_processing.name %]
+
+Item number #[% train_item.user_train_item_id %]
+
+[% FOREACH item_attribute IN train_item.attributes %]
+    [%~ SET value = item_attribute.value ~%]
+    [%~ IF item_attribute.processing_attribute.type == 'authorised_value' ~%]
+        [%~ SET value = AuthorisedValues.GetByCode(item_attribute.processing_attribute.option_source, item_attribute.value) ~%]
+    [%~ END ~%]
+    [% item_attribute.processing_attribute.name %]: [% value %]
+[% END %]
+```
