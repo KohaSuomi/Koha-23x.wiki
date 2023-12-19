@@ -129,7 +129,7 @@ Thank you
 ```
 
 
-### HOLDDGST
+## HOLDDGST
 
 Pohja: email
 
@@ -149,7 +149,7 @@ Waiting at: [% hold.branch.branchname %]
 Thank you!
 ```
 
-### HOLDPLACED_PATRON
+## HOLDPLACED_PATRON
 
 Pohja: email
 
@@ -160,7 +160,7 @@ You will be notified by the library when your item is available for pickup.
 Thank you!
 ```
 
-### MEMBERSHIP_RENEWED
+## MEMBERSHIP_RENEWED
 
 Pohja: email
 
@@ -179,7 +179,7 @@ Your library,
 [% branch.branchname %]
 ```
 
-### PRES_TRAIN_ITEM
+## PRES_TRAIN_ITEM
 
 Pohja: Print
 
