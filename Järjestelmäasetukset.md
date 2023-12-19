@@ -77,23 +77,6 @@ Meille vanha asetus, jolla voi määrittää, mitä tapahtuu niteiden notforloan
 
 Asetuksella määritetään, käytetäänkö asiakashaussa Alkaa- vai Sisältyy-hakua.
 
-## Poistuneet järjestelmäasetukset
-
-Seuraavat järjestelmäasetukset ovat poistuneet:
-
-### Versio 23.05
-
-* AutoEmailPrimaryAddress (replaced by EmailFieldPrimary)
-* AutomaticWrongTransfer (replaced by AutomaticConfirmTransfer)
-* GDPR_Policy (replaced by PrivacyPolicyConsent)
-* ManInvInNoissuesCharge
-  * Korvattu Maksutyypeissä Included in NoissueCharge-valinnalla
-* RentalsInNoissuesCharge
-
-### Versio 23.05.02
-
-* AllowOfflineCirculation
-
 ## Versio 23.11
 
 ### Uudet järjestelmäasetukset
@@ -222,7 +205,24 @@ Asetuksella voi määrittää niteen hyllypaikan vaihtumaan toiseksi, kun nide l
 
 Liittyy asetukseen showLastPatron. Asetuksella voi määrittää, kuinka monen edelliseen asiakkaan tiedot näytetään Viimeisin asiakas -valikossa. 
 
-### Poistuneet järjestelmäasetukset
+## Poistuneet järjestelmäasetukset
+
+Seuraavat järjestelmäasetukset ovat poistuneet:
+
+### Versio 23.05
+
+* AutoEmailPrimaryAddress (replaced by EmailFieldPrimary)
+* AutomaticWrongTransfer (replaced by AutomaticConfirmTransfer)
+* GDPR_Policy (replaced by PrivacyPolicyConsent)
+* ManInvInNoissuesCharge
+  * Korvattu Maksutyypeissä Included in NoissueCharge-valinnalla
+* RentalsInNoissuesCharge
+
+### Versio 23.05.02
+
+* AllowOfflineCirculation
+
+### Versio 23.11
 
 * AllowOfflineCirculation
 * OPACResultsSidebar
