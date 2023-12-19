@@ -35,7 +35,7 @@ Please note that the attached file is a MARC bibliographic records file which ca
 
 ### Suomeksi
 
-Pohja: email
+Pohja: email<br />
 HTML: kyllä
 
 ```
