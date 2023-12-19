@@ -90,7 +90,7 @@ Seuraavat järjestelmäasetukset ovat poistuneet:
   * Korvattu Maksutyypeissä Included in NoissueCharge-valinnalla
 * RentalsInNoissuesCharge
 
-## Versio 23.05.02
+### Versio 23.05.02
 
 * AllowOfflineCirculation
 
@@ -98,14 +98,38 @@ Seuraavat järjestelmäasetukset ovat poistuneet:
 
 ### Uudet järjestelmäasetukset
 
-* AcquisitionsDefaultEMailAddress
-* AcquisitionsDefaultReplyTo
-* AdditionalFieldsInZ3950ResultAuthSearch
-* AuthorLinkSortBy
-* AuthorLinkSortOrder
-* AutomaticCheckinAutoFill
-* CalculateFundValuesIncludingTax
-* CancelOrdersInClosedBaskets
+#### AcquisitionsDefaultEMailAddress
+
+Asetukseen voi määrittää sähköpostiosoitteen, jota käytetään lähettäjäosoitteena, kun lähetetään viestejä tilauksista ja niiden reklamaatioista. Jos tämä on tyhjä, käytetään ensimmäistä määritettyä osoitetta näistä: kirjaston osoite, KohaAdminEmailAddress.
+
+#### AcquisitionsDefaultReplyTo
+
+Asetukseen voi määrittää sähköpostiosoitteen, jota käytetään vastausoitteena, kun lähetetään viestejä tilauksista ja niiden reklamaatioista. Jos tämä on tyhjä, käytetään ensimmäistä määritettyä osoitetta näistä: kirjaston vastausosoite, kirjaston osoite, ReplytoDefault, KohaAdminEmailAddress.
+
+#### AdditionalFieldsInZ3950ResultAuthSearch
+
+Asetuksessa voi määrittää, mitä lisäkenttiä näytetään, kun haetaan auktoriteettejä Z39.50-haulla.
+
+#### AuthorLinkSortBy
+
+Asetuksella määritetään, mihin järjestykseen auktoriteettien hakututulokset järjestetään, kun klikataan auktoriteettilinkkiä esim. perustiedot-näytöllä.
+
+#### AuthorLinkSortOrder
+
+Liittyy yllä olevaan asetukseen. Määrittää, järjestetäänkö tulokset nousevasti vai laskevasti.
+
+#### AutomaticCheckinAutoFill
+
+Asetuksella määritetään, täyttyvätkö varaukset automaattisesti, kun käytetään automaattista palautustoimintoa eli misc/cronjobs/automatic_checkin.pl ajastettua ajoa.
+
+#### CalculateFundValuesIncludingTax
+
+Asetuksella määritetään, lasketaanko budjetissa Käytetty ja Tilattu -sarakkeiden summiin mukaan verot. Jos tähän laittaa, että lasketaan, ohittaa se toimittajan tietoihin tehdyn määrityksen (oli se mitä vaan).
+
+#### CancelOrdersInClosedBaskets
+
+Asetuksella määritetään, voiko suljettujen tilauskorien tilauksia perua. Jos tähän laittaa, että voi perua, ei tarvitse ensin avata tilauskoria ensin.
+
 * ChildNeedsGuarantor
 * CookieConsent
 * CookieConsentedJS
