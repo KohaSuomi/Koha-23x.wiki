@@ -44,7 +44,7 @@ HTML: kyllä
 [%- USE Koha -%]
 [%- PROCESS 'html_helpers.inc' -%]
 Hei,<br><br>
-[% borrower.firstname | html %] [% borrower.surname | html %] lähetti sinulle listan.<br>
+[% borrower.firstname | html %] [% borrower.surname | html %] lähetti sinulle korinsa sisällön.<br>
 Huomio, että liitteenä oleva tiedosto sisältää MARC-tietueita, jotka voidaan ladata bibliografisten tietueiden hallintaohjelmiin kuten EndNote, Reference Manager tai ProCite.<br>
 [% IF ( comment ) %]<hr><br>[% comment | html | html_line_break %]<br><br>[% END %]<hr>
 <ol>[% FOREACH biblio IN biblios %]<li>
