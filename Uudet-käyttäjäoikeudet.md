@@ -1,1 +1,4 @@
-loggedinlibrary - sallitaan käyttäjän vaihtaa oma kirjautumiskirjasto
+manage_bookings
+edit_any_item
+issue_manage
+edit_public_list_contents
