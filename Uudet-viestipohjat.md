@@ -261,7 +261,10 @@ Kiitos!
 
 ## HOLDDGST
 
+### Englanti
+
 Pohja: email
+HTML: ei
 
 ```
 You have one or more holds available for pickup:
@@ -277,6 +280,24 @@ Waiting at: [% hold.branch.branchname %]
 [% hold.branch.branchcity %] [% hold.branch.branchzip %]
 ----
 Thank you!
+```
+
+### Suomeksi
+
+Pohja: sähköposti
+
+```
+Sinulla on useampi varaus noudettavissa:
+----
+Teos: [% hold.biblio.title %]
+Tekijä: [% hold.biblio.author %]
+Tullut noudettavaksi: [% hold.waitingdate %]
+Viimeinen noutopäivä: [% hold.expirationdate %]
+Noutokirjasto: [% hold.branch.branchname %]
+[% hold.branch.branchaddress1 %]
+[% hold.branch.branchzip %] [% hold.branch.branchcity %]
+----
+Kiitos!
 ```
 
 ## HOLDPLACED_PATRON
