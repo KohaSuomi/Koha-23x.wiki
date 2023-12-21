@@ -169,6 +169,7 @@ Voit käsitellä virheilmoituksen <a href='[%- Koha.Preference('staffClientBaseU
 
 Viestipohja liittyy uuteen Kuvailutietojen virheet -toimintoon. Tämä viesti lähtee virheilmoituksen tekijälle, kun ongelma ratkaistaan.
 
+### Englanniksi
 ```
 [%- PROCESS 'html_helpers.inc' -%]
 Dear [%- INCLUDE 'patron-title.inc' patron => ticket_update.ticket.reporter -%],<br>
@@ -179,6 +180,23 @@ The following comment was left: <br>
 [%- ticket_update.message -%]<br>
 <br>
 Thank you
+```
+
+### Suomeksi
+
+HTML: Kyllä<br<br />
+Pohja: sähköposti
+
+```
+[%- PROCESS 'html_helpers.inc' -%]
+Hei [%- INCLUDE 'patron-title.inc' patron => ticket_update.ticket.reporter -%],<br>
+<br>
+Virheilmoituksesi [%- INCLUDE 'biblio-title.inc' biblio=ticket_update.ticket.biblio link = 0 -%] on nyt merkitty ratkaistuksi.<br>
+<br>
+Ilmoitukseen lisättiin seuraava kommentti: <br>
+[%- ticket_update.message -%]<br>
+<br>
+Kiitos!
 ```
 
 ## TICKET_UPDATE
