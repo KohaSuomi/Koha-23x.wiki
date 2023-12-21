@@ -114,6 +114,24 @@ You reported: <br>
 <br>
 Thank you
 ```
+
+### Suomeksi
+
+HTML: Kyllä<br />
+Pohja: sähköposti
+
+```
+[%- PROCESS 'html_helpers.inc' -%]
+Hei [%- INCLUDE 'patron-title.inc' patron => ticket.reporter -%],<br>
+<br>
+Kiitos virheilmoituksestasi liittyen tietueeseen [%- INCLUDE 'biblio-title.inc' biblio=ticket.biblio link = 0 -%].<br>
+<br>
+Ilmoituksesi: <br>
+[%- ticket.body -%]<br>
+<br>
+Kiitos!
+```
+
 ## TICKET_NOTIFY
 
 Viestipohja liittyy uuteen Kuvailutietojen virheet -toimintoon. Tämä viesti lähtee CatalogerEmails-järjestelmäasetuksessa määritettyyn osoitteeseen, kun tehdään uusi virheilmoitus.
