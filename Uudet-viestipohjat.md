@@ -1,8 +1,10 @@
 # Uudet viestipohjat
 
+HUOM! Näitä viestipohjia ei ole vielä testattu (tilanne 21.12.2023).
+
 ## CART
 
-Korin voi lähettää sähköpostina ja nyt sen viestipohja on tehty muokattavaksi työkalujen viestipohjien kautta. Aiemmin se oli ns. kovakoodattu. Alla kopioituna yhteisön oletusviesti.
+Korin voi lähettää sähköpostina ja nyt sen viestipohja on tehty muokattavaksi työkalujen viestipohjien kautta. Aiemmin se oli ns. kovakoodattu. Alla kopioituna yhteisön oletusviesti ja se käännettynä suomeksi.
 
 ### Englanniksi
 
