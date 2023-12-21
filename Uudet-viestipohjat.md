@@ -302,6 +302,8 @@ Kiitos!
 
 ## HOLDPLACED_PATRON
 
+### Englanniksi
+
 Pohja: email
 
 ```
@@ -309,6 +311,20 @@ Hello [% borrower.firstname %] [% borrower.surname %] ([% borrower.cardnumber %]
 Your hold on [% hold.biblio.title %] ([% hold.biblio.id %]) has been confirmed.
 You will be notified by the library when your item is available for pickup.
 Thank you!
+```
+
+### Suomeksi
+
+Pohja: sähköposti
+
+```
+Hei [% borrower.firstname %] [% borrower.surname %] ([% borrower.cardnumber %]),
+
+Olet tehnyt varauksen teokseen [% hold.biblio.title %] ([% hold.biblio.id %]).
+
+Saat uuden ilmoituksen, kun teos on noudettavissa.
+
+Kiitos!
 ```
 
 ## MEMBERSHIP_RENEWED
