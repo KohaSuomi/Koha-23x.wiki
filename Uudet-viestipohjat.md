@@ -364,6 +364,8 @@ Terveisin
 
 ## PRES_TRAIN_ITEM
 
+### Englanniksi
+
 Pohja: Print
 
 ```
@@ -376,6 +378,30 @@ Sent on: [% train.sent_on | $KohaDates %]
 [% train.default_processing.name %]
 
 Item number #[% train_item.user_train_item_id %]
+
+[% FOREACH item_attribute IN train_item.attributes %]
+    [%~ SET value = item_attribute.value ~%]
+    [%~ IF item_attribute.processing_attribute.type == 'authorised_value' ~%]
+        [%~ SET value = AuthorisedValues.GetByCode(item_attribute.processing_attribute.option_source, item_attribute.value) ~%]
+    [%~ END ~%]
+    [% item_attribute.processing_attribute.name %]: [% value %]
+[% END %]
+```
+
+### Suomeksi
+
+Pohja: Tuloste
+
+```
+[%~ USE AuthorisedValues ~%]
+[%~ SET train = train_item.train ~%]
+[%~ SET item = train_item.catalogue_item ~%]
+Käsittelyerän nimi: [% train.name %]
+Lähetetty: [% train.sent_on | $KohaDates %]
+
+[% train.default_processing.name %]
+
+Nidenumero #[% train_item.user_train_item_id %]
 
 [% FOREACH item_attribute IN train_item.attributes %]
     [%~ SET value = item_attribute.value ~%]
