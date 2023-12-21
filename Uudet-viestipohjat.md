@@ -136,6 +136,8 @@ Kiitos!
 
 Viestipohja liittyy uuteen Kuvailutietojen virheet -toimintoon. Tämä viesti lähtee CatalogerEmails-järjestelmäasetuksessa määritettyyn osoitteeseen, kun tehdään uusi virheilmoitus.
 
+### Englanniksi
+
 ```
 [%- PROCESS 'html_helpers.inc' -%]
 [%- USE Koha -%]
@@ -146,6 +148,22 @@ Dear cataloger,<br>
 <br>
 You can mark this concern as resolved from the <a href='[%- Koha.Preference('staffClientBaseURL') -%]/cgi-bin/koha/cataloguing/concerns.pl'>concern management page</a>.
 ```
+### Suomeksi
+
+HTML: kyllä<br />
+Pohja: sähköposti
+
+```
+[%- PROCESS 'html_helpers.inc' -%]
+[%- USE Koha -%]
+Hyvä kuvailija,<br>
+[%- INCLUDE 'patron-title.inc' patron => ticket.reporter -%] ilmoitti virheen liittyen tietueeseen <a href='[%- Koha.Preference('staffClientBaseURL') -%]/cgi-bin/koha/catalogue/detail.pl?biblionumber=[% ticket.biblio.biblionumber %]' >[%- INCLUDE 'biblio-title.inc' biblio=ticket.biblio link = 0 -%]</a><br>
+<br>
+[%- ticket.body -%]<br>
+<br>
+Voit käsitellä virheilmoituksen <a href='[%- Koha.Preference('staffClientBaseURL') -%]/cgi-bin/koha/cataloguing/concerns.pl'>Virheilmoitusten hallinnassa</a>.
+```
+
 
 ## TICKET_RESOLVE
 
