@@ -4,6 +4,11 @@
 
 Korin voi lähettää sähköpostina ja nyt sen viestipohja on tehty muokattavaksi työkalujen viestipohjien kautta. Aiemmin se oli ns. kovakoodattu. Alla kopioituna yhteisön oletusviesti.
 
+### Englanniksi
+
+HTML: kyllä<br />
+Pohja: email
+
 ```
 [%- USE Branches -%]
 [%- USE AuthorisedValues -%]
@@ -70,6 +75,11 @@ Huomio, että liitteenä oleva tiedosto sisältää MARC-tietueita, jotka voidaa
 
 Myös listan voi lähettää sähköpostilla ja viestin sisältö on ollut aiemmin kovakoodattu. Nyt se on tuotu muokattavaksi työkaluihin viestipohjiin. Alla yhteisön oletusviesti.
 
+### Englanniksi
+
+HTML: kyllä<br />
+Pohja: email
+
 ```
 [%- USE Branches -%]
 [%- USE AuthorisedValues -%]
@@ -102,6 +112,11 @@ Please note that the attached file is a MARC bibliographic records file which ca
 ## TICKET_ACKNOWLEDGE
 
 Viestipohja liittyy uuteen Kuvailutietojen virheet -toimintoon. Tämä viesti lähtee virheilmoituksen tehneelle.
+
+### Englanniksi
+
+HTML: kyllä<br />
+Pohja: email
 
 ```
 [%- PROCESS 'html_helpers.inc' -%]
@@ -138,6 +153,9 @@ Viestipohja liittyy uuteen Kuvailutietojen virheet -toimintoon. Tämä viesti l�
 
 ### Englanniksi
 
+HTML: kyllä<br />
+Pohja: email
+
 ```
 [%- PROCESS 'html_helpers.inc' -%]
 [%- USE Koha -%]
@@ -170,6 +188,10 @@ Voit käsitellä virheilmoituksen <a href='[%- Koha.Preference('staffClientBaseU
 Viestipohja liittyy uuteen Kuvailutietojen virheet -toimintoon. Tämä viesti lähtee virheilmoituksen tekijälle, kun ongelma ratkaistaan.
 
 ### Englanniksi
+
+HTML: kyllä<br />
+Pohja: email
+
 ```
 [%- PROCESS 'html_helpers.inc' -%]
 Dear [%- INCLUDE 'patron-title.inc' patron => ticket_update.ticket.reporter -%],<br>
@@ -203,6 +225,11 @@ Kiitos!
 
 Viestipohja liittyy uuteen Kuvailutietojen virheet -toimintoon. Tämä viesti lähtee virheilmoituksen tekijälle, kun virheilmoitukseen lisätään kommentti.
 
+### Englanniksi
+
+HTML: kyllä<br />
+Pohja: email
+
 ```
 [%- PROCESS 'html_helpers.inc' -%]
 Dear [%- INCLUDE 'patron-title.inc' patron => ticket_update.ticket.reporter -%],<br>
@@ -213,6 +240,22 @@ The following comment was left: <br>
 [%- ticket_update.message -%]<br>
 <br>
 Thank you
+```
+### Suomeksi
+
+HTML: kyllä<br />
+Pohja: sähköposti
+
+```
+[%- PROCESS 'html_helpers.inc' -%]
+Hei [%- INCLUDE 'patron-title.inc' patron => ticket_update.ticket.reporter -%],<br>
+<br>
+Virheilmoitustasi [%- INCLUDE 'biblio-title.inc' biblio=ticket_update.ticket.biblio link = 0 -%] on muokattu.<br>
+<br>
+Ilmoitukseen lisättiin seuraava kommentti:<br>
+[%- ticket_update.message -%]<br>
+<br>
+Kiitos!
 ```
 
 
