@@ -329,6 +329,8 @@ Kiitos!
 
 ## MEMBERSHIP_RENEWED
 
+### Englanniksi
+
 Pohja: email
 
 ```
@@ -342,6 +344,20 @@ An enrollment fee of [% borrower.category.enrolmentfee | $Price with_symbol => 1
 Thank you,
 
 Your library,
+
+[% branch.branchname %]
+```
+
+### Suomeksi
+
+Pohja: sähköposti
+
+```
+Hei [% borrower.firstname %] [% borrower.surname %],
+
+Kirjastokorttisi voimassaoloaika on uusittu. Uusi vanhentumispäivämäärä on: [% borrower.dateexpiry %].
+
+Terveisin
 
 [% branch.branchname %]
 ```
