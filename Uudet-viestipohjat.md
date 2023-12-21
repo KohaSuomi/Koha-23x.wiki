@@ -75,7 +75,7 @@ Huomio, että liitteenä oleva tiedosto sisältää MARC-tietueita, jotka voidaa
 
 ## LIST
 
-Myös listan voi lähettää sähköpostilla ja viestin sisältö on ollut aiemmin kovakoodattu. Nyt se on tuotu muokattavaksi työkaluihin viestipohjiin. Alla yhteisön oletusviesti.
+Myös listan voi lähettää sähköpostilla ja viestin sisältö on ollut aiemmin kovakoodattu. Nyt se on tuotu muokattavaksi työkaluihin viestipohjiin. Alla yhteisön oletusviesti ja se käännettynä suomeksi.
 
 ### Englanniksi
 
