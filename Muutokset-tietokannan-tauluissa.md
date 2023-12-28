@@ -1,0 +1,1 @@
+Muutokset tietokannan tauluissa ja uudet taulut
