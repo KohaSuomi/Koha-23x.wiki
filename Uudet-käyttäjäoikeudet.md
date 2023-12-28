@@ -15,3 +15,11 @@ Antaa oikeuden käsitellä hankinnassa toimittajien ongelmia.
 ## edit_public_list_contents
 
 Antaa oikeuden muokata julkisten listojen sisältöjä.
+
+## loggedinlibrary
+
+Antaa käyttäjälle oikeuden muuttaa kirjautumiskirjastoa.
+
+## preservation
+
+Antaa pääsyn Eräkäsittelyt-toimintoon.
