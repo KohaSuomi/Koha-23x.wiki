@@ -20,6 +20,8 @@ Antaa oikeuden muokata julkisten listojen sisältöjä.
 
 Antaa käyttäjälle oikeuden muuttaa kirjautumiskirjastoa.
 
+HUOM! Asetataan automaattisesti kaikille käyttäjille, joilla on "Staff access"- eli "catalogue"-oikeus
+
 ## preservation
 
 Antaa pääsyn Eräkäsittelyt-toimintoon.
