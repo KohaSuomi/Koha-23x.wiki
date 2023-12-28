@@ -114,6 +114,10 @@ Kuvailuun on lisätty tietueen muokkaukseen nappi, jolla pystyy helposti vaihtam
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/65c293fe-a093-4f89-b391-4e18e74b1647)
 
+#### Kuvailutietojen virheilmoitukset
+
+Uusi toiminto, jossa virkailijat (ja asiakkaat, jos käytössä olisi Kohan oma verkkokirjasto) pystyvät ilmoittamaan kuvailutietueessa olevasta virheestä.
+
 ### Lainaus ja palautus
 
 #### Rajoitteisiin näkymään lisäämispäivä
