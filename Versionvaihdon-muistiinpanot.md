@@ -1,3 +1,18 @@
+# Työjärjestys
+
+* Disabloidaan tuotannon cronit ettei ne yritä pinkoa pystyyn liian aikaisin kontin noston jälkeen
+* Otetaan checksum pois päältä
+* Pysäytetään prod-roolissa olevat kontit
+* Kopioidaan koha-next rootfs uudeksi koha-prod:iksi (koha-prod-next)
+* Nimetään vanha koha-prod rootfs uudelleen esimerkiksi koha-prod.22x
+* Nimetään koha-prod-next koha-prod:iksi
+* Nostetaan prod-kontit
+* Päivitetään tietokanta
+* Varmistetaan, että konfissa on asetus <bcrypt_setting> sekä <encryption_key>
+  * jos ei, luodaan avain htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/' ja lisätään konfiin <bcrypt_setting>/<encryption_key>
+* Resetoidaan mäppäykset ja ajetaan uudelleenindeksoinnit.
+
+
 # Ratkaistavat ongelmat
 
 * .po-filut pois Koha-hakemiston alta
