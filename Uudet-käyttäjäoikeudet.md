@@ -6,6 +6,8 @@ Antaa pääsyn Eräkäsittelyt-moduuliin.
 
 Antaa oikeuden muokata niteitä, joiden muokkaus muuten olisi rajoitettu.
 
+HUOM! Tämä oikeus asetetaan automaattisesti tietokantapäivityksen yhteydessä kaikille käyttäjille, joilla on "edit_items"-oikeus.
+
 ## issue_manage
 
 Antaa oikeuden käsitellä hankinnassa toimittajien ongelmia.
