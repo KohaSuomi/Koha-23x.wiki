@@ -8,6 +8,20 @@ statistics-tauluun on lisätty uusi sarake _interface_.
 
 action_logs-tauluun on lisätty uusi sarake _trace_.
 
+### virtualshelves
+
+virtualshelves-tauluun on lisätty uusi sarake _allow_change_from_permitted_staff_.
+
+Toimii yhdessä uuden oikeuden _edit_public_list_contents_ kanssa. 
+
+### additional_fields
+
+action_logs-tauluun on lisätty uusi sarake _marcfield_mode_.
+
+### virtualshelfcontents
+
+virtualshelfcontents-taulusta on poistettu sarake _flags_.
+
 ## Uudet taulut
 
 ### additional_contents_localizations
