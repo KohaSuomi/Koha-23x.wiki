@@ -24,11 +24,11 @@ virtualshelfcontents-taulusta on poistettu sarake _flags_.
 
 ### aqorders
 
-aqorders-taulussa sarake _subscriptionid_ asetetaan NULL:iksi, kun tilaus poistetaan
+aqorders-taulussa sarake _subscriptionid_ asetetaan NULL:iksi, kun tilaus poistetaan.
 
 ### restriction_types
 
-restriction_types-taulussa uudet sarakkeet _lift_after_payment_ ja _fee_limit_
+restriction_types-taulussa uudet sarakkeet _lift_after_payment_ ja _fee_limit_.
 
 ## Uudet taulut
 
