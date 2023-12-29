@@ -1,19 +1,13 @@
 ## Asiakastiedot
 
+### Suositeltavat
+
 Suositeltava:
 ```
 /* Säädä Viesti asiakkaalle -viestin väriä */
 #messages.circmessage span { color:#009900; font-weight: bold;}
 #messages.circmessage span.circ-hlt { color:#cc0000; }
 ```
-
-Vapaaehtoinen:
-```
-/* Piilota Näytä takaajalle lainat ja Näytä takaajalle maksut -tiedot asiakkaan Tiedot-sivulta */
-#patron-privacyguarantor + li { display: none; }
-#patron-privacyguarantor { display: none; }
-```
-
 Suositeltava:
 ```
 /* Piilota Tiedot-sivulla Alternative contact / Vaihtoehtoinen yhteys -osio */ 
@@ -26,33 +20,6 @@ Suositeltava:
 /* Piilota asiakkaan tiedot -sivulta Alternate address/ Vaihtoehtoinen osoite -osio */
 #patron-alternate-address,
 #patron-alternate-address + div { display:none; }
-```
-
-Vapaaehtoinen:
-```
-/* Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto */ 
-body#pat_moremember.pat ul.dropdown-menu li:nth-child(1) a.printslip {display: none}
-body#circ_circulation.circ ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
-```
-
-Vapaaehtoinen:
-```
-/* Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet */ 
-body#pat_moremember.pat ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
-body#circ_circulation.circ ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
-```
-
-Vapaaehtoinen:
-```
-/* Piilota Tarkasta edelliset lainat -kohta asiakkaan muokkauksesta */
-body#pat_memberentrygen.pat label[for="checkprevcheckout"] { display:none; }
-body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
-```
-
-Vapaaehtoinen:
-```
-/* Piilota asiakkaan tiedot -sivulta "Tarkasta edelliset lainat" -kohta */
-body#pat_moremember.pat li#patron-checkprev { display: none; }
 ```
 
 Suositeltava:
@@ -125,12 +92,6 @@ body#pat_borraccount button.refund-action { display: none; }
 body#pat_borraccount a.void-action { display: none; }
 ```
 
-Tutkittava, voisiko Salasana vanhenee -kenttää hyödyntää.
-```
-/* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
-body#pat_memberentrygen.pat fieldset#memberentry_userid.rows { display: none; }
-```
-
 Suositeltava:
 ```
 /*Käyttäjänimi-kentän piilotus salasananvaihto-sivulla*/
@@ -138,6 +99,54 @@ Suositeltava:
 form[action="/cgi-bin/koha/members/member-password.pl"] ol li:nth-child(1) {
   display: none;
 }
+```
+
+Suositeltava, koska näistä ei saa tulla lainakieltoa:
+```
+/* Piilota Käyttäjätilin huomautukset asiakaslomakkeelta (Tarkista osoite ja Kadonnut kortti) */ 
+#pat_memberentrygen #memberentry_account_flags { display:none; }
+```
+
+### Vapaaehtoiset
+
+Vapaaehtoinen:
+```
+/* Piilota Näytä takaajalle lainat ja Näytä takaajalle maksut -tiedot asiakkaan Tiedot-sivulta */
+#patron-privacyguarantor + li { display: none; }
+#patron-privacyguarantor { display: none; }
+```
+
+Vapaaehtoinen:
+```
+/* Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto */ 
+body#pat_moremember.pat ul.dropdown-menu li:nth-child(1) a.printslip {display: none}
+body#circ_circulation.circ ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
+```
+
+Vapaaehtoinen:
+```
+/* Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet */ 
+body#pat_moremember.pat ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
+body#circ_circulation.circ ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
+```
+
+Vapaaehtoinen:
+```
+/* Piilota Tarkasta edelliset lainat -kohta asiakkaan muokkauksesta */
+body#pat_memberentrygen.pat label[for="checkprevcheckout"] { display:none; }
+body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
+```
+
+Vapaaehtoinen:
+```
+/* Piilota asiakkaan tiedot -sivulta "Tarkasta edelliset lainat" -kohta */
+body#pat_moremember.pat li#patron-checkprev { display: none; }
+```
+
+Tutkittava, voisiko Salasana vanhenee -kenttää hyödyntää.
+```
+/* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
+body#pat_memberentrygen.pat fieldset#memberentry_userid.rows { display: none; }
 ```
 
 Vapaaehtoinen:
@@ -173,14 +182,10 @@ body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value
  [value='21'], [value='22'], [value='23'], [value='24'], [value='25'], [value='26'], [value='27'], [value='28'], [value='29'], [value='30']) { display:none; }
 ```
 
-Suositeltava, koska näistä ei saa tulla lainakieltoa:
-```
-/* Piilota Käyttäjätilin huomautukset asiakaslomakkeelta (Tarkista osoite ja Kadonnut kortti) */ 
-#pat_memberentrygen #memberentry_account_flags { display:none; }
-```
-
 
 ## Lainaus ja palautus
+
+### Suositeltavat
 
 Suositeltava, parantaa suorituskykyä:
 ```
@@ -202,12 +207,7 @@ display: none;
 
 ## Asiakashaku
 
-Vapaaehtoinen:
-```
-/* Piilota Asiakkaat-sivulla hausta osoite-hakuvaihtoehto */
-body#pat_member #searchfieldstype option[value='full_address'] { display:none; }
-body#pat_member #searchfieldstype_filter option[value='full_address'] { display:none; }
-```
+### Suositeltavat
 
 Suositeltava:
 ```
@@ -238,6 +238,16 @@ Suositeltava:
 ```
 /* Piilota Asiakkaan pikalisäys -nappi */
 body#pat_member.pat div#quick-add-new-patron-button.btn-group { display: none; }
+```
+
+
+### Vapaaehtoiset
+
+Vapaaehtoinen:
+```
+/* Piilota Asiakkaat-sivulla hausta osoite-hakuvaihtoehto */
+body#pat_member #searchfieldstype option[value='full_address'] { display:none; }
+body#pat_member #searchfieldstype_filter option[value='full_address'] { display:none; }
 ```
 
 Vapaaehtoinen:
