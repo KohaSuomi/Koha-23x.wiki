@@ -1,6 +1,6 @@
 ## Asiakastiedot
 
-Suositeltu:
+Suositeltava:
 ```
 /* Säädä Viesti asiakkaalle -viestin väriä */
 #messages.circmessage span { color:#009900; font-weight: bold;}
@@ -14,14 +14,14 @@ Vapaaehtoinen:
 #patron-privacyguarantor { display: none; }
 ```
 
-Suositeltu:
+Suositeltava:
 ```
 /* Piilota Tiedot-sivulla Alternative contact / Vaihtoehtoinen yhteys -osio */ 
 #patron-alternative-contact,
 #patron-alternative-contact + div { display:none; }
 ```
 
-Suositeltu:
+Suositeltava:
 ```
 /* Piilota asiakkaan tiedot -sivulta Alternate address/ Vaihtoehtoinen osoite -osio */
 #patron-alternate-address,
@@ -32,6 +32,14 @@ Vapaaehtoinen:
 ```
 /* Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto */ 
 body#pat_moremember.pat ul.dropdown-menu li:nth-child(1) a.printslip {display: none}
+body#circ_circulation.circ ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
+```
+
+Vapaaehtoinen:
+```
+/* Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet */ 
+body#pat_moremember.pat ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
+body#circ_circulation.circ ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
 ```
 
 Vapaaehtoinen:
@@ -47,7 +55,7 @@ Vapaaehtoinen:
 body#pat_moremember.pat li#patron-checkprev { display: none; }
 ```
 
-Suositeltu:
+Suositeltava:
 ```
 /* Piilota asiakkaan muokkauksessa Yhteystiedot-boksista vihjeet näkyvistä */ 
 fieldset#memberentry_contact.rows div.hint { display: none; }
@@ -139,12 +147,56 @@ body#pat_memberentrygen.pat select#primary_contact_method.noEnterSubmit { displa
 body#pat_memberentrygen.pat label[for="primary_contact_method"] { display: none; }
 ```
 
+Vapaaehtoinen:
 ```
 /* Noutomuistutuksen piilotus asiakkaan muokkauksesta */
 body#pat_memberentrygen #memberentry_messaging_prefs table tbody tr:last-child { display:none; }
 ```
 
+Vapaaehtoinen:
 ```
 /* Noutomuistutuksen piilotus tiedot-sivulta */
 body#pat_moremember #patron-messaging-prefs table tbody tr:last-child { display:none; }
+```
+
+Vapaaehtoinen:
+```
+/* Piilota asiakkaan ikä tiedot-näytöllä */
+body#pat_moremember.pat span.age_years { display: none; }
+```
+
+Vapaaehtoinen:
+```
+/* Asiakkaan viestiasetukset, ennakkoilmoituksen viive-vaihtoehdoista arvot 0 ja 8-30 piiloon */
+body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value='9'], [value='10'],
+ [value='11'], [value='12'], [value='13'], [value='14'], [value='15'], [value='16'], [value='17'], [value='18'], [value='19'], [value='20'],
+ [value='21'], [value='22'], [value='23'], [value='24'], [value='25'], [value='26'], [value='27'], [value='28'], [value='29'], [value='30']) { display:none; }
+```
+
+Suositeltava, koska näistä ei saa tulla lainakieltoa:
+```
+/* Piilota Käyttäjätilin huomautukset asiakaslomakkeelta (Tarkista osoite ja Kadonnut kortti) */ 
+#pat_memberentrygen #memberentry_account_flags { display:none; }
+```
+
+
+## Lainaus ja palautus
+
+Suositeltava, parantaa suorituskykyä:
+```
+/* Piilota Näytä aina lainat reaaliaikaisesti / Always show checkouts immediately -täppä. Piilottaa sekä lainaus- että tiedot-näytöltä. */
+body#circ_circulation.circ input#issues-table-load-immediately { display: none; }
+body#circ_circulation.circ label[for="issues-table-load-immediately"] { display: none; }
+body#pat_moremember.pat input#issues-table-load-immediately { display: none; }
+body#pat_moremember.pat label[for="issues-table-load-immediately"] { display: none; }
+```
+
+
+## Asiakashaku
+
+Vapaaehtoinen:
+```
+/* Piilota Asiakkaat-sivulla hausta osoite-hakuvaihtoehto */
+body#pat_member #searchfieldstype option[value='full_address'] { display:none; }
+body#pat_member #searchfieldstype_filter option[value='full_address'] { display:none; }
 ```
