@@ -191,6 +191,14 @@ body#pat_moremember.pat input#issues-table-load-immediately { display: none; }
 body#pat_moremember.pat label[for="issues-table-load-immediately"] { display: none; }
 ```
 
+Suositeltava:
+```
+/* Piilota uusinta-nappi lainaus- ja palautus -näkymässä */
+body#circ_circulation-home a[href="/cgi-bin/koha/circ/renew.pl"] {
+display: none;
+}
+```
+
 
 ## Asiakashaku
 
@@ -200,3 +208,42 @@ Vapaaehtoinen:
 body#pat_member #searchfieldstype option[value='full_address'] { display:none; }
 body#pat_member #searchfieldstype_filter option[value='full_address'] { display:none; }
 ```
+
+Suositeltava:
+```
+/* Säädä Selaa sukunimen mukaan -kohdan kirjaimet isommaksi ja harvemmaksi */
+#pcard_members_search div.browse a,
+body#pat_member.pat div.browse a {
+  padding:0 0.35em;
+  font-size:larger;
+}
+```
+
+Suositeltava:
+```
+/* Säädä Selaa sukunimen mukaan -kohdan kirjaimien taustaväri toiseksi, kun hiiri viedään kirjaimen kohdalle */
+#pcard_members_search .browse a:hover,
+#pat_member .browse a:hover {
+  background-color: #f3f4f4;
+}
+```
+
+Suositeltava:
+```
+/* Piilota asiakashaun määrävalikosta "Kaikki"-vaihtoehto*/
+#memberresultst_length select option:last-child { display: none; }
+```
+
+Suositeltava:
+```
+/* Piilota Asiakkaan pikalisäys -nappi */
+body#pat_member.pat div#quick-add-new-patron-button.btn-group { display: none; }
+```
+
+Vapaaehtoinen:
+```
+/* Piilota asiakashausta valikosta Lajittelu-vaihtoehdot */
+body#pat_member.pat select#searchfieldstype_filter option[value='sort1'] { display:none; }
+body#pat_member.pat select#searchfieldstype_filter option[value='sort2'] { display:none; }
+```
+
