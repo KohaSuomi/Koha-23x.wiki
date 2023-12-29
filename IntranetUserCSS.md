@@ -2,33 +2,33 @@
 
 ### Suositeltavat
 
-Suositeltava:
+
 ```
 /* Säädä Viesti asiakkaalle -viestin väriä */
 #messages.circmessage span { color:#009900; font-weight: bold;}
 #messages.circmessage span.circ-hlt { color:#cc0000; }
 ```
-Suositeltava:
+
 ```
 /* Piilota Tiedot-sivulla Alternative contact / Vaihtoehtoinen yhteys -osio */ 
 #patron-alternative-contact,
 #patron-alternative-contact + div { display:none; }
 ```
 
-Suositeltava:
+
 ```
 /* Piilota asiakkaan tiedot -sivulta Alternate address/ Vaihtoehtoinen osoite -osio */
 #patron-alternate-address,
 #patron-alternate-address + div { display:none; }
 ```
 
-Suositeltava:
+
 ```
 /* Piilota asiakkaan muokkauksessa Yhteystiedot-boksista vihjeet näkyvistä */ 
 fieldset#memberentry_contact.rows div.hint { display: none; }
 ```
 
-Suositeltava:
+
 ```
 /* Asiakkaan tiedot -sivulla lainat-taulu */
 /* Piilota Poista myöhästymismaksut palautettaessa -täppä */
@@ -36,7 +36,7 @@ Suositeltava:
 #pat_moremember #issues-table input#exemptfine { display:none; }
 ```
 
-Suositeltava:
+
 ```
 /* Lainaus-sivulla Asiakkaan lainat-taulu */
 /* Piilota Poista myöhästymismaksut palautettaessa -täppä */
@@ -44,38 +44,38 @@ Suositeltava:
 #circ_circulation #issues-table input#exemptfine { display:none; }
 ```
 
-Suositeltava:
+
 ```
 /* Piilota asiakkaan tiedot -näytöltä osioiden muokkaa-napit. Jatkossa muokkaus onnistuu vain yläreunan Muokkaa-napista */
 body#pat_moremember a[href*="&step="] { display: none; }
 ```
 
-Suositeltava:
+
 ```
 /* Kirjoitussuojaa sotu-avain kenttä asiakkaan muokkauksessa. Vaihda patron_attr-kohtaan sopiva numero kimpan mukaan. */
 body#pat_memberentrygen.pat textarea#patron_attr_3 { pointer-events: none; }
 ```
 
-Suositeltava:
+
 ```
 /* Piilota Ei asiakas -takaaja -kohta asiakkaan muokkauksesta */
 body#pat_memberentrygen.pat fieldset#non_patron_guarantor.rows { display:none; }
 ```
 
-Suositeltava:
+
 ```
 /* Säädä Lisää viesti -popupissa valikon leveys kapeammaksi lainaus- ja tiedot-näytöillä */
 body#pat_moremember.pat.modal-open select#select_patron_messages { width: 556px; }
 body#circ_circulation.circ.modal-open select#select_patron_messages { width: 556px; }
 ```
 
-Suositeltava:
+
 ```
 /* Piilota ennakkoilmoituksen valinnasta 0 päivän keston. Käy lisäksi valitsemassa asiakastyyppien ylläpidossa asiakastyyppien viestiasetuksiin jotain muuta kuin 0 oletukseksi. Valinta tehtävä kaikille asiakastyypeille erikseen. */
 body#pat_memberentrygen.pat fieldset#memberentry_messaging_prefs.rows option[value='0'] { display:none; }
 ```
 
-Suositeltava:
+
 ```
 /* Piilota Luo hyvitys -välilehti asiakkaan maksuista */
 li.manualcredit { display: none; }
@@ -83,7 +83,7 @@ body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
   display: none;}
 ```
 
-Suositeltava:
+
 ```
 /* Piilota alennus, peruuta veloitus, luo hyvitys ja mitätöi maksutapahtuma -napit asiakkaan tilitapahtumat sivulta */
 body#pat_borraccount button.discount-action { display: none; }
@@ -92,7 +92,7 @@ body#pat_borraccount button.refund-action { display: none; }
 body#pat_borraccount a.void-action { display: none; }
 ```
 
-Suositeltava:
+
 ```
 /*Käyttäjänimi-kentän piilotus salasananvaihto-sivulla*/
 /* /cgi-bin/koha/members/member-password.pl?member=?????? */
@@ -109,35 +109,35 @@ Suositeltava, koska näistä ei saa tulla lainakieltoa:
 
 ### Vapaaehtoiset
 
-Vapaaehtoinen:
+
 ```
 /* Piilota Näytä takaajalle lainat ja Näytä takaajalle maksut -tiedot asiakkaan Tiedot-sivulta */
 #patron-privacyguarantor + li { display: none; }
 #patron-privacyguarantor { display: none; }
 ```
 
-Vapaaehtoinen:
+
 ```
 /* Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto */ 
 body#pat_moremember.pat ul.dropdown-menu li:nth-child(1) a.printslip {display: none}
 body#circ_circulation.circ ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
 ```
 
-Vapaaehtoinen:
+
 ```
 /* Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet */ 
 body#pat_moremember.pat ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
 body#circ_circulation.circ ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
 ```
 
-Vapaaehtoinen:
+
 ```
 /* Piilota Tarkasta edelliset lainat -kohta asiakkaan muokkauksesta */
 body#pat_memberentrygen.pat label[for="checkprevcheckout"] { display:none; }
 body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
 ```
 
-Vapaaehtoinen:
+
 ```
 /* Piilota asiakkaan tiedot -sivulta "Tarkasta edelliset lainat" -kohta */
 body#pat_moremember.pat li#patron-checkprev { display: none; }
@@ -149,32 +149,32 @@ Tutkittava, voisiko Salasana vanhenee -kenttää hyödyntää.
 body#pat_memberentrygen.pat fieldset#memberentry_userid.rows { display: none; }
 ```
 
-Vapaaehtoinen:
+
 ```
 /* Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta */
 body#pat_memberentrygen.pat select#primary_contact_method.noEnterSubmit { display: none; }
 body#pat_memberentrygen.pat label[for="primary_contact_method"] { display: none; }
 ```
 
-Vapaaehtoinen:
+
 ```
 /* Noutomuistutuksen piilotus asiakkaan muokkauksesta */
 body#pat_memberentrygen #memberentry_messaging_prefs table tbody tr:last-child { display:none; }
 ```
 
-Vapaaehtoinen:
+
 ```
 /* Noutomuistutuksen piilotus tiedot-sivulta */
 body#pat_moremember #patron-messaging-prefs table tbody tr:last-child { display:none; }
 ```
 
-Vapaaehtoinen:
+
 ```
 /* Piilota asiakkaan ikä tiedot-näytöllä */
 body#pat_moremember.pat span.age_years { display: none; }
 ```
 
-Vapaaehtoinen:
+
 ```
 /* Asiakkaan viestiasetukset, ennakkoilmoituksen viive-vaihtoehdoista arvot 0 ja 8-30 piiloon */
 body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value='9'], [value='10'],
@@ -196,7 +196,7 @@ body#pat_moremember.pat input#issues-table-load-immediately { display: none; }
 body#pat_moremember.pat label[for="issues-table-load-immediately"] { display: none; }
 ```
 
-Suositeltava:
+
 ```
 /* Piilota uusinta-nappi lainaus- ja palautus -näkymässä */
 body#circ_circulation-home a[href="/cgi-bin/koha/circ/renew.pl"] {
@@ -231,7 +231,7 @@ Jos varaus ei ole lainauskirjastossa
 
 ### Suositeltavat
 
-Suositeltava:
+
 ```
 /* Säädä Selaa sukunimen mukaan -kohdan kirjaimet isommaksi ja harvemmaksi */
 #pcard_members_search div.browse a,
@@ -241,7 +241,7 @@ body#pat_member.pat div.browse a {
 }
 ```
 
-Suositeltava:
+
 ```
 /* Säädä Selaa sukunimen mukaan -kohdan kirjaimien taustaväri toiseksi, kun hiiri viedään kirjaimen kohdalle */
 #pcard_members_search .browse a:hover,
@@ -250,13 +250,13 @@ Suositeltava:
 }
 ```
 
-Suositeltava:
+
 ```
 /* Piilota asiakashaun määrävalikosta "Kaikki"-vaihtoehto*/
 #memberresultst_length select option:last-child { display: none; }
 ```
 
-Suositeltava:
+
 ```
 /* Piilota Asiakkaan pikalisäys -nappi */
 body#pat_member.pat div#quick-add-new-patron-button.btn-group { display: none; }
@@ -265,14 +265,14 @@ body#pat_member.pat div#quick-add-new-patron-button.btn-group { display: none; }
 
 ### Vapaaehtoiset
 
-Vapaaehtoinen:
+
 ```
 /* Piilota Asiakkaat-sivulla hausta osoite-hakuvaihtoehto */
 body#pat_member #searchfieldstype option[value='full_address'] { display:none; }
 body#pat_member #searchfieldstype_filter option[value='full_address'] { display:none; }
 ```
 
-Vapaaehtoinen:
+
 ```
 /* Piilota asiakashausta valikosta Lajittelu-vaihtoehdot */
 body#pat_member.pat select#searchfieldstype_filter option[value='sort1'] { display:none; }
