@@ -1,57 +1,59 @@
 ## Asiakastiedot
 
+Suositeltu:
 ```
 /* Säädä Viesti asiakkaalle -viestin väriä */
 #messages.circmessage span { color:#009900; font-weight: bold;}
 #messages.circmessage span.circ-hlt { color:#cc0000; }
 ```
 
+Vapaaehtoinen:
 ```
 /* Piilota Näytä takaajalle lainat ja Näytä takaajalle maksut -tiedot asiakkaan Tiedot-sivulta */
 #patron-privacyguarantor + li { display: none; }
 #patron-privacyguarantor { display: none; }
 ```
 
+Suositeltu:
 ```
 /* Piilota Tiedot-sivulla Alternative contact / Vaihtoehtoinen yhteys -osio */ 
 #patron-alternative-contact,
 #patron-alternative-contact + div { display:none; }
 ```
 
+Suositeltu:
 ```
 /* Piilota asiakkaan tiedot -sivulta Alternate address/ Vaihtoehtoinen osoite -osio */
 #patron-alternate-address,
 #patron-alternate-address + div { display:none; }
 ```
 
+Vapaaehtoinen:
 ```
 /* Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto */ 
-#printsummary {display: none}
+body#pat_moremember.pat ul.dropdown-menu li:nth-child(1) a.printslip {display: none}
 ```
 
+Vapaaehtoinen:
 ```
 /* Piilota Tarkasta edelliset lainat -kohta asiakkaan muokkauksesta */
 body#pat_memberentrygen.pat label[for="checkprevcheckout"] { display:none; }
 body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
 ```
 
+Vapaaehtoinen:
 ```
 /* Piilota asiakkaan tiedot -sivulta "Tarkasta edelliset lainat" -kohta */
 body#pat_moremember.pat li#patron-checkprev { display: none; }
 ```
 
-```
-/* Piilota Luo hyvitys -välilehti asiakkaan maksuista */
-li.manualcredit { display: none; }
-body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
-  display: none;}
-```
-
+Suositeltu:
 ```
 /* Piilota asiakkaan muokkauksessa Yhteystiedot-boksista vihjeet näkyvistä */ 
 fieldset#memberentry_contact.rows div.hint { display: none; }
 ```
 
+Suositeltava:
 ```
 /* Asiakkaan tiedot -sivulla lainat-taulu */
 /* Piilota Poista myöhästymismaksut palautettaessa -täppä */
@@ -59,6 +61,7 @@ fieldset#memberentry_contact.rows div.hint { display: none; }
 #pat_moremember #issues-table input#exemptfine { display:none; }
 ```
 
+Suositeltava:
 ```
 /* Lainaus-sivulla Asiakkaan lainat-taulu */
 /* Piilota Poista myöhästymismaksut palautettaessa -täppä */
@@ -66,32 +69,46 @@ fieldset#memberentry_contact.rows div.hint { display: none; }
 #circ_circulation #issues-table input#exemptfine { display:none; }
 ```
 
+Suositeltava:
 ```
 /* Piilota asiakkaan tiedot -näytöltä osioiden muokkaa-napit. Jatkossa muokkaus onnistuu vain yläreunan Muokkaa-napista */
 body#pat_moremember a[href*="&step="] { display: none; }
 ```
 
+Suositeltava:
 ```
 /* Kirjoitussuojaa sotu-avain kenttä asiakkaan muokkauksessa. Vaihda patron_attr-kohtaan sopiva numero kimpan mukaan. */
 body#pat_memberentrygen.pat textarea#patron_attr_3 { pointer-events: none; }
 ```
 
+Suositeltava:
 ```
 /* Piilota Ei asiakas -takaaja -kohta asiakkaan muokkauksesta */
 body#pat_memberentrygen.pat fieldset#non_patron_guarantor.rows { display:none; }
 ```
 
+Suositeltava:
 ```
 /* Säädä Lisää viesti -popupissa valikon leveys kapeammaksi lainaus- ja tiedot-näytöillä */
 body#pat_moremember.pat.modal-open select#select_patron_messages { width: 556px; }
 body#circ_circulation.circ.modal-open select#select_patron_messages { width: 556px; }
 ```
 
+Suositeltava:
 ```
 /* Piilota ennakkoilmoituksen valinnasta 0 päivän keston. Käy lisäksi valitsemassa asiakastyyppien ylläpidossa asiakastyyppien viestiasetuksiin jotain muuta kuin 0 oletukseksi. Valinta tehtävä kaikille asiakastyypeille erikseen. */
 body#pat_memberentrygen.pat fieldset#memberentry_messaging_prefs.rows option[value='0'] { display:none; }
 ```
 
+Suositeltava:
+```
+/* Piilota Luo hyvitys -välilehti asiakkaan maksuista */
+li.manualcredit { display: none; }
+body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
+  display: none;}
+```
+
+Suositeltava:
 ```
 /* Piilota alennus, peruuta veloitus, luo hyvitys ja mitätöi maksutapahtuma -napit asiakkaan tilitapahtumat sivulta */
 body#pat_borraccount button.discount-action { display: none; }
@@ -100,20 +117,22 @@ body#pat_borraccount button.refund-action { display: none; }
 body#pat_borraccount a.void-action { display: none; }
 ```
 
+Tutkittava, voisiko Salasana vanhenee -kenttää hyödyntää.
 ```
 /* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
-body#pat_memberentrygen.pat #memberentry_userid {display:none}
+body#pat_memberentrygen.pat fieldset#memberentry_userid.rows { display: none; }
 ```
 
+Suositeltava:
 ```
 /*Käyttäjänimi-kentän piilotus salasananvaihto-sivulla*/
 /* /cgi-bin/koha/members/member-password.pl?member=?????? */
-/* Toimii 9.2.2023 */
 form[action="/cgi-bin/koha/members/member-password.pl"] ol li:nth-child(1) {
   display: none;
 }
 ```
 
+Vapaaehtoinen:
 ```
 /* Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta */
 body#pat_memberentrygen.pat select#primary_contact_method.noEnterSubmit { display: none; }
