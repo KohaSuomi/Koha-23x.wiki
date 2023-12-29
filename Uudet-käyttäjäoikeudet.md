@@ -25,3 +25,7 @@ HUOM! Asetataan automaattisesti kaikille käyttäjille, joilla on "Staff access"
 ## preservation
 
 Antaa pääsyn Eräkäsittelyt-toimintoon.
+
+## manage_item_editor_templates
+
+Antaa oikeuden muokata ja poistaa toisten luomia niteen muokkauspohjia.
