@@ -1,6 +1,6 @@
 ## manage_bookings
 
-Antaa pääsyn Eräkäsittelyt-moduuliin.
+Antaa oikeuden tehdä ennakkovarauksia.
 
 ## edit_any_item
 
