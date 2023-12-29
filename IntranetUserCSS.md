@@ -204,6 +204,28 @@ display: none;
 }
 ```
 
+### Epäselvät
+
+Piilota "Älä lainaa ja tulosta kuitti" -nappula lainauksessa
+
+Jos lainattavaan teokseen on varaus, antaa Koha ilmoituksen, jossa ilmoitetaan varauksesta ja pitää päättää, mitä tehdään. Yksi vaihtoehto on "Älä lainaa ja tulosta", joka tulostaa varauksen infokuitin (hold_slip). Varaus ei kuitenkaan jää kiinni eikä nide mene kuljetustilaan, joten kuitti on turha ja aiheuttaa ennemminkin hämmennystä, kun siihen tulostuu asiakkaan tiedot ja varauksen viimeinen voimassaolopäivä (yleensä parin vuoden päässä). Alla olevalla rimpsulla saa napin piiloon.
+
+Versio 22.11
+Tarpeellisuus: Vapaaehtoinen
+
+/* Piilota Älä lainaa ja tulosta kuitti -nappula */
+body#circ_circulation.circ button.print { display: none; }
+
+Versiossa 23.11:
+
+Jos varaus on lainauskirjastossa, 
+* tulostuu infokuitti, mutta ilman viimeistä noutopäivää
+* niteen sijaintikirjasto ei päivity
+
+Jos varaus ei ole lainauskirjastossa
+* tulostuu kuljetuskuitti
+* varaus menee kuljetettavaksi noutokirjastoon
+* nide ei mene kuljetettavaksi noutokirjastoon
 
 ## Asiakashaku
 
