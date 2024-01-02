@@ -204,6 +204,22 @@ display: none;
 }
 ```
 
+```
+/* Piilota Palautukset-sivulla palautusasetukset - varmista, ettei piilota muita vastaavia asetussäätöjä. Muuttunut versioon 23.11. */
+body#circ_returns.circ i.fa-solid.fa-sliders { display: none; }
+body#circ_returns.circ div#forgive-overdue-fines.circ-setting { display: none; }
+body#circ_returns.circ div#book-drop-mode.circ-setting { display: none; }
+body#circ_returns.circ div.forgive-manual-hold-fees.circ-setting { display: none; }
+```
+
+```
+/* Piilota varausruudusta asiakkaan yhteystiedot, kun käytössä automaattinen varauksen kiinni jääminen */ 
+body#circ_returns.circ div.dialog.message.hold-auto-filled ul li:nth-child(4) { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
+body#circ_returns.circ li.patronaddress1 { display: none; } 
+body#circ_returns.circ li.patroncity { display: none; } 
+body#circ_returns.circ a#boremail { display: none; }
+```
+
 ### Epäselvät
 
 Piilota "Älä lainaa ja tulosta kuitti" -nappula lainauksessa
