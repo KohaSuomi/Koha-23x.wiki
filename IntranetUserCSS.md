@@ -116,14 +116,14 @@ Suositeltava, koska näistä ei saa tulla lainakieltoa:
 #patron-privacyguarantor { display: none; }
 ```
 
-
+Muuttunut versioon 23.11:
 ```
 /* Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto */ 
 body#pat_moremember.pat ul.dropdown-menu li:nth-child(1) a.printslip {display: none}
 body#circ_circulation.circ ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
 ```
 
-
+Muuttunut versioon 23.11:
 ```
 /* Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet */ 
 body#pat_moremember.pat ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
@@ -204,8 +204,9 @@ display: none;
 }
 ```
 
+Muuttunut versioon 23.11:
 ```
-/* Piilota Palautukset-sivulla palautusasetukset - varmista, ettei piilota muita vastaavia asetussäätöjä. Muuttunut versioon 23.11. */
+/* Piilota Palautukset-sivulla palautusasetukset - varmista, ettei piilota muita vastaavia asetussäätöjä. */
 body#circ_returns.circ i.fa-solid.fa-sliders { display: none; }
 body#circ_returns.circ div#forgive-overdue-fines.circ-setting { display: none; }
 body#circ_returns.circ div#book-drop-mode.circ-setting { display: none; }
@@ -218,6 +219,32 @@ body#circ_returns.circ div.dialog.message.hold-auto-filled ul li:nth-child(4) { 
 body#circ_returns.circ li.patronaddress1 { display: none; } 
 body#circ_returns.circ li.patroncity { display: none; } 
 body#circ_returns.circ a#boremail { display: none; }
+```
+
+```
+/* Piilota varauksen popparista asiakkaan yhteystiedot, kun varausten automaattinen kiinni jääminen ei ole päällä. */
+body#circ_returns.circ.modal-open ul li:nth-child(4) { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
+body#circ_returns.circ.modal-open ul li:nth-child(5) { display: none; }  /* Kuljetettava muualle, sähköpostiosoite piiloon */
+body#circ_returns.circ.modal-open li.patronaddress1 { display: none; } /* Osoite piiloon */
+body#circ_returns.circ.modal-open li.patroncity { display: none; } /* Osoite piiloon */
+body#circ_returns.circ.modal-open a#boremail { display: none; } /* Varaus palautuskirjastossa, sähköpostiosoite piiloon */
+```
+
+```
+/* Piilota varauksen palauttamisen yhteydessä popparista Älä huomioi -nappi, noudettavana olevan varauksen palautuksen yhteydessä popparista Poista varaus -nappi ja Peru kuljetus -nappi. Käytössä on varausten automaattinen kiinni jääminen. */
+body#circ_returns.circ.modal-open button.btn.btn-default { display: none; } 
+body#circ_returns.circ.modal-open button.btn.btn-default.deny.cancel-hold { display: none; } 
+body#circ_returns.circ.modal-open button.btn.btn-default.approve { display: initial; }
+body#circ_returns.circ.modal-open button.btn.btn-default.print { display: initial; }
+body#circ_returns.circ.modal-open button.btn.btn-default.deny { display: initial; }
+body#circ_returns.circ.modal-open button.btn.btn-default.submit.openWin { display: initial; }
+```
+
+### Vapaaehtoiset
+
+```
+/* Säädä Laskutettu-merkintä palautuksessa isommaksi */
+p.problem.ret_nflupdate { font-weight: 500; font-size: 22px; }
 ```
 
 ### Epäselvät
@@ -247,7 +274,7 @@ Jos varaus ei ole lainauskirjastossa
 
 ### Suositeltavat
 
-
+Muuttunut versioon 23.11:
 ```
 /* Säädä Selaa sukunimen mukaan -kohdan kirjaimet isommaksi ja harvemmaksi */
 #pcard_members_search div.browse a,
@@ -281,7 +308,7 @@ body#pat_member.pat div#quick-add-new-patron-button.btn-group { display: none; }
 
 ### Vapaaehtoiset
 
-
+Muuttunut versioon 23.11:
 ```
 /* Piilota Asiakkaat-sivulla hausta osoite-hakuvaihtoehto */
 body#pat_member #searchfieldstype option[value='full_address'] { display:none; }
