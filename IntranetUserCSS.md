@@ -165,9 +165,9 @@ body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value
  [value='21'], [value='22'], [value='23'], [value='24'], [value='25'], [value='26'], [value='27'], [value='28'], [value='29'], [value='30']) { display:none; }
 ```
 
-### Maksut
+## Maksut
 
-#### Suositeltavat
+### Suositeltavat
 
 ```
 /* Piilota Luo hyvitys -välilehti asiakkaan maksuista */
@@ -183,6 +183,14 @@ body#pat_borraccount button.discount-action { display: none; }
 body#pat_borraccount button.cancel-action { display: none; }
 body#pat_borraccount button.refund-action { display: none; }
 body#pat_borraccount a.void-action { display: none; }
+```
+
+### Vapaaehtoiset
+
+```
+/* Piilota maksutyyppejä asiakkaan lisää maksu -toiminnosta */
+body#pat_maninvoice.pat option[value='NEW_CARD'] { display:none; }
+body#pat_maninvoice.pat option[value='LOST'] { display:none; }
 ```
 
 
@@ -325,3 +333,131 @@ body#pat_member.pat select#searchfieldstype_filter option[value='sort1'] { displ
 body#pat_member.pat select#searchfieldstype_filter option[value='sort2'] { display:none; }
 ```
 
+## Tiedonhaku
+
+### Suositeltavat
+
+```
+/* Rivien otsikot boldilla perustiedot-näytöllä. Selkeyttää näkymää. */
+.results_summary .label { color: #333; font-weight: bold }
+body#catalog_detail.catalog h5.author { font-weight: bold }
+```
+
+### Vapaaehtoiset
+
+```
+/* Piilota perustiedot-näytöltä kentät 336-338 */
+body#catalog_detail #content_type.results_summary { display: none; }
+```
+
+```
+/* Piilota perustiedot-näytöltä Osakohteet ja Näytä osakohteet -kohta kuvailutietojen osiosta. */
+body#catalog_detail span.results_summary.analytics.analytic_monograph { display: none; }
+body#catalog_detail span.results_summary.analytics.analytic_undefined { display: none; }
+```
+
+```
+/* Piilota Toimenpide-huomautus 583-kenttä perustiedot-näytöltä */
+span.results_summary.actionnote { display: none; }
+```
+
+```
+/* Tarkan haun Lisärajaukset-laatikon piilotus */ /* Toimii 17.2.2023 MLI */ /* Jos tämän laittaa päälle, menettää valikoihin lisätyt hakuehdot */
+#catalog_advsearch #subtype { display:none; }
+```
+
+```
+/* Piilota inventaarionumero-sarake nidehaun tuloksissa */
+body#catalog_itemsearch.catalog td:nth-child(13) { display: none; }
+body#catalog_itemsearch.catalog th#item_inventoryno { display: none; }
+```
+
+### Epäselvät
+
+En saa kansikuvan kokoa säätymään.
+
+Säädä kansikuvan kokoa
+
+Alla on kolme versiota, joilla voi säätää kansikuvien kokoa. Ensimmäinen versio vaikuttaa sekä hakutuloslista-sivulle että perustiedot-sivulle. Toinen vaikuttaa vain hakutulostilsta-sivulle ja kolmas perustiedot-näytölle.
+
+Tarpeellisuus: Suositeltava
+Versio 22.11
+
+Hakutuloslistalle ja perustiedot-näytölle:
+
+/* Säädä hakutuloslistan ja perustiedot-näytön kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */
+.bookcoverimg {
+  width: 150px;
+}
+
+Vain hakutuloslistalle:
+
+/* Säädä hakutuloslistan kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */
+body#catalog_results.catalog .bookcoverimg {
+  width: 150px;
+}
+
+Vain perustiedot-näytölle:
+
+/* Säädä perustiedotnäytön kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */
+body#catalog_detail.catalog .bookcoverimg {
+  width: 270px;
+}
+
+
+## Varaukset
+
+### Suositeltavat
+
+```
+/* Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan */
+body#circ_request.catalog div.browse { display: none; }
+```
+
+Muuttunut versiossa 23.11:
+```
+/* Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi. */
+body#circ_request.catalog label[for="always_show_holds"] { display:none; }
+body#circ_request.catalog input#always_show_holds { display:none; }
+body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
+```
+
+```
+/* Säädetään sitä, kuinka leveä näytön pitää olla, että taulukoista piilotetaan siirtyminen sivulta toiselle sivunumeroiden perusteella esim. varaustenteko-sivulla. Eli piilotetaan numerolinkit. */
+@media only screen and (min-width: 1000px) {
+    .dataTables_wrapper
+        .dataTables_paginate
+            span
+                .paginate_button,
+    .dataTables_wrapper
+        .dataTables_paginate
+            span
+                .ellipsis {
+                    display: inline-block;
+                }
+}
+```
+
+
+### Vapaaehtoiset
+
+```
+/* Lisää varauksenteko-sivulle huomautus valita noutokirjasto niteen kohdalta, jos tehdään nidevaraus. */
+body#circ_request.catalog div.top.pager:after {
+  content: "Valitse noutokirjasto niteen kohdalta, jos teet nidevarauksen.";
+  color:red;
+}
+```
+
+
+## Ei enää tarpeen
+
+```
+/* Tasaa otsikko ja tieto perustiedot-näytöllä samalle tasolle */
+.label { vertical-align: inherit; }
+```
+
+```
+/* Säädä perustiedot-näytön fonttikokoja isommaksi*/
+#catalogue_detail_biblio { font-size:larger; }
+```
