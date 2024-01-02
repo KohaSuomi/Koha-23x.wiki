@@ -77,23 +77,6 @@ body#pat_memberentrygen.pat fieldset#memberentry_messaging_prefs.rows option[val
 
 
 ```
-/* Piilota Luo hyvitys -välilehti asiakkaan maksuista */
-li.manualcredit { display: none; }
-body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
-  display: none;}
-```
-
-
-```
-/* Piilota alennus, peruuta veloitus, luo hyvitys ja mitätöi maksutapahtuma -napit asiakkaan tilitapahtumat sivulta */
-body#pat_borraccount button.discount-action { display: none; }
-body#pat_borraccount button.cancel-action { display: none; }
-body#pat_borraccount button.refund-action { display: none; }
-body#pat_borraccount a.void-action { display: none; }
-```
-
-
-```
 /*Käyttäjänimi-kentän piilotus salasananvaihto-sivulla*/
 /* /cgi-bin/koha/members/member-password.pl?member=?????? */
 form[action="/cgi-bin/koha/members/member-password.pl"] ol li:nth-child(1) {
@@ -180,6 +163,26 @@ body#pat_moremember.pat span.age_years { display: none; }
 body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value='9'], [value='10'],
  [value='11'], [value='12'], [value='13'], [value='14'], [value='15'], [value='16'], [value='17'], [value='18'], [value='19'], [value='20'],
  [value='21'], [value='22'], [value='23'], [value='24'], [value='25'], [value='26'], [value='27'], [value='28'], [value='29'], [value='30']) { display:none; }
+```
+
+### Maksut
+
+#### Suositeltavat
+
+```
+/* Piilota Luo hyvitys -välilehti asiakkaan maksuista */
+li.manualcredit { display: none; }
+body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
+  display: none;}
+```
+
+
+```
+/* Piilota alennus, peruuta veloitus, luo hyvitys ja mitätöi maksutapahtuma -napit asiakkaan tilitapahtumat sivulta */
+body#pat_borraccount button.discount-action { display: none; }
+body#pat_borraccount button.cancel-action { display: none; }
+body#pat_borraccount button.refund-action { display: none; }
+body#pat_borraccount a.void-action { display: none; }
 ```
 
 
