@@ -35,6 +35,16 @@ Tietokantaan ei enää hyväksytä laina- ja maksusääntöjä, joissa korvaussu
 `Upgrade to 23.06.00.010 [15:09:16]: Bug 33028 - Fix wrongly formatted values for monetary values in circulation rules`
 `ERROR - {UNKNOWN}: Circulation rules contain invalid monetary value`s
 
+Taulujen biblioitems ja deletedbiblioitems indeksin _publishercode_ (korjataan joko lisäämällä nolla-branch tai sitten lisätään oma korjaus).
+
+ERROR - {UNKNOWN}: DBI Exception: DBD::mysql::db do failed: BLOB/TEXT column 'publishercode' used in key specification without a key length at /home/koha/Koha/C4/Installer.pm line 781
+
+Muutokseen liittyvien asetusten poistaminen epäonnistuu. Yritetään joko korjata päivitys tai sitten poistetaan asetukset ennen varsinaista päivitystä.
+
+Upgrade to 22.12.00.047  [12:16:59]: Bug 32450 - Create a database flag for whether a debit type should be included in the noissuescharge block on circulation and remove redundant sysprefs.
+ERROR - {UNKNOWN}: DBI Exception: DBD::mysql::st execute failed: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')' at line 1 at /home/koha/Koha/C4/Installer.pm line 781
+
+
 ## Huomioitavaa tietokannoissa (korjattava ennen versionvaihtoa)
 
 ## Muuta huomioitavaa
