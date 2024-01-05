@@ -258,6 +258,13 @@ body#circ_returns.circ.modal-open button.btn.btn-default.submit.openWin { displa
 p.problem.ret_nflupdate { font-weight: 500; font-size: 22px; }
 ```
 
+Uusi versioon 23.11. Jos Palauta-sarake on piilossa, kannattaa myös Palauta valitut niteet -nappula piilottaa.
+```
+/* Piilota Palauta valitut niteet -nappula asiakkaan lainat -taulussa */
+body#circ_circulation.circ button#CheckinChecked.btn.btn-default { display: none; }
+body#pat_moremember.pat button#CheckinChecked.btn.btn-default { display: none; }
+```
+
 ### Epäselvät
 
 Piilota "Älä lainaa ja tulosta kuitti" -nappula lainauksessa
