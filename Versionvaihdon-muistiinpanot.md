@@ -23,6 +23,7 @@
 
 * version 6 tuki päättyy, meillä käytössä tällä hetkellä 6.8.9
 * versio päivitettävä verioon 7 tai 8
+* Hakutulosten järjestäminen 245-kentän mukaisesti -muutos vaatii mäppäysten resetoinnin ja uudelleenindeksoinnin ((koha-elasticsearch –rebuild -d -b -a )) Ennen kuin mäppäykset resetoidaan, pitää varmistaa, että omat muutokset mäppäyksiin on tallessa.
 
 # Tietokantamuutokset
 
