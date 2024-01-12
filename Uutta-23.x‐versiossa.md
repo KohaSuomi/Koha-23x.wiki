@@ -118,6 +118,18 @@ Kuvailuun on lisätty tietueen muokkaukseen nappi, jolla pystyy helposti vaihtam
 
 Uusi toiminto, jossa virkailijat (ja asiakkaat, jos käytössä olisi Kohan oma verkkokirjasto) pystyvät ilmoittamaan kuvailutietueessa olevasta virheestä.
 
+#### Niteiden muokkauksen rajoittaminen kirjastoryhmän  mukaan (ongelmallinen)
+
+Kirjastoryhmiin voi määrittää uuden asetuksen _Rajoita niteen muokkausta ryhmän mukaan_, jolla voidaan estää käyttäjää muokkaamasta ryhmään kuulumattomien kirjastojen niteitä. Ominaisuuteen liittyy myös uusi käyttäjäasetus _edit_any_item_, jolla pystyy sallimaan käyttäjälle myös kirjastoryhmän perusteella rajoitettujen niteiden muokkaaminen.
+
+Ominaisuus olisi hyvä, mutta siihen liittyy ongelma: Jos toiminnon laittaa päälle, katoaa tietueen perustiedot-näytöltä mahdollisuus valita niteet ja viedä ne esim. erätoimintoihin ja tarratulostukseen.
+
+Kirjastoryhmän uusi asetus:
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/d52c2023-950a-400f-940c-b8bcb938b519)
+
+Perustiedot-näytöllä kirjautumiskirjaston niteitä pystyy muokkaamaan, mutta ryhmään kuulumattomien kirjastojen niteitä ei pysty. Huomaa myös raksien puuttuminen.
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/374255ec-3c08-49a1-950b-5a3892ff6dea)
+
 ### Lainaus ja palautus
 
 #### Rajoitteisiin näkymään lisäämispäivä
