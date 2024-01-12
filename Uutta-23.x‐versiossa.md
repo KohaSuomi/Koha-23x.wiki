@@ -125,6 +125,7 @@ Kirjastoryhmiin voi määrittää uuden asetuksen _Rajoita niteen muokkausta ryh
 Ominaisuus olisi hyvä, mutta siihen liittyy ongelma: Jos toiminnon laittaa päälle, katoaa tietueen perustiedot-näytöltä mahdollisuus valita niteet ja viedä ne esim. erätoimintoihin ja tarratulostukseen.
 
 Kirjastoryhmän uusi asetus:
+
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/d52c2023-950a-400f-940c-b8bcb938b519)
 
 Perustiedot-näytöllä kirjautumiskirjaston niteitä pystyy muokkaamaan, mutta ryhmään kuulumattomien kirjastojen niteitä ei pysty. Huomaa myös raksien puuttuminen.
