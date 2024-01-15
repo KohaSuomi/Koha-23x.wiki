@@ -481,15 +481,15 @@ Kausijulkaisutilauksen tiedoissa:
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/0cf23cd0-4d9a-4c7c-af96-2013f3e5ce29)
 
+
+### Virkailijaliittymä
+
 #### ID ja tagi jokaiselle MARC-huomautuskentälle
 
 Jokaiselle MARC-huomautuskentälle on lisätty ID ja tagi, jolloin niiden ulkoasua voi helpommin muokata IntranetUserCSS:llä.
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/1924f8c0-b932-4e4f-93a7-aa11d17f8108)
 
-
-
-### Virkailijaliittymä
 
 #### Uusi käyttäjäoikeus kirjautumiskirjaston vaihtamiseen
 
@@ -521,7 +521,7 @@ Käsittelyeristä voi tulostaa myös halutessaan kuitteja.
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/91171fcb-421c-4636-8b80-b25746e54892)
 
-showLastPatron -jäerjestelmäasetuksen kaveriksi on tullut lisäksi showLastPatronCount-asetus, jolla voi määrittää, kuinka monen edellisen asiakkaan tiedot valikossa näytetään.
+showLastPatron -järjestelmäasetuksen kaveriksi on tullut lisäksi showLastPatronCount-asetus, jolla voi määrittää, kuinka monen edellisen asiakkaan tiedot valikossa näytetään.
 
 #### Hakupalkkiin näkyviin valitun toiminnon kuvake
 
