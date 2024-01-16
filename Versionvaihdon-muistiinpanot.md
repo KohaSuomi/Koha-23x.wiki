@@ -7,7 +7,7 @@
 * Nimetään vanha koha-prod rootfs uudelleen esimerkiksi koha-prod.22x
 * Nimetään koha-prod-next koha-prod:iksi
 * Nostetaan prod-kontit
-* Päivitetään tietokanta
+* Päivitetään tietokanta ajamalla koha-suomi-utility/migration/updatedatabase22x_23x.pl
 * Varmistetaan, että käännökset tulevat oikeasta haarasta
 * Varmistetaan, että konfissa on asetus <bcrypt_setting> sekä <encryption_key>
   * jos ei, luodaan avain htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/' ja lisätään konfiin <bcrypt_setting>/<encryption_key>
@@ -41,6 +41,8 @@ Taulujen biblioitems ja deletedbiblioitems indeksin _publishercode_ (korjataan j
 ERROR - {UNKNOWN}: DBI Exception: DBD::mysql::db do failed: BLOB/TEXT column 'publishercode' used in key specification without a key length at /home/koha/Koha/C4/Installer.pm line 781
 
 Muutokseen liittyvien asetusten poistaminen epäonnistuu. Yritetään joko korjata päivitys tai sitten poistetaan asetukset ennen varsinaista päivitystä.
+
+**16.1.2024:** Tämä voidaan korjata tekemällä ajo, jossa account_debit_types-taulussa lisätään code-arvo sellaisille riveille joissa arvo on tyhjä.
 
 Upgrade to 22.12.00.047  [12:16:59]: Bug 32450 - Create a database flag for whether a debit type should be included in the noissuescharge block on circulation and remove redundant sysprefs.
 ERROR - {UNKNOWN}: DBI Exception: DBD::mysql::st execute failed: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')' at line 1 at /home/koha/Koha/C4/Installer.pm line 781
