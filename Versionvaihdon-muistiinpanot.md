@@ -36,9 +36,13 @@ Tietokantaan ei enää hyväksytä laina- ja maksusääntöjä, joissa korvaussu
 `Upgrade to 23.06.00.010 [15:09:16]: Bug 33028 - Fix wrongly formatted values for monetary values in circulation rules`
 `ERROR - {UNKNOWN}: Circulation rules contain invalid monetary value`s
 
+***
+
 Taulujen biblioitems ja deletedbiblioitems indeksin _publishercode_ (korjataan joko lisäämällä nolla-branch tai sitten lisätään oma korjaus).
 
 ERROR - {UNKNOWN}: DBI Exception: DBD::mysql::db do failed: BLOB/TEXT column 'publishercode' used in key specification without a key length at /home/koha/Koha/C4/Installer.pm line 781
+
+***
 
 Muutokseen liittyvien asetusten poistaminen epäonnistuu. Yritetään joko korjata päivitys tai sitten poistetaan asetukset ennen varsinaista päivitystä.
 
