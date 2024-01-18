@@ -7,7 +7,7 @@
 * Nimetään vanha koha-prod rootfs uudelleen esimerkiksi koha-prod.22x
 * Nimetään koha-prod-next koha-prod:iksi
 * Nostetaan prod-kontit
-* Päivitetään tietokanta ajamalla koha-suomi-utility/migration/updatedatabase22x_23x.pl
+* Päivitetään tietokanta ajamalla `koha-suomi-utility/migration/updatedatabase22x_23x.pl`
 * Varmistetaan, että käännökset tulevat oikeasta haarasta
 * Varmistetaan, että konfissa on asetus <bcrypt_setting> sekä <encryption_key>
   * jos ei, luodaan avain htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/' ja lisätään konfiin <bcrypt_setting>/<encryption_key>
