@@ -27,6 +27,8 @@
 
 # Tietokantamuutokset
 
+**23.1.2024:** Tietokannan päivitystä testattiin OUTI-nextillä. Ajoon meni noin 20 minuuttia.
+
 Tehdään seuraavat muutokset:
 
 ## Tehdään seuraavat ajot tietokantojen päivityksen yhteydessä:
