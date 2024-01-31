@@ -413,11 +413,29 @@ SIP2SortBinMapping with e.g.:
 
 Elasticsearchiin lisätty ominaisuus, että käyttäjä voi katsoa perustiedot-näytöllä tietueen indeksiin tallennetut tiedot.
 
+#### Kuvailupohjan nimi näkyviin Perustiedot-näytölle
+
+Perustiedot-näytölle tulee jatkossa näkyviin, mitä kuvailupohjaa tietue käyttää:
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/c78f9fd5-f64f-4fe8-a953-271ada245d4f)
+
 #### Järjestäminen nimekkeen mukaan vain kentän 245 mukaan
 
 Nimekkeiden järjestäminen nimekkeen mukaan on muutettu tapahtumaan kentän 245 perusteella. Aiemmin järjestäminen tapahtui usean muun kentän mukaan ennen kenttää 245.
 
 Jotta järjestäminen toimii oikein, pitää Elasticsearchin mäppäykset resetoida ja tehdä uudelleenindeksointi ((koha-elasticsearch –rebuild -d -b -a )). Ennenkuin mäppäykset resetoidaan, pitää varmistaa, että omat muutokset mäppäyksiin on tallessa.
+
+#### Hyllypaikka näkyville Niteet-välilehdelle
+
+Teoksen tiedoissa Niteet-välilehdelle on lisätty näkyville myös hyllypaikka.
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/5e2b0e01-5efd-40da-8d90-192135706a43)
+
+#### Nidehakuun mahdollisuus viedä valitut niteet erämuokkaukseen tai -poistoon
+
+Nidehakuun on lisätty mahdollisuus viedä valitut niteet erämuokkaukseen tai -poistoon:
+
+![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/12750b61-a76e-4144-a853-988d0541f237)
 
 #### Nidehakuun lisää tietoja nimekkeestä
 
@@ -503,12 +521,6 @@ Taustatöissä Elasticsearchin uudelleenindeksoinnissa raportti-osioon tulee jat
 
 ![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/f53b66ce-8254-4643-ae6e-fc2f04f1d9ae)
 
-#### Kuvailupohjan nimi näkyviin Perustiedot-näytölle
-
-Perustiedot-näytölle tulee jatkossa näkyviin, mitä kuvailupohjaa tietue käyttää:
-
-![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/c78f9fd5-f64f-4fe8-a953-271ada245d4f)
-
 #### Uusi Preservation eli Käsittelyerät -toiminto
 
 Kohaan on lisätty uusi Preservation eli Käsittelyerät -toiminti, jolla voi seurata nidejoukkoja erilaisissa käsittelytapahtumissa kuten esim. sitomoon vienneissä, digitoitavana olevista, muovitettavista yms.
@@ -532,17 +544,8 @@ Hakupalkkiin on lisätty näkyviin valitun toiminnon nimen lisäksi myös sen ku
 
 ForceLibrarySelection-järjestelmäasetukseen valitaan, pitääkö käyttäjän valita kirjautuessa kirjasto.
 
-#### Nidehakuun mahdollisuus viedä valitut niteet erämuokkaukseen tai -poistoon
 
-Nidehakuun on lisätty mahdollisuus viedä valitut niteet erämuokkaukseen tai -poistoon:
 
-![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/12750b61-a76e-4144-a853-988d0541f237)
-
-#### Hyllypaikka näkyville Niteet-välilehdelle
-
-Teoksen tiedoissa Niteet-välilehdelle on lisätty näkyville myös hyllypaikka.
-
-![kuva](https://github.com/KohaSuomi/Koha-23x/assets/33121325/5e2b0e01-5efd-40da-8d90-192135706a43)
 
 
 ### Työkalut
