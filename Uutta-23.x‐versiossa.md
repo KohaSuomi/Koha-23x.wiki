@@ -1,3 +1,5 @@
+Versioon 23.11 siirryttäessä 6.-7.5.2024 mukaan tulee myös väliin jätetyn version 23.05 ominaisuudet.
+
 [Yhteisön version 23.05 Release notes](https://koha-community.org/koha-23-05-released/)
 
 [Yhteisön version 23.05.02 Release notes](https://koha-community.org/koha-23-05-02-released/)
