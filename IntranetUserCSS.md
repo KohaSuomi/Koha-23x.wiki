@@ -287,6 +287,25 @@ body#circ_circulation.circ button#CheckinChecked.btn.btn-default { display: none
 body#pat_moremember.pat button#CheckinChecked.btn.btn-default { display: none; }
 ```
 
+```
+/* Piilota Myöhässä -raportti Lainaus ja palautus -sivulta */
+body#circ_circulation-home.circ a[href*="/cgi-bin/koha/circ/overdue.pl"] {
+display: none;
+}
+```
+
+```
+/* Piilota Myöhässä ja maksuja -raportti Lainaus ja palautus -sivulta */
+body#circ_circulation-home.circ a[href*="/cgi-bin/koha/circ/branchoverdues.pl"] {
+display: none;
+}
+```
+
+```
+/* Piilota Overdues/Myöhässä-otsikko Lainaus ja palautus -sivulta */
+body#circ_circulation-home.circ div.col-sm-5.col-md-4 h3:nth-of-type(2) { display: none; }
+```
+
 ### Epäselvät
 
 Piilota "Älä lainaa ja tulosta kuitti" -nappula lainauksessa
@@ -476,6 +495,11 @@ body#circ_request.catalog div.top.pager:after {
   content: "Valitse noutokirjasto niteen kohdalta, jos teet nidevarauksen.";
   color:red;
 }
+```
+
+```
+/* Varausten keskeytyksen korostus punaikseksi tietueen varaukset-sivulla */ 
+#circ_request.catalog button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
 ```
 
 ## Muita
