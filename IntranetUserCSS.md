@@ -165,6 +165,11 @@ body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value
  [value='21'], [value='22'], [value='23'], [value='24'], [value='25'], [value='26'], [value='27'], [value='28'], [value='29'], [value='30']) { display:none; }
 ```
 
+```
+/* Piilota asiakastietojen Muita toimintoja -valikosta Päivitä lapsi aikuiseksi */ 
+body#pat_moremember.pat a#updatechild { display: none; }
+```
+
 ## Maksut
 
 ### Suositeltavat
@@ -185,12 +190,29 @@ body#pat_borraccount button.refund-action { display: none; }
 body#pat_borraccount a.void-action { display: none; }
 ```
 
+
+
 ### Vapaaehtoiset
 
 ```
 /* Piilota maksutyyppejä asiakkaan lisää maksu -toiminnosta */
 body#pat_maninvoice.pat option[value='NEW_CARD'] { display:none; }
 body#pat_maninvoice.pat option[value='LOST'] { display:none; }
+```
+
+```
+/* Maksun tietojen tulostus-napin piilotus Tapahtumat-välilehdeltä */
+body#pat_borraccount a.btn.btn-default.btn-xs.invoice-print-action { display: none; }
+```
+
+```
+/* Maksutapahtuman tai maksun poiston kuitin tulostuksen piilotus Tapahtumat-välilehdeltä */
+body#pat_borraccount a.btn.btn-default.btn-xs.receipt-print-action { display: none; }
+```
+
+```
+/* Maksa-napin piilotus Tapahtumat-välilehdeltä */
+body#pat_borraccount a.btn.btn-default.btn-xs.pay-action { display: none; }
 ```
 
 
