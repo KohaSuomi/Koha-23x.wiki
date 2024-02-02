@@ -174,6 +174,16 @@ body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value
 body#pat_moremember.pat a#updatechild { display: none; }
 ```
 
+```
+/* Piilota Verkkokirjasto-vaihtoehto Viestin lisäys-popupista */
+div#add_message_form #message_type option[value='B'] { display:none; }
+```
+
+```
+/* Piilota Tekstiviesti numeroon -kenttä Asiakkaan viestiasetuksista asiakkaan muokkauksessa */
+body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
+```
+
 ## Maksut
 
 ### Suositeltavat
@@ -424,6 +434,12 @@ body#catalog_itemsearch.catalog td:nth-child(13) { display: none; }
 body#catalog_itemsearch.catalog th#item_inventoryno { display: none; }
 ```
 
+```
+/* Poista kansikuvasarakkeen tekstit hakutuloksista */
+body#catalog_results.catalog div.no-image {display: none;}
+body#catalog_results.catalog td.bookcoverimg div.hint {display:none;}
+```
+
 ### Epäselvät
 
 En saa kansikuvan kokoa säätymään.
@@ -495,8 +511,8 @@ body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
 
 ```
 /* Lisää varauksenteko-sivulle huomautus valita noutokirjasto niteen kohdalta, jos tehdään nidevaraus. */
-body#circ_request.catalog div.top.pager:after {
-  content: "Valitse noutokirjasto niteen kohdalta, jos teet nidevarauksen.";
+body#circ_request.catalog div#requestspecific_filter:after {
+  content: " Valitse noutokirjasto niteen kohdalta, jos teet nidevarauksen.";
   color:red;
 }
 ```
@@ -556,4 +572,10 @@ body#ser_serials-edit.ser fieldset.rows ol li label {float: left; font-weight: 7
 ```
 /* Korjataan päivämääräkenttien leveys sopivaksi. Tiketit 111 ja 119 */
 .flatpickr-input {width: auto}
+```
+
+```
+/* Piilota raporttien kaavio-napit */
+body#rep_guided_reports_start div#toolbar a[data-target="#chartModal"] {display: none;}
+body#rep_guided_reports_start div#toolbar a[data-target="#chartModal"] + a {display: none;}
 ```
