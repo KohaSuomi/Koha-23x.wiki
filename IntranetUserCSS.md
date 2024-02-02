@@ -3,6 +3,9 @@ Pvm | Tieto
 2.2.2024 | Käyty läpi OUTIn IntranetUserCSS-asetuksessa olleet rimpsut sekä IntranetUserCSS-kirjastossa olleet rimpsut.
 2.2.2024 | Käyty läpi myös Vaskin IntranetUserCSS ja poimittu sieltä mukaan muutamia rimpsuja.
 
+Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta.
+
+
 ## Asiakastiedot
 
 ### Suositeltavat
