@@ -1,3 +1,7 @@
+Pvm | Tieto
+--- | ---
+2.2.2024 | Käyty läpi OUTIn IntranetUserCSS-asetuksessa olleet rimpsut sekä IntranetUserCSS-kirjastossa olleet rimpsut.
+
 ## Asiakastiedot
 
 ### Suositeltavat
