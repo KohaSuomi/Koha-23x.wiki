@@ -1,6 +1,7 @@
 Pvm | Tieto
 --- | ---
 2.2.2024 | Käyty läpi OUTIn IntranetUserCSS-asetuksessa olleet rimpsut sekä IntranetUserCSS-kirjastossa olleet rimpsut.
+2.2.2024 | Käyty läpi myös Vaskin IntranetUserCSS ja poimittu sieltä mukaan muutamia rimpsuja.
 
 ## Asiakastiedot
 
@@ -182,6 +183,12 @@ div#add_message_form #message_type option[value='B'] { display:none; }
 ```
 /* Piilota Tekstiviesti numeroon -kenttä Asiakkaan viestiasetuksista asiakkaan muokkauksessa */
 body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
+```
+
+```
+/* Varaustunnisteen ja sotuavaimen kenttien korkeus yhdeksi riviksi. Tarkista, että attribuuttien arvot vastaavat oman kimpan arvoja. */
+#patron_attr_4 { height: 2em; }
+#patron_attr_5 { height: 2em; }
 ```
 
 ## Maksut
