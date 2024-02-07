@@ -2,7 +2,7 @@ Pvm | Tieto
 --- | ---
 2.2.2024 | Käyty läpi OUTIn IntranetUserCSS-asetuksessa olleet rimpsut sekä IntranetUserCSS-kirjastossa olleet rimpsut.
 2.2.2024 | Käyty läpi myös Vaskin IntranetUserCSS ja poimittu sieltä mukaan muutamia rimpsuja.
-7.2.2024 | Lisätty Muita-kohtaan taulukon rivien värimuutosrimpsu ja Varaukset-kohtaan monivarauksessa ensimmäisen sarakkeen piilotus sekä Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpteutunut -välilehti.
+7.2.2024 | Lisätty Muita-kohtaan taulukon rivien värimuutosrimpsu ja Varaukset-kohtaan monivarauksessa ensimmäisen sarakkeen piilotus sekä Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpteutunut -välilehti. Lisätty Piilota Muut määreet ja tunnukset -kohta asiakkaan muokkauksesta -rimpsu Asiakkaat-osioon vapaaehtoisiin.
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta.
 
@@ -193,6 +193,11 @@ body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
 /* Varaustunnisteen ja sotuavaimen kenttien korkeus yhdeksi riviksi. Tarkista, että attribuuttien arvot vastaavat oman kimpan arvoja. */
 #patron_attr_4 { height: 2em; }
 #patron_attr_5 { height: 2em; }
+```
+
+```
+/* Piilota Muut määreet ja tunnukset -kohta asiakkaan muokkauksesta. Voi olla tarpeen, jos kaikki määreet on siirretty toiseen kohtaan lomakkeella. */
+body#pat_memberentrygen.pat fieldset#memberentry_patron_attributes.rows { display:none; }
 ```
 
 ## Maksut
