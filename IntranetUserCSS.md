@@ -2,6 +2,7 @@ Pvm | Tieto
 --- | ---
 2.2.2024 | Käyty läpi OUTIn IntranetUserCSS-asetuksessa olleet rimpsut sekä IntranetUserCSS-kirjastossa olleet rimpsut.
 2.2.2024 | Käyty läpi myös Vaskin IntranetUserCSS ja poimittu sieltä mukaan muutamia rimpsuja.
+7.2.2024 | Lisätty Muita-kohtaan taulukon rivien värimuutosrimpsu
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta.
 
@@ -535,6 +536,11 @@ body#circ_request.catalog div#requestspecific_filter:after {
 ## Muita
 
 ### Suositeltavat
+
+```
+/* Muuta kaikissa taulukoissa rivin taustaväri, kun hiiri viedään rivin kohdalle. */
+tr:hover td { background-color:#f8fcf6 !important; }
+```
 
 ### Vapaaehtoiset
 
