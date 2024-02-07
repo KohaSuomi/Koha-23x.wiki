@@ -2,7 +2,7 @@ Pvm | Tieto
 --- | ---
 2.2.2024 | Käyty läpi OUTIn IntranetUserCSS-asetuksessa olleet rimpsut sekä IntranetUserCSS-kirjastossa olleet rimpsut.
 2.2.2024 | Käyty läpi myös Vaskin IntranetUserCSS ja poimittu sieltä mukaan muutamia rimpsuja.
-7.2.2024 | Lisätty Muita-kohtaan taulukon rivien värimuutosrimpsu ja Varaukset-kohtaan monivarauksessa ensimmäisen sarakkeen piilotus.
+7.2.2024 | Lisätty Muita-kohtaan taulukon rivien värimuutosrimpsu ja Varaukset-kohtaan monivarauksessa ensimmäisen sarakkeen piilotus sekä Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpteutunut -välilehti.
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta.
 
@@ -535,6 +535,11 @@ body#circ_request.catalog div#requestspecific_filter:after {
 ```
 /* Varausten keskeytyksen korostus punaikseksi tietueen varaukset-sivulla */ 
 #circ_request.catalog button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
+```
+
+```
+/* Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpteutunut -välilehti */
+body#circ_waitingreserves.circ a#holdsover-tab { display: none; }
 ```
 
 ## Muita
