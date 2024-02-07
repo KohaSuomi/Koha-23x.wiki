@@ -2,7 +2,7 @@ Pvm | Tieto
 --- | ---
 2.2.2024 | Käyty läpi OUTIn IntranetUserCSS-asetuksessa olleet rimpsut sekä IntranetUserCSS-kirjastossa olleet rimpsut.
 2.2.2024 | Käyty läpi myös Vaskin IntranetUserCSS ja poimittu sieltä mukaan muutamia rimpsuja.
-7.2.2024 | Lisätty Muita-kohtaan taulukon rivien värimuutosrimpsu
+7.2.2024 | Lisätty Muita-kohtaan taulukon rivien värimuutosrimpsu ja Varaukset-kohtaan monivarauksessa ensimmäisen sarakkeen piilotus.
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta.
 
@@ -517,7 +517,11 @@ body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
 }
 ```
 
-
+```
+/* Piilota valintaruudut (1. sarake) monivarauksessa (request.pl) */
+#requesttitles th:first-child,
+#requesttitles td:first-child { display: none; }
+```
 ### Vapaaehtoiset
 
 ```
