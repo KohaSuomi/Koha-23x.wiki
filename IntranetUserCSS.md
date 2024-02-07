@@ -542,6 +542,7 @@ body#circ_request.catalog div#requestspecific_filter:after {
 #circ_request.catalog button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
 ```
 
+Muuttunut versioon 23.11
 ```
 /* Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpteutunut -välilehti */
 body#circ_waitingreserves.circ a#holdsover-tab { display: none; }
