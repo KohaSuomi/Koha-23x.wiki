@@ -192,6 +192,83 @@ $(document).ready(function () {
 /// LOPPU ///
 ```
 
+```
+/// ALKU ///
+// Varaustunnus-asiakasmääreen siirto asiakkaan muokkausnäytöllä asiakkaan nimen alapuolelle.
+$(document).ready(function () {
+  if (window.location.href.indexOf("members/memberentry.pl") > -1) {
+    var holdidlabel = $('label[for="' + "patron_attr_2" + '"]');
+    var clearbutton = holdidlabel.next().next().next();
+    clearbutton.replaceWith( '<button type="button" class="fa fa-fw fa-trash fa-lg" style="color:green; border:none;">' );
+    holdidlabel.next().next().next().on('click', function(e){
+        holdidlabel.next().val('');
+    });
+    var li = holdidlabel.parent();
+    $( "#identity_lgd" ).next().append(li);
+  }
+});
+
+/// LOPPU ///
+```
+
+```
+/// ALKU ///
+/// Lisätään asiakkaan lisäys/muokkausnäytölle hetun lisäysmahdollisuus. ///
+$(document).ready(function() {
+		$("#entryform #memberentry_identity ol").before('<ol><li><label>Lisää hetu:</label><input type="text" id="ssnvalue"></input> <button id="addSSNbtn" onclick="addSSN(event)">Tallenna</button></li></ol><hr/>');
+	});
+	function addSSN(event) {
+		event.preventDefault();
+		$.ajax({
+			url: "/api/v1/contrib/kohasuomi/ssn/add",
+			type: "POST",
+			dataType: "json",
+			contentType: "application/json; charset=utf-8",
+			data: JSON.stringify({ token: 'yS390RiiReRhd2qXBmEIkD', ssn: $("#ssnvalue").val() }),
+			success: function (result) {
+				alert(result.msg);
+				var entry = $("#ssnvalue").val().trim();
+				var dateofbirth = ( (entry.substr(6, 1) == "-" ? "19" : "20") + entry.substr(4, 2) + "-" + entry.substr(2, 2) + "-" + entry.substr(0, 2) );
+				var fp = document.querySelector("#dateofbirth")._flatpickr;
+				fp.setDate(dateofbirth);
+				$("#patron_attr_3").val(result.ssnkey); //Tämä id on katsottava järjestelmäkohtaisesti
+			},
+			error: function (err) {
+				var message = JSON.parse(err.responseText).message;
+				if ($.isNumeric(message)) {
+				  if (window.confirm('Asiakas on jo olemassa! Paina OK siirtyäksesi tietoihin.')) 
+				   {
+                   window.open('/cgi-bin/koha/members/moremember.pl?borrowernumber=' + message, '_blank');
+				   }
+				} else {
+			      alert(message);
+                }
+			}
+		});
+	}
+
+
+/// LOPPU ///
+
+/// ALKU ///
+
+// Sotuavain-asiakasmääreen siirto
+$(document).ready(function () {
+  if (window.location.href.indexOf("members/memberentry.pl") > -1) {
+    var sotuavainlabel = $('label[for="' + "patron_attr_3" + '"]');
+    var clearbutton = sotuavainlabel.next().next().next();
+    clearbutton.replaceWith( '<button type="button" class="fa fa-fw fa-trash fa-lg" style="color:green; border:none;">' );
+    sotuavainlabel.next().next().next().on('click', function(e){
+        sotuavainlabel.next().val('');
+    });
+    var li = sotuavainlabel.parent();
+    var ssnfield = $( '#ssnvalue' );
+    ssnfield.parent().append(li);
+  }
+});
+
+/// LOPPU ///
+```
 ## Lainaus ja palautus
 
 ### Suositeltavat
