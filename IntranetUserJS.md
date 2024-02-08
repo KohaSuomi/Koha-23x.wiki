@@ -194,7 +194,7 @@ $(document).ready(function () {
 
 ```
 /// ALKU ///
-// Varaustunnus-asiakasmääreen siirto asiakkaan muokkausnäytöllä asiakkaan nimen alapuolelle.
+// Varaustunnus-asiakasmääreen siirto asiakkaan muokkausnäytöllä asiakkaan nimen alapuolelle. Muista tarkistaa patron_atrr_-arvot vastaamaan oman kimpan tietoja
 $(document).ready(function () {
   if (window.location.href.indexOf("members/memberentry.pl") > -1) {
     var holdidlabel = $('label[for="' + "patron_attr_2" + '"]');
@@ -252,7 +252,7 @@ $(document).ready(function() {
 
 /// ALKU ///
 
-// Sotuavain-asiakasmääreen siirto
+// Sotuavain-asiakasmääreen siirto. Muista tarkistaa patron_atrr_-arvot vastaamaan oman kimpan tietoja.
 $(document).ready(function () {
   if (window.location.href.indexOf("members/memberentry.pl") > -1) {
     var sotuavainlabel = $('label[for="' + "patron_attr_3" + '"]');
