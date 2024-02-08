@@ -1,3 +1,196 @@
+## Asiakkaat
+
+### Suositeltavat
+
+```
+/* Puhelinnumeron muodon tarkistus (suomalaiset numerot) ja email/sms-viestitäpät*/
+// Add additional validation to member add/edit form
+$(document).ready(function () {
+  if (window.location.href.indexOf("members/memberentry.pl") > -1) {
+    $('#SMSnumber').attr('disabled', 'disabled');
+    $('.sms_number_help').text("Arvo kopioituu Matkapuhelin-kentästä tallennettaessa.");
+    
+   // Replace forms "Save" button 
+   // (otherwise form is sent regardless validation checks made here) 
+   var language = $(".currentlanguage").text();
+   var save_text; 
+   if(language == "Suomi"){
+     save_text = "Tallenna";
+   }else if(language == "Svenska"){
+     save_text = "Spara";
+   }else {
+     save_text = "Save";
+   }
+
+  $('#pat_memberentrygen #saverecord').replaceWith('<button class="btn btn-primary" id="modified_saverecord"><i class="fa fa-save"></i> '+save_text+'</button>');
+
+    var isvalid = 1;
+
+    $('#phone').blur(function () {
+      var error_mes = "";
+      var phone = $('#phone').val();
+      var phone_reg = /^((90[0-9]{3})?0|\+358)(?!(100|20(0|2(0|[2-3])|9[8-9])|300|600|700|708|75(00[0-3]|(1|2)\d{2}|30[0-2]|32[0-2]|75[0-2]|98[0-2])))(4|50|10[1-9]|20(1|2(1|[4-9])|[3-9])|29|30[1-9]|71|73|75(00[3-9]|30[3-9]|32[3-9]|53[3-9]|83[3-9])|2|3|5|6|8|9|1[3-9])(\d?){4,19}\d$/;
+
+      if (phone && !phone_reg.test(phone)) {
+        error_mes = error_mes + "\nPlease enter a valid phone number.\n";
+        $('#phone').after('<label id="phone-error" class="error" for="phone">' + error_mes + '</label>');
+        isvalid = 0;
+      } else {
+        isvalid = 1;
+      }
+    });
+
+    $('#mobile').blur(function () {
+      var error_mes = "";
+      var mobile = $('#mobile').val();
+      var mobile_reg = /^((90[0-9]{3})?0|\+358)(?!(100|20(0|2(0|[2-3])|9[8-9])|300|600|700|708|75(00[0-3]|(1|2)\d{2}|30[0-2]|32[0-2]|75[0-2]|98[0-2])))(4|50|10[1-9]|20(1|2(1|[4-9])|[3-9])|29|30[1-9]|71|73|75(00[3-9]|30[3-9]|32[3-9]|53[3-9]|83[3-9])|2|3|5|6|8|9|1[3-9])(\d?){4,19}\d$/;
+
+      if (mobile && !mobile_reg.test(mobile)) {
+        error_mes = error_mes + "\nPlease enter a valid mobile number.\n";
+        $('#mobile').after('<label id="mobile-error" class="error" for="mobile">' + error_mes + '</label>');
+        isvalid = 0;
+      } else {
+        isvalid = 1;
+      }
+    });
+
+    $('#SMSnumber').blur(function () {
+      var error_mes = "";
+      var SMSnumber = $('#SMSnumber').val();
+      var SMSnumber_reg = /^((90[0-9]{3})?0|\+358)(?!(100|20(0|2(0|[2-3])|9[8-9])|300|600|700|708|75(00[0-3]|(1|2)\d{2}|30[0-2]|32[0-2]|75[0-2]|98[0-2])))(4|50|10[1-9]|20(1|2(1|[4-9])|[3-9])|29|30[1-9]|71|73|75(00[3-9]|30[3-9]|32[3-9]|53[3-9]|83[3-9])|2|3|5|6|8|9|1[3-9])(\d?){4,19}\d$/;
+
+      if (SMSnumber && !SMSnumber_reg.test(SMSnumber)) {
+        error_mes = error_mes + "\nPlease enter a valid SMS number.\n";
+        $('#SMSnumber').after('<label id="SMSnumber-error" class="error" for="SMSnumber">' + error_mes + '</label>');
+        isvalid = 0;
+      } else {
+        isvalid = 1;
+      }
+    });
+
+    $('#modified_saverecord').click(function (e) {
+      var text = "";
+      if (isvalid == 1) {
+        //Vahvista viestitäppien poisto jos sähköposti/matkapuhelin puuttuu popupissa
+
+        if (!$('#email').val()) {
+          if ($('#email1').attr('checked') || $('#email2').attr('checked') || $('#email3').attr('checked') || $('#email4').attr('checked') || $('#email5').attr('checked') || $('#email6').attr('checked') || $('#email10').attr('checked')) {
+            text = "Sähköpostiosoite puuttuu. Sähköposti-viestiasetukset poistetaan.\n";
+            $('#email1').removeAttr('checked');
+            $('#email1').attr('disabled', 'disabled');
+            $('#email2').removeAttr('checked');
+            $('#email2').attr('disabled', 'disabled');
+            $('#email3').removeAttr('checked');
+            $('#email3').attr('disabled', 'disabled');
+            $('#email4').removeAttr('checked');
+            $('#email4').attr('disabled', 'disabled');
+            $('#email5').removeAttr('checked');
+            $('#email5').attr('disabled', 'disabled');
+            $('#email6').removeAttr('checked');
+            $('#email6').attr('disabled', 'disabled');
+            $('#email10').removeAttr('checked');
+            $('#email10').attr('disabled', 'disabled');
+          }
+        }
+        if (!$('#mobile').val()) {
+          if ($('#sms1').attr('checked') || $('#sms4').attr('checked') || $('#sms10').attr('checked')) {
+            text += "Matkapuhelinnumero puuttuu. Tekstiviesti-viestiasetukset poistetaan.";
+            $('#sms1').removeAttr('checked');
+            $('#sms1').attr('disabled', 'disabled');
+            $('#sms4').removeAttr('checked');
+            $('#sms4').attr('disabled', 'disabled');
+            $('#sms10').removeAttr('checked');
+            $('#sms10').attr('disabled', 'disabled');
+          }
+        }
+
+        if (text.charAt(0)){
+          alert(text);
+        }
+        
+        $("#entryform").submit();
+      }
+    }
+    );
+  }
+});
+//LOPPU
+
+///ALKU///
+/* Tiketti 538 Lisää viestitäppiin checked-arvot jo ne laitettaessa, jolloin viestiasetusten tarkistus onnistuu ensimmäisellä asiakastietojen tallennuskerralla */
+$(document).ready(function () {
+    if (window.location.href.indexOf("members/memberentry.pl") > -1) {
+var classA = Array.from(document.getElementsByClassName("pmp_sms"))
+     ,classB = Array.from(document.getElementsByClassName("pmp_email"))
+     ,result = Array.from(new Set(classA.concat(classB)));
+
+for (var i = 0; i < result.length; i ++) {
+      result[i].onclick = function(){
+    var checkStatus = $(this).is(':checked');   
+
+    if(checkStatus){
+        $(this).attr('checked', 'checked');
+    }
+    else{
+        $(this).removeAttr('checked');
+    }
+   };
+  }
+}});
+///LOPPU///
+```
+
+```
+/// ALKU  ///
+/// Tällä muutetaan tässä mainituille asiakastyypeille salasanan generointi nelinumeroiseksi. Ilman tätä, asiakkaille tulee aakkosnumeerisia salasanoja ///
+
+/* Generoi henkilöasiakkaalle PIN-koodi salasanaksi */
+function generate_patron_password() {
+    // generate a PIN
+    var chars = '0123456789';
+    var length = 4;
+    var password = '';
+    for (var i = 0; i < length; i++) {
+        password += chars.charAt(Math.floor(Math.random() * chars.length));
+    }
+    return password;
+}
+
+$(document).ready(function () {
+    if (window.location.href.indexOf("members/member-password.pl") > -1) {
+        $("body").on('click', "#fillrandom", function (event) {
+           event.stopImmediatePropagation();
+             event.preventDefault();
+
+            var password = '';
+            var patron = $('.patroncategory').text();
+             if ( (patron.indexOf("HENKILO") >= 0) || (patron.indexOf("LAPSI") >= 0) || (patron.indexOf("YHTEISO") >= 0) || (patron.indexOf("KOTIPALVEL") >= 0) || (patron.indexOf("KIRJASTO") >= 0) || (patron.indexOf("MUUHUOL") >= 0)|| (patron.indexOf("LAOMATOIMI") >= 0)|| (patron.indexOf("EITILASTO") >= 0)|| (patron.indexOf("KAUKOLAINA") >= 0) ) {
+                password = generate_patron_password();
+                $("#newpassword").val(password);
+                $("#newpassword").attr('type', 'text');
+                $("#newpassword2").val(password);
+                $("#newpassword2").attr('type', 'text');
+                return;
+            }
+            else {
+                var pattern_regex = /(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{3,}/;
+                while (!pattern_regex.test(password)) {
+                    password = generate_password();
+                }
+                $("#newpassword").val(password);
+                $("#newpassword").attr('type', 'text');
+                $("#newpassword2").val(password);
+                $("#newpassword2").attr('type', 'text');
+                return;
+            }
+
+        });
+    }
+});
+
+/// LOPPU ///
+```
+
 ## Lainaus ja palautus
 
 ### Suositeltavat
