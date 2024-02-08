@@ -21,6 +21,7 @@ $(document).ready(function(){
 
 ### Vapaaehtoiset
 
+```
 ///ALKU///
 // Piilottaa 'Other names' kentän valituille asiakastyypeille (categorycode) muokkauslomakkeilla (add, modify, duplicate)
 $(document).ready(function () {
@@ -34,3 +35,4 @@ $(document).ready(function () {
   }
 });
 ///LOPPU///
+```
