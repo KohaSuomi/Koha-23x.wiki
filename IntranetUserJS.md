@@ -313,6 +313,53 @@ $(document).ready(function() {
 /// LOPPU ///
 ```
 
+```
+/// ALKU ///
+/// Siirretään asiakkaan lainaus- ja tiedot-sivuille odottavat varaukset valikon alle ///
+
+$( document ).ready(function() {
+    if ( window.location.href.indexOf("members/moremember.pl") > -1 || window.location.href.indexOf("circ/circulation.pl") > -1 ){
+      var emo = $( '#holdswaiting' ).parent();
+      $( '#holdswaiting' ).detach().appendTo( emo );
+      $( '#holdswaiting > h4:nth-of-type(1)' ).attr("data-toggle","collapse");
+      $( '#holdswaiting > h4:nth-of-type(1)' ).attr("data-target","#collapseOmat");
+      $( '#holdswaiting > h4:nth-of-type(1)' ).addClass("collapsed");
+      $( '#holdswaiting > h4:nth-of-type(1)' ).append(' <i class="fa fa-caret-down"></i>');
+      $( '#holdswaiting > ul:nth-of-type(1)' ).attr("id","collapseOmat");
+      $( '#holdswaiting > ul:nth-of-type(1)' ).addClass("collapse");
+      $( '#holdswaiting > h4:nth-of-type(2)' ).attr("data-toggle","collapse");
+      $( '#holdswaiting > h4:nth-of-type(2)' ).attr("data-target","#collapseMuut");
+      $( '#holdswaiting > h4:nth-of-type(2)' ).addClass("collapsed");
+      $( '#holdswaiting > h4:nth-of-type(2)' ).append(' <i class="fa fa-caret-down"></i>');
+      $( '#holdswaiting > ul:nth-of-type(2)' ).attr("id","collapseMuut");
+      $( '#holdswaiting > ul:nth-of-type(2)' ).addClass("collapse");
+      $( '#holdswaiting > h4:nth-child(1)' ).click(function(){
+        if ( $( '#holdswaiting > h4:nth-of-type(1) > i' ).hasClass('fa-caret-down') ){
+          $( '#holdswaiting > h4:nth-of-type(1) > i' ).removeClass('fa-caret-down');
+          $( '#holdswaiting > h4:nth-of-type(1) > i' ).addClass('fa-caret-up');
+        }
+        else if ( $( '#holdswaiting > h4:nth-of-type(1) > i' ).hasClass('fa-caret-up') ){
+          $( '#holdswaiting > h4:nth-of-type(1) > i' ).removeClass('fa-caret-up');
+          $( '#holdswaiting > h4:nth-of-type(1) > i' ).addClass('fa-caret-down');
+        }
+      });
+      $( '#holdswaiting > h4:nth-of-type(2)' ).click(function(){
+        if ( $( '#holdswaiting > h4:nth-of-type(2) > i' ).hasClass('fa-caret-down') ){
+          $( '#holdswaiting > h4:nth-of-type(2) > i' ).removeClass('fa-caret-down');
+          $( '#holdswaiting > h4:nth-of-type(2) > i' ).addClass('fa-caret-up');
+        }
+        else if ( $( '#holdswaiting > h4:nth-of-type(2) > i' ).hasClass('fa-caret-up') ){
+          $( '#holdswaiting > h4:nth-of-type(2) > i' ).removeClass('fa-caret-up');
+          $( '#holdswaiting > h4:nth-of-type(2) > i' ).addClass('fa-caret-down');
+        }
+      });
+    }
+});
+
+/// LOPPU ///
+```
+
+
 ## Lainaus ja palautus
 
 ### Suositeltavat
@@ -512,6 +559,27 @@ function addItemsToPrintQueue(e, element) {
 
 ```
 /// ALKU ///
+/// Lisää tietueen perustiedot-näytölle valikkoriville loppuun Avaa Finnassa -nappula. Muista vaihtaa osoitteisiin oman kimpan tunnisteet OUTIn tunnisteiden sijaan. ///
+
+$( document ).ready(function() {
+if (window.location.pathname == '/cgi-bin/koha/catalogue/detail.pl') {
+  		var linktext = 'Avaa Finnassa';
+        if( $( '#changelanguage .currentlanguage' ).text() == 'English' ) {
+        	linktext = 'Open in Finna';
+        } else if ( $( '#changelanguage .currentlanguage' ).text() == 'Svenska' ) {
+        	linktext = 'Öppna i Finna';
+        }
+        var params = new URLSearchParams(window.location.search);
+        var biblionumber = parseInt(params.get("biblionumber"));
+  		$( '#catalog_detail #toolbar' ).append( '<div class="btn-group"> <a href="https://outi.finna.fi/Record/outi.' + biblionumber + '" class="btn btn-default" target="_blank"><i class="fa fa-external-link"></i> ' + linktext + '</a></div>' );
+}
+});
+
+/// LOPPU ///
+```
+
+```
+/// ALKU ///
 // Finna-verkkokirjastolinkkien lisääminen ostoskoriin. Muista vaihtaa kimppakohtainen URL oikeaksi.
 $(document).ready(function () {
   if ( window.location.pathname == '/cgi-bin/koha/basket/basket.pl' ) {
@@ -535,5 +603,37 @@ $(document).ready(function () {
     });
   }
 });
+/// LOPPU ///
+```
+
+### Vapaaehtoiset
+
+```
+/// ALKU ///
+
+/* Tarkka-haku ja Sanahaku-oletustermit korvataan Nimeke, Tekijä, Asiasana. Halutessa ylimmän voi ottaa pois, jolloin haetaan kw-haulla. Silloin kannattaa muuttaa esim. (1)-kohtaan ti ja (2)-kohtaan au. */
+$(document).ready(function() {
+  var elems = $("body#catalog_advsearch select[name='idx']");
+  elems.eq(0).val('ti');
+  elems.eq(1).val('au');
+  elems.eq(2).val('su');
+});
+
+/// LOPPU ///
+```
+
+```
+/// ALKU ///
+
+/* Muuta Z39.50-hakuikkunan koko suuremmaksi. Ikkunan koko on turhan pieni hakutuloksille. */
+//Cataloging > Z39.50/SRU pop-up
+ //BEGIN Resize Z39.50 window
+  if (document.location.href.indexOf('z3950_search.pl')>-1) window.resizeTo((screen.width * 0.9), (screen.height * 0.9)), window.moveTo(0, 0);
+  $(window).on('load resize', function(){
+   $('#cat_z3950_search .col-xs-6 .rows, #cat_z3950_search #z3950_search_targets').height($(this).height() * 0.75);
+   $('#cat_z3950_search .col-xs-6 .rows').css('overflow-y', 'scroll');
+  });
+//END
+
 /// LOPPU ///
 ```
