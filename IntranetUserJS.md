@@ -268,7 +268,50 @@ $(document).ready(function () {
 });
 
 /// LOPPU ///
+
+
+/// LOPPU ///
+
+
+/// ALKU ///
+
+/// Ylimääräisten välilyöntien poistot ///
+
+/* Poista asiakkaan muokkausnäytön kentistä välilyönnit alusta, lopusta ja useammat peräkkäiset välilyönnit välistä*/
+$(document).ready(function() {
+  $('body#pat_memberentrygen.pat input').blur(function() {
+     var tmp = $(this).val();
+     tmp = tmp.replace(/^ +/, '');
+     tmp = tmp.replace(/ +$/, '');
+     tmp = tmp.replace(/  */g, ' ');     
+     $(this).val(tmp);
+  });
+});
+
+/* Poista asiakkaan muokkausnäytön kentistä välilyönnit alusta, lopusta ja useammat peräkkäiset välilyönnit välistä*/
+$(document).ready(function() {
+  $('body#pat_memberentrygen.pat textarea').blur(function() {
+     var tmp = $(this).val();
+     tmp = tmp.replace(/^ +/, '');
+     tmp = tmp.replace(/ +$/, '');
+     tmp = tmp.replace(/  */g, ' ');     
+     $(this).val(tmp);
+  });
+});
+
+/// LOPPU //
 ```
+
+```
+/// ALKU ///
+
+/* Piilota Perheen lainat -välilehti */
+$(document).ready(function() {
+ $("a#relatives-issues-tab").parent().hide(); });
+
+/// LOPPU ///
+```
+
 ## Lainaus ja palautus
 
 ### Suositeltavat
