@@ -302,6 +302,7 @@ $(document).ready(function() {
 /// LOPPU //
 ```
 
+Muuttunut versioon 23.11
 ```
 /// ALKU ///
 
