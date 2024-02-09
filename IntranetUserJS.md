@@ -390,8 +390,6 @@ $(document).ready(function() {
 });
 /// LOPPU ///
 ```
-```
-
 
 ## Lainaus ja palautus
 
@@ -476,7 +474,7 @@ $(document).ready(function () {
 
 ## Tiedonhaku
 
-### Suositellut
+### Suositeltavat
 
 Muuttunut versioon 23.11
 ```
