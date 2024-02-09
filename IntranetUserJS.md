@@ -391,6 +391,22 @@ $(document).ready(function() {
 /// LOPPU ///
 ```
 
+```
+/// ALKU ///
+//Asiakkaalle lähtevien ilmoitusten oletuskielivalinta suomeksi
+$(document).ready(function () {
+  if (window.location.href.indexOf("members/memberentry.pl") > -1) {
+    var $notices_lang_select = document.querySelector('#lang');
+    var selected = $notices_lang_select.value;
+    if (selected == 'default') {
+      $notices_lang_select.value = 'fi-FI';  
+    }
+  }
+});
+/// LOPPU ///
+```
+
+
 ## Lainaus ja palautus
 
 ### Suositeltavat
