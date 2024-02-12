@@ -1,3 +1,13 @@
+Pvm | Muutos
+--- | ---
+12.2.2024 | Kaikki käyty läpi, kolme toimimatonta tiketöity
+
+## Ei vielä toimi
+
+* [Varaustunnuksen generointi](https://github.com/KohaSuomi/Koha-23x/issues/119)
+* [Nidetaulukon siirto](https://github.com/KohaSuomi/Koha-23x/issues/118)
+* [Ylimääräisten välilyöntien poisto ei toimi 952o-kentässä](https://github.com/KohaSuomi/Koha-23x/issues/117)
+
 ## Asiakkaat
 
 ### Suositeltavat
@@ -302,7 +312,7 @@ $(document).ready(function() {
 /// LOPPU //
 ```
 
-Muuttunut versioon 23.11
+Muuttunut versioon 23.11:
 ```
 /// ALKU ///
 
@@ -411,7 +421,7 @@ $(document).ready(function () {
 
 ### Suositeltavat
 
-Muuttunut versioon 23.11
+Muuttunut versioon 23.11:
 ```
 /// ALKU ///
 // Alt+P tulostaa pikakuitin (tämän päivän lainat) lainaussivulla
@@ -427,7 +437,7 @@ $(document).ready(function(){
 /// LOPPU ///
 ```
 
-Muuttunut versiossa 23.11
+Muuttunut versiossa 23.11:
 ```
 /// ALKU ///
 /* Piilota Uusi/Renew-vaihtoehto yläpalkista. Uusinnan pystyy tekemään tällä ilman kirjastokorttia, pelkällä nidenumerolla. Joissain kimpoissa tämä on kiellettyä. */
@@ -489,11 +499,85 @@ $(document).ready(function () {
 ///LOPPU///
 ```
 
+```
+/// ALKU ///
+
+/// Ceepos-maksu -napin lisäys ///
+/// Napin taustavärinä ja reunavärinä keltainen? #ffc32b ///
+$(document).ready(function() {
+  if (window.location.pathname == '/cgi-bin/koha/members/paycollect.pl' && !window.location.search.includes("WRITEOFF")) {
+    var ceeposBranches = ['OUPK','OUR','OUHA','OUMA','OUUL','OUOS','OUH','OUKI','OUKS','OUKA','OUPE','UTPK','IIPK','PUPK','VAPK','LUPK'];
+    if (ceeposBranches.includes($("#logged-in-info-full .logged-in-branch-code").text())) {
+      console.log("ceeposbranch löytyi");
+      console.log($("#logged-in-info-full .logged-in-branch-code").text()); 
+      $("#payfine .action, #payindivfine .action").find("input").hide().after('<input type="button" id="CeeposMaksu" class="btn btn-primary" style="margin:0px 10px;" value="Ceepos-maksu"  onclick="setCeeposPayment($(this))"/>');
+      if(localStorage.getItem('ceeposOffice')) {
+        $('#payment_type').val(localStorage.getItem('ceeposOffice'));
+      }
+    }
+  }
+  $('#paycollect').hide();
+  $("#circmessages a[href*='/cgi-bin/koha/members/paycollect.pl'").hide();
+  $("#patron_messages a[href*='/cgi-bin/koha/members/paycollect.pl'").hide();
+});
+
+function setCeeposPayment(element) {
+  var ceeposOffice = $('#payment_type').find(":selected").val();
+  console.log("CeeposOffice:");
+  localStorage.setItem('ceeposOffice', ceeposOffice);
+  console.log(localStorage.getItem("ceeposOffice"));
+  var payments;
+  var borrowernumber;
+  if($("#payindivfine").find("#pay_individual").val() == 1) {
+    console.log("payindividual = 1");
+    borrowernumber = $("#payindivfine").find("#borrowernumber").val();
+    console.log("borrowernumber:");
+    console.log(borrowernumber);
+    payments = [{'borrowernumber': $("#payindivfine").find("#borrowernumber").val(), 'accountlines_id': $("#payindivfine").find("#accountlines_id").val(), 'description': $("#payindivfine").find("#description").val(), 'amountoutstanding': $("#payindivfine").find("#amountoutstanding").val(), 'payment_type': $("#payindivfine").find("#debit_type_code").val(), 'office': ceeposOffice}];
+    console.log("Payments:");
+    console.log(payments);
+  } else {
+    borrowernumber = $("#payfine").find("#borrowernumber").val();
+    payments = [{'borrowernumber': $("#payfine").find("#borrowernumber").val(), 'accountlines': $("#payfine").find("#selected_accts").val(), 'amountoutstanding': $("#payfine").find("#collected").val(), 'office': ceeposOffice}];
+    console.log("not paying invidual");
+    console.log("payments:");
+    console.log(payments);
+  }
+  console.log ("sending data:");
+  console.log (JSON.stringify(payments));
+  $.ajax({
+    url: "/api/v1/contrib/kohasuomi/payments/ceepos", 
+    type: "POST",
+    dataType: "json",
+    contentType: "application/json; charset=utf-8",
+    data: JSON.stringify(payments),
+    beforeSend: function() {
+      $("#CeeposMaksu").attr("disabled", true);
+      alert("Maksu lähetetty, käsittele kassassa!");
+    },
+    success: function (result) {
+      console.log("api Success:");
+      console.log(result);
+      location.href = '/cgi-bin/koha/members/boraccount.pl?borrowernumber='+borrowernumber;
+    },
+    error: function (xhr, status, error) {
+      console.log("api Error:");
+      console.log(xhr, status, error);
+      console.log(error);
+      $("#CeeposMaksu").attr("disabled", false);
+      alert(JSON.parse(xhr.responseText).error);
+    }
+  });
+}
+///LOPPU ///
+```
+
+
 ## Tiedonhaku
 
 ### Suositeltavat
 
-Muuttunut versioon 23.11
+Muuttunut versioon 23.11:
 ```
 /// ALKU ///
 /* Näillä rimpsuilla tehdään tiedonhakuun Indeksointi-työryhmän päättämät muutokset. Asetetaan otsikot eri kielillä aineistotyyppi-, hyllytarkenne- ja ikärajavälilehdille tiedonhaussa. Lisätään alasvetovalikoihin YKL, UDK, Päivittyvä julkaisu ja Kausijulkaisu */
