@@ -432,6 +432,20 @@ $(document).ready(function () {
 
 /// LOPPU ///
 ```
+
+```
+/// ALKU ///
+
+/* Piilota viestin tekijän nimi asiakkaan Tiedot-näytöllä. Huom! Piilottaa vain virkailijaliittymässä näytettävän viestin tekijätiedon. */
+$("#messages .circ-hlt a").remove();
+$("#messages .circ-hlt").each(function( index ){
+  var str = $(this).text().replace("(  )", "");
+  $(this).text(str);
+});
+
+/// LOPPU ///
+```
+
 ## Lainaus ja palautus
 
 ### Suositeltavat
