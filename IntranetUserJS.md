@@ -427,6 +427,7 @@ $(document).ready(function(){
 /// LOPPU ///
 ```
 
+Muuttunut versiossa 23.11
 ```
 /// ALKU ///
 /* Piilota Uusi/Renew-vaihtoehto yläpalkista. Uusinnan pystyy tekemään tällä ilman kirjastokorttia, pelkällä nidenumerolla. Joissain kimpoissa tämä on kiellettyä. */
@@ -451,7 +452,7 @@ $(document).ready(function () {
 
 ```
 /// ALKU ///
-// Muuttaa vastaanotettavien kuljetusten varaustietokentän (transferstoreceive) muotoon kyllä/ei
+// Muuttaa vastaanotettavien kuljetusten varaustietokentän (transferstoreceive) muotoon kyllä/ei, eli piilotetaan asiakastiedot.
 $(document).ready(function () {
   if ( window.location.pathname == '/cgi-bin/koha/circ/transferstoreceive.pl' ) {
 
@@ -651,6 +652,52 @@ $(document).ready(function () {
   }
 });
 /// LOPPU ///
+```
+
+Toimii, mutta tähän liittyy [tiketti #1067](https://github.com/KohaSuomi/Koha/issues/1067).
+```
+//ALKU
+//Kielten aakkostus/priorisointi tarkassa haussa
+function sortSelect(select, startAt) {
+    if(typeof startAt === 'undefined') {
+        startAt = 0;
+    }
+    var texts = [];
+    for(var i = startAt; i < select.length; i++) {
+        texts[i] = [
+            select.options[i].text.toUpperCase(),
+            select.options[i].text,
+            select.options[i].value
+        ].join('|');
+    }
+    texts.sort();
+    texts.forEach(function(text, index) {
+        var parts = text.split('|');
+        select.options[startAt + index].text = parts[1];
+        select.options[startAt + index].value = parts[2];
+    });
+}
+
+$(document).ready(function () {
+  if (window.location.pathname == ("/cgi-bin/koha/catalogue/search.pl") && !window.location.search) {
+    sortSelect(document.getElementById('language-limit'), 1); 
+    var $select = $("#mySelect");
+    $('#language-limit').find('option[value="ln,rtrn:eng"]')
+         .insertBefore($('#language-limit').find('option:eq(1)'));
+    $('#language-limit').find('option[value="ln,rtrn:swe"]')
+         .insertBefore($('#language-limit').find('option:eq(1)'));
+    $('#language-limit').find('option[value="ln,rtrn:fin"]')
+         .insertBefore($('#language-limit').find('option:eq(1)'));
+    sortSelect(document.getElementById('language-original-limit'), 1);
+    $('#language-original-limit').find('option[value="language-original,rtrn:eng"]')
+         .insertBefore($('#language-original-limit').find('option:eq(1)'));
+    $('#language-original-limit').find('option[value="language-original,rtrn:swe"]')
+         .insertBefore($('#language-original-limit').find('option:eq(1)'));
+    $('#language-original-limit').find('option[value="language-original,rtrn:fin"]')
+         .insertBefore($('#language-original-limit').find('option:eq(1)'));
+  }
+});
+//LOPPU
 ```
 
 ### Vapaaehtoiset
