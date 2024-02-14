@@ -118,7 +118,7 @@ Kuvailuun on lisätty tietueen muokkaukseen nappi, jolla pystyy helposti vaihtam
 
 #### Kuvailutietojen virheilmoitukset
 
-Uusi toiminto, jossa virkailijat (ja asiakkaat, jos käytössä olisi Kohan oma verkkokirjasto) pystyvät ilmoittamaan kuvailutietueessa olevasta virheestä.
+Uusi toiminto, jossa virkailijat (ja asiakkaat, jos käytössä olisi Kohan oma verkkokirjasto) pystyvät ilmoittamaan kuvailutietueessa olevasta virheestä. Järjestelmäasetus _CatalogConcerns_
 
 #### Niteiden muokkauksen rajoittaminen kirjastoryhmän  mukaan (ongelmallinen)
 
