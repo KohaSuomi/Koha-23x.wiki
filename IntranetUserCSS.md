@@ -3,6 +3,7 @@ Pvm | Tieto
 2.2.2024 | Käyty läpi OUTIn IntranetUserCSS-asetuksessa olleet rimpsut sekä IntranetUserCSS-kirjastossa olleet rimpsut.
 2.2.2024 | Käyty läpi myös Vaskin IntranetUserCSS ja poimittu sieltä mukaan muutamia rimpsuja.
 7.2.2024 | Lisätty Muita-kohtaan taulukon rivien värimuutosrimpsu ja Varaukset-kohtaan monivarauksessa ensimmäisen sarakkeen piilotus sekä Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpteutunut -välilehti. Lisätty Piilota Muut määreet ja tunnukset -kohta asiakkaan muokkauksesta -rimpsu Asiakkaat-osioon vapaaehtoisiin.
+15.2.2021 | Lisätty varauksen palautuksessa Älä huomioi -napin piilotukseen liittyvän rimpsun jälkeen lisäys, joka kannattaa lisätä, jos käytössä on nidepaketit
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -301,6 +302,11 @@ body#circ_returns.circ.modal-open button.btn.btn-default.approve { display: init
 body#circ_returns.circ.modal-open button.btn.btn-default.print { display: initial; }
 body#circ_returns.circ.modal-open button.btn.btn-default.deny { display: initial; }
 body#circ_returns.circ.modal-open button.btn.btn-default.submit.openWin { display: initial; }
+```
+Jos käytössä on nidepaketit, kannattaa edelliseen rimpsuun lisätä vielä loppuun tämä, jotta nidepaketin palautuksessa näkyvät Vahvista palautus ja Merkkaa puuttuvat niteet kadonneiksi -napit.
+
+```
+body#circ_returns.circ.modal-open div#[bundle-needsconfirmation-modal.modal.fade.audio-alert-action.block.in](http://bundle-needsconfirmation-modal.modal.fade.audio-alert-action.block.in/) button.btn.btn-default { display: initial; } /* Tuo näkyville nidepaketin palautuksessa Vahvista palautus ja Merkkaa puuttuvat niteet kadonneiksi -napin. Se piilottuu ensimmäisen rimpsun vuoksi */
 ```
 
 ### Vapaaehtoiset
