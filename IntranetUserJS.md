@@ -1,6 +1,7 @@
 Pvm | Muutos
 --- | ---
 12.2.2024 | Kaikki käyty läpi, kolme toimimatonta tiketöity
+16.2.2024 | Lisätty Laita Muutospyynnöt-sivulla oletuksena valinta Hyväksy-kohtaan ja päivitetty kielten priorisointi rimpsu uudempaan.
 
 ## Ei vielä toimi
 
