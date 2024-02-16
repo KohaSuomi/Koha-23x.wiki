@@ -223,7 +223,7 @@ $(document).ready(function () {
 
 ```
 /// ALKU ///
-/// Lisätään asiakkaan lisäys/muokkausnäytölle hetun lisäysmahdollisuus. ///
+/// Lisätään asiakkaan lisäys/muokkausnäytölle hetun lisäysmahdollisuus. Rimpsu muodostaa myös syntymäaika-kenttään tiedon henkilötunnuksen perusteella ///
 $(document).ready(function() {
 		$("#entryform #memberentry_identity ol").before('<ol><li><label>Lisää hetu:</label><input type="text" id="ssnvalue"></input> <button id="addSSNbtn" onclick="addSSN(event)">Tallenna</button></li></ol><hr/>');
 	});
@@ -278,11 +278,11 @@ $(document).ready(function () {
 });
 
 /// LOPPU ///
+```
 
 
-/// LOPPU ///
 
-
+```
 /// ALKU ///
 
 /// Ylimääräisten välilyöntien poistot ///
@@ -445,6 +445,17 @@ $("#messages .circ-hlt").each(function( index ){
 
 /// LOPPU ///
 ```
+
+```
+/// ALKU ///
+// Laita Muutospyynnöt-sivulla oletuksena valinta Hyväksy-kohtaan.
+$(document).ready(function () {
+if (window.location.pathname == '/cgi-bin/koha/members/members-update.pl') 
+$('input:radio[value="approve"]').attr('checked', true); 
+});
+/// LOPPU ///
+```
+
 
 ## Lainaus ja palautus
 
@@ -767,10 +778,10 @@ $(document).ready(function () {
 /// LOPPU ///
 ```
 
-Toimii, mutta tähän liittyy [tiketti #1067](https://github.com/KohaSuomi/Koha/issues/1067).
+
 ```
-//ALKU
-//Kielten aakkostus/priorisointi tarkassa haussa
+/// ALKU ///
+//Kielten aakkostaminen ja priorisointi tarkassa haussa
 function sortSelect(select, startAt) {
     if(typeof startAt === 'undefined') {
         startAt = 0;
@@ -792,15 +803,19 @@ function sortSelect(select, startAt) {
 }
 
 $(document).ready(function () {
-  if (window.location.pathname == ("/cgi-bin/koha/catalogue/search.pl") && !window.location.search) {
-    sortSelect(document.getElementById('language-limit'), 1); 
-    var $select = $("#mySelect");
+  if ((window.location.pathname == ("/cgi-bin/koha/catalogue/search.pl") && !window.location.search) || (window.location.href.indexOf("/catalogue/search.pl?advsearch=1&edit_search") > -1) || (window.location.href.indexOf("/catalogue/search.pl?do=Clear") > -1))  {
+    var selected_lang_limit = $( "#language-limit option:selected" ).val();
+    var selected_orig_lang_limit = $( "#language-original-limit option:selected" ).val();
+
+    sortSelect(document.getElementById('language-limit'), 1);
     $('#language-limit').find('option[value="ln,rtrn:eng"]')
          .insertBefore($('#language-limit').find('option:eq(1)'));
     $('#language-limit').find('option[value="ln,rtrn:swe"]')
          .insertBefore($('#language-limit').find('option:eq(1)'));
     $('#language-limit').find('option[value="ln,rtrn:fin"]')
          .insertBefore($('#language-limit').find('option:eq(1)'));
+    $("#language-limit").val(selected_lang_limit);
+    
     sortSelect(document.getElementById('language-original-limit'), 1);
     $('#language-original-limit').find('option[value="language-original,rtrn:eng"]')
          .insertBefore($('#language-original-limit').find('option:eq(1)'));
@@ -808,9 +823,10 @@ $(document).ready(function () {
          .insertBefore($('#language-original-limit').find('option:eq(1)'));
     $('#language-original-limit').find('option[value="language-original,rtrn:fin"]')
          .insertBefore($('#language-original-limit').find('option:eq(1)'));
+    $('#language-original-limit').val(selected_orig_lang_limit);
   }
 });
-//LOPPU
+/// LOPPU ///
 ```
 
 ### Vapaaehtoiset
