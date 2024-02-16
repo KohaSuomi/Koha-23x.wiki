@@ -1,13 +1,14 @@
 Pvm | Muutos
 --- | ---
 12.2.2024 | Kaikki käyty läpi, kolme toimimatonta tiketöity
-16.2.2024 | Lisätty Laita Muutospyynnöt-sivulla oletuksena valinta Hyväksy-kohtaan ja päivitetty kielten priorisointi rimpsu uudempaan. Lisätty Laita niteiden eräpoistossa täppä kohtaan "Poista tietueet.
+16.2.2024 | Lisätty Laita Muutospyynnöt-sivulla oletuksena valinta Hyväksy-kohtaan ja päivitetty kielten priorisointi rimpsu uudempaan. Lisätty Laita niteiden eräpoistossa täppä kohtaan "Poista tietueet. Lisätty Käyttökieli-asiakasmääreen siirto asiakkaan identitetti -osioon sivun alkuun. Hakurajausten viive -lisätty ei toimivien listalle.
 
 ## Ei vielä toimi
 
 * [Varaustunnuksen generointi](https://github.com/KohaSuomi/Koha-23x/issues/119)
 * [Nidetaulukon siirto](https://github.com/KohaSuomi/Koha-23x/issues/118)
 * [Ylimääräisten välilyöntien poisto ei toimi 952o-kentässä](https://github.com/KohaSuomi/Koha-23x/issues/117)
+* [Hakurajausten viive](https://github.com/KohaSuomi/Koha-23x/issues/120)
 
 ## Asiakkaat
 
@@ -457,6 +458,23 @@ $('input:radio[value="approve"]').attr('checked', true);
 /// LOPPU ///
 ```
 
+```
+///ALKU///
+// Käyttökieli-asiakasmääreen siirto asiakkaan identitetti -osioon sivun alkuun
+$(document).ready(function () {
+if (window.location.href.indexOf("members/[memberentry.pl](http://memberentry.pl/)") > -1) {
+var holdidlabel = $('label[for="' + "patron_attr_6" + '"]');
+var clearbutton = [holdidlabel.next](http://holdidlabel.next/)().next().next();
+clearbutton.replaceWith( '<button type="button" class="fa fa-fw fa-trash fa-lg" style="color:green; border:none;">' );
+[holdidlabel.next](http://holdidlabel.next/)().next().next().on('click', function(e){
+[holdidlabel.next](http://holdidlabel.next/)().val('');
+});
+var li = holdidlabel.parent();
+$( "#identity_lgd" ).next().append(li);
+}
+});
+///LOPPU///
+```
 
 ## Lainaus ja palautus
 
