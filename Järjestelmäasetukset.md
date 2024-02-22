@@ -49,6 +49,8 @@ Suositus: Ei tarpeellinen Suomen kuvailusääntöjen perusteella
 
 Asetuksella voi määrittää, mitä kenttiä katsotaan ja missä järjestyksessä, kun [EmailFieldPrimary](https://koha-community.org/manual/23.05/en/html/patronspreferences.html#emailfieldprimary-label)-asetuksessa (tällä hetkellä asetuksen nimi on AutoEmailPrimaryAddress) on valittuna "ensimmäistä kelvollista".
 
+Suositus: email
+
 ### EmailFieldPrimary
 
 Korvaa AutoEmailPrimaryAddress-järjestelmäasetuksen.
