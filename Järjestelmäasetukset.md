@@ -13,6 +13,8 @@ action_id | timestamp | user | module | action | object | info | interface | scr
 
 Asetukseen asetetaan numero sen mukaan, kuinka "syvälle" halutaan seurata. Esimerkissä taso on 3.
 
+Suositus: Tuotannossa 0 eli pois päältä. Testikantaan taso 2.
+
 ### AuthorityXSLTOpacDetailsDisplay
 
 Asetuksella voi määrittää, käytetäänkö OPACissa auktoriteettien näyttämisessä XSLT:tä ja mistä määritykset haetaan.
@@ -40,6 +42,8 @@ Suositus: Kimpan valinnan mukaan
 ### ContentWarningField
 
 Asetuksessa voi määrittää, mihin MARC-kenttään voi tallentaa sisältövaroituksia (content warning).
+
+Suositus: Ei tarpeellinen Suomen kuvailusääntöjen perusteella
 
 ### EmailFieldPrecedence
 
