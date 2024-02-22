@@ -55,25 +55,37 @@ Suositus: email
 
 Korvaa AutoEmailPrimaryAddress-järjestelmäasetuksen.
 
+Suositus: Sama kuin ennenkin eli sähköposti
+
 ### HoldsQueuePrioritizeBranch
 
-Asetuksella voi määrittää priorisoidaanko varausjonon täyttyminen, kun asiakkaan kotikirjasto vastaa joko niteen kotikirjastoa/sijaintikirjastoa.
+Asetuksella voi määrittää priorisoidaanko varaus varausjonoraportilla, kun asiakkaan kotikirjasto vastaa joko niteen kotikirjastoa/sijaintikirjastoa.
+
+Suositus: Ei suositusta
 
 ### LinkerConsiderThesaurus
 
 Asetuksella määritetään, verrataanko 6xx-kenttien arvoja auktoriteetti-thesaurukseen. Niitä voi olla useampi.
 
+Suositus: Meillä ei ole käytössä auktoriteetti-tesauruksia, joten ei.
+
 ### OpacCatalogConcerns
 
 Asetuksella määritetään, voiko OPACin käyttäjät tehdä ilmoituksia kuvailutietueiden virheistä.
+
+Suositus: Opac ei ole käytössä, joten ei merkistystä.
 
 ### OPACShowSavings
 
 Asetuksella voidaan laittaa päälle OPACissa toiminto, joka laskee asiakkaan "säästämän" summan, kun hän lainannut teokset ostamisen sijaan. Summa lasketaan käyttäen niteiden korvaushintaa.
 
+Suositus: Opac ei ole käytössä, joten ei merkistystä.
+
 ### PrivacyPolicyConsent
 
 Asetuksella voi määrittää, pitääkö asiakkaan hyväksyä yksityisyyskäytäntö OPACiin kirjautuessa. Asetus voi olla "pakottava", "salliva" tai pois päältä. Jos päällä on pakottava, asiakkaan on pakollista hyväksyä yksityisyyskäytäntö, jotta voi käyttää OPACia. Jos se on salliva, pääsee kirjautumaan ilman hyväksyntää.
+
+Suositus: Opac ei ole käytössä, joten ei merkistystä.
 
 ### StripWhitespaceChars
 
@@ -81,15 +93,21 @@ Asetuksella voi määrittää poistetaanko kuvailutietueen MARC-kentistä ylimä
 
 [StripWhitespaceChars](https://koha-community.org/manual/23.05/en/html/catalogingpreferences.html#stripwhitespacechars)
 
+Suositus: Poista
+
 ### UpdateNotForLoanStatusOnCheckout
 
 Meille vanha asetus, jolla voi määrittää, mitä tapahtuu niteiden notforloan-tilalle lainaamisen yhteydessä.
+
+Suositus: Kuten ennestään
 
 ## Versio 23.05.02
 
 ### DefaultPatronSearchMethod
 
-Asetuksella määritetään, käytetäänkö asiakashaussa Alkaa- vai Sisältyy-hakua.
+Asetuksella määritetään, käytetäänkö asiakashaussa Alkaa- vai Sisältää-hakua.
+
+Suositus: Sisältää
 
 ## Versio 23.11
 
