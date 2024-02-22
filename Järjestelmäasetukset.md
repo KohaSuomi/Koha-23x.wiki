@@ -17,17 +17,25 @@ Asetukseen asetetaan numero sen mukaan, kuinka "syvälle" halutaan seurata. Esim
 
 Asetuksella voi määrittää, käytetäänkö OPACissa auktoriteettien näyttämisessä XSLT:tä ja mistä määritykset haetaan.
 
+Suositus: Ei merkitystä, koska OPAC ei ole käytössä
+
 ### AutomaticConfirmTransfer
 
 Korvaa AutomaticWrongTransfer-järjestelmäasetuksen.
+
+Suositus: sama kuin aiemminkin
 
 ### CatalogConcerns
 
 Asetuksella saa päälle "Kuvailutietueiden virheet" -toiminnon, jolla virkailijat (ja asiakkaat opacissa) voivat ilmoittaa kuvailutietuissa olevista virheistä. Kun asetus on päällä, tulee etusivulle uusi osio, jossa ilmoituksia voi hallita.
 
+Suositus: Kimpan valinnan mukaan
+
 ### CatalogerEmails
 
 Asetukseen määritetään, mihin sähköpostiosoitteeseen lähetetään ilmoitus kuvailutietueiden virheilmoituksista ja niiden muutoksista.
+
+Suositus: Kimpan valinnan mukaan
 
 ### ContentWarningField
 
