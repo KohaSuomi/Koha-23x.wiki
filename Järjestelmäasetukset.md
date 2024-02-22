@@ -13,7 +13,7 @@ action_id | timestamp | user | module | action | object | info | interface | scr
 
 Asetukseen asetetaan numero sen mukaan, kuinka "syvälle" halutaan seurata. Esimerkissä taso on 3.
 
-Suositus: Tuotannossa 0 eli pois päältä. Testikantaan taso 2.
+Suositus: Tuotannossa 0 eli pois päältä. Tarvittaessa ongelmia etsittäessä testikantaan taso 2, mutta sinnekin normaalitilanteessa 0.
 
 ### AuthorityXSLTOpacDetailsDisplay
 
@@ -117,125 +117,183 @@ Suositus: Sisältää
 
 Asetukseen voi määrittää sähköpostiosoitteen, jota käytetään lähettäjäosoitteena, kun lähetetään viestejä tilauksista ja niiden reklamaatioista. Jos tämä on tyhjä, käytetään ensimmäistä määritettyä osoitetta näistä: kirjaston osoite, KohaAdminEmailAddress.
 
+Suositus: Kimpan valinnan mukaan tai tyhjä
+
 #### AcquisitionsDefaultReplyTo
 
 Asetukseen voi määrittää sähköpostiosoitteen, jota käytetään vastausoitteena, kun lähetetään viestejä tilauksista ja niiden reklamaatioista. Jos tämä on tyhjä, käytetään ensimmäistä määritettyä osoitetta näistä: kirjaston vastausosoite, kirjaston osoite, ReplytoDefault, KohaAdminEmailAddress.
+
+Suositus: Kimpan valinnan mukaan tai tyhjä
 
 #### AdditionalFieldsInZ3950ResultAuthSearch
 
 Asetuksessa voi määrittää, mitä lisäkenttiä näytetään, kun haetaan auktoriteettejä Z39.50-haulla.
 
+Suositus: Kimpan valinnan mukaan tai tyhjä
+
 #### AuthorLinkSortBy
 
 Asetuksella määritetään, mihin järjestykseen auktoriteettien hakututulokset järjestetään, kun klikataan auktoriteettilinkkiä esim. perustiedot-näytöllä.
+
+Suositus: Ei merkitystä
 
 #### AuthorLinkSortOrder
 
 Liittyy yllä olevaan asetukseen. Määrittää, järjestetäänkö tulokset nousevasti vai laskevasti.
 
+Suositus: Ei merkitystä
+
 #### AutomaticCheckinAutoFill
 
 Asetuksella määritetään, täyttyvätkö varaukset automaattisesti, kun käytetään automaattista palautustoimintoa eli misc/cronjobs/automatic_checkin.pl ajastettua ajoa.
+
+Suositus: Älä salli, koska toimintoa tuskin otetaan missään käyttöön
+
 
 #### CalculateFundValuesIncludingTax
 
 Asetuksella määritetään, lasketaanko budjetissa Käytetty ja Tilattu -sarakkeiden summiin mukaan verot. Jos tähän laittaa, että lasketaan, ohittaa se toimittajan tietoihin tehdyn määrityksen (oli se mitä vaan).
 
+Suositus: Älä sisällytä, koska budjetit ovat verottomia
+
 #### CancelOrdersInClosedBaskets
 
 Asetuksella määritetään, voiko suljettujen tilauskorien tilauksia perua. Jos tähän laittaa, että voi perua, ei tarvitse ensin avata tilauskoria ensin.
+
+Suositus: Salli
 
 #### ChildNeedsGuarantor
 
 Asetuksella määritetään, pitääkö taattavaksi määritetyllä asiakastyypillä olla pakollisena takaajatieto. Asetus on ollut meillä jo ennestää ja se on nyt saatu myös yhteisöön.
 
+Suositus: Kuten aiemmin
+
 #### CookieConsent
 
 Asetuksella määritetään, vaaditaanko käyttäjää hyväksymään evästesuostumuksen virkailijaliittymässä ja verkkokirjastossa.
+
+Suositus: Älä vaadi
 
 #### CookieConsentedJS
 
 Tähän asetukseen lisätty JavaScript-koodi ajetaan, jos CookieConsent-asetus on määritetty päälle.
 
+Suositus: Jätä tyhjäksi
+
 #### DefaultAuthorityTab
+
 
 Asetuksella määritetään, mille välilehdelle avataan oletuksena, kun tarkastellaan auktoriteettitietuetta.
 
-#### DefaultPatronSearchMethod
-
-Asetuksella määritetään, käytetäänkö Alkaa vai Sisältää -hakutapaa autocomplete-asiakashauissa (eli jos käytössä on PatronAutoComplete -järjestelmäasetus, joka tarjoaa asiakastietoja jo kirjoittaessa).
+Suositus: 00x
 
 #### EmailPatronWhenHoldIsPlaced
 
 Asetuksella valitaan, lähetetäänkö asiakkaalle sähköposti, kun hänelle tehdään varaus.
 
+Suositus: Kimpan päätöksen mukaan
+
 #### ForceLibrarySelection
 
 Asetuksella valitaan, pakotetaanko käyttäjä valitsemaan kirjautumiskirjaston kirjautuessa.
+
+Suositus: Älä pakota
 
 #### ILLModuleDisclaimerByType
 
 Kaukolaina-moduuliin liittyvä asetus, jolla voi määrittää materiaalityyppikohtaisia vastuunrajauslausekkeita.
 
+Suositus: Ei merkitystä, ei käytössä
+
 #### ILLPartnerCode
 
 Asetuksella voi määrittää, minkä asiakastyypin asiakkaat voivat tehdä kaukolainapyyntöjä.
+
+Suositus: Ei merkitystä, ei käytössä
 
 #### LoadCheckoutsTableDelay
 
 Asetuksella voi määrittää viiveen siihen, kuinka nopeasti lainat ladataan näkyville, kun käytössä on "Näytä aina lainat reaaliaikaisesti" -täppä.
 
+Suositus: Testattava kimpoissa, joissa toimintoa halutaan käyttää
+
 #### OpacTrustedCheckout
 
 Asetuksella pystyy määrittämään Kohan verkkokirjastoon päälle asiakkaille lainausmahdollisuuden. Eli he pystyvät lainaamaan verkkokirjastoon kirjauduttuaan itse ilman automaatteja tai virkailijaa.
+
+Suositus: Ei merkitystä, opac ei ole käytössä
 
 #### PreservationModule
 
 Asetuksella laitetaan päälle Käsittelyerät-toiminto. Sillä pystyy luomaan eriä esim. sitomoon tai muovitettavaksi lähetettäville nide-erille ja muuttamaan niiden ei lainata -tilan eränä toiseksi.
 
+Suositus: Kimpan päätöksen mukaan
+
 #### PreservationNotForLoanDefaultTrainIn
 
 Asetuksella määritetään oletusarvo, joka niteille annetaan, kun ne lisätään käsittelyerään.
+
+Suositus: Kimpan päätöksen mukaan
 
 #### PreservationNotForLoanWaitingListIn
 
 Asetuksella määritetään oletusarvo, joka niteille annetaan, kun ne lisätään käsittelyerän odotuslistalle.
 
+Suositus: Kimpan päätöksen mukaan
+
 #### RedirectGuaranteeEmail
 
 Asetuksella voi määrittää, lähetetäänkö taattavan viestit myös takaajalle. Ei ota huomioon taattavan ikää.
+
+Suositus: Älä ota käyttöön
 
 #### SCOLoadCheckoutsByDefault
 
 Asetuksella määritetään, näytetäänkö Kohan itsepalvelulainauksessa automaattisesti kirjautuneen asiakkaan lainat.
 
+Suositus: Kimpan päätöksen mukaan
+
 #### SIP2AddOpacMessagesToScreenMessage
 
 Asetuksella määritetään, lähetetäänkö SIP2-sanomassa asiakkaan huomautus verkkokirjasto näyttöviesti-kentässä (screen message field).
+
+Suositus: Testattava
 
 #### SerialsDefaultEMailAddress
 
 Asetukseen voi määrittää sähköpostiosoitteen, jota käytetään lähettäjäosoitteena, kun lähetetään viestejä lehtitilauksista ja niiden reklamaatioista. Jos tämä on tyhjä, käytetään ensimmäistä määritettyä osoitetta näistä: kirjaston osoite, KohaAdminEmailAddress.
 
+Suositus: Kimpan päätöksen mukaan
+
 #### SerialsDefaultReplyTo
 
 Asetukseen voi määrittää sähköpostiosoitteen, jota käytetään vastausoitteena, kun lähetetään viestejä lehtitilauksista ja niiden reklamaatioista. Jos tämä on tyhjä, käytetään ensimmäistä määritettyä osoitetta näistä: kirjaston vastausosoite, kirjaston osoite, ReplytoDefault, KohaAdminEmailAddress.
+
+Suositus: Kimpan päätöksen mukaan
 
 #### SerialsSearchResultsLimit
 
 Asetuksella määritetään, kuinka monta hakutulosta näytetään lehtitilaushaussa Kausijulkaisut-moduulissa.
 
+Suositus: Ei rajoitusta eli jätä tyhjäksi
+
 #### TrackLastPatronActivityTriggers
 
 Asetuksella valitaa, mitkä tapahtumat päivittävät asiakkaan lastseen-arvon. Aina kun valitut tapahtuu, päivitetään asiakkaan lastseen-arvo sen hetkisellä päivämäärällä ja kellonajalla.
+
+Suositus: Kaikki muut paitsi Artikkelipyyntöä tehdessä
 
 #### UpdateItemLocationOnCheckout
 
 Asetuksella voi määrittää niteen hyllypaikan vaihtumaan toiseksi, kun nide lainataan. Asetukseen määritetään arvopareja, joista jos vasemmanpuoleinen vastaa lainattavaa nidettä, muutetaan hyllypaikka oikeanpuoleiseksi arvoksi.
 
+Suositus: Kimpan päätöksen mukaan
+
 * showLastPatronCount
 
 Liittyy asetukseen showLastPatron. Asetuksella voi määrittää, kuinka monen edelliseen asiakkaan tiedot näytetään Viimeisin asiakas -valikossa. 
+
+Suositus: Kimpan päätöksen mukaan
 
 ## Poistuneet järjestelmäasetukset
 
