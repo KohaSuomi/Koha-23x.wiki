@@ -1,5 +1,9 @@
 # Uudet järjestelmäasetukset
 
+Pvm | Muutos
+--- | ---
+22.2.2024 | Lisätty suositus kaikille uusille järjestelmäasetuksille.
+
 ## Versio 23.05
 
 ### ActionLogsTraceDepth
