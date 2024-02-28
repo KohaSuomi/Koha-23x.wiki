@@ -345,6 +345,10 @@ Your hold identifier is <<borrower-attribute:HOLDID>>. The followin items are wa
 ----
 ```
 
+#### Tuloste
+
+Pohjan pystyy määrittämään, mutta asiakkaille ei saa valittua kooste-täppää, koska se onnistuu vain, jos valittuna on myös joko email tai sms -täppä.
+
 ### Suomeksi
 
 #### Sähköposti
@@ -398,6 +402,10 @@ Varaustunnuksellasi <<borrower-attribute:HOLDID>> on seuraavat varaamasi teokset
 
 ----
 ```
+
+#### Tuloste
+
+Pohjan pystyy määrittämään, mutta asiakkaille ei saa valittua kooste-täppää, koska se onnistuu vain, jos valittuna on myös joko email tai sms -täppä.
 
 ## HOLDPLACED_PATRON
 
