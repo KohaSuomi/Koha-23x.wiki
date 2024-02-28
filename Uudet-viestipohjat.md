@@ -1,6 +1,9 @@
 # Uudet viestipohjat
 
-HUOM! Näitä viestipohjia ei ole vielä testattu (tilanne 21.12.2023).
+Pvm | Testattu viestipohja
+--- | ---
+28.2.2024 | HOLDDGST
+
 
 ## CART
 
