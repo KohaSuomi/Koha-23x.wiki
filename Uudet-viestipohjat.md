@@ -299,23 +299,50 @@ Kiitos!
 
 ### Englanti
 
-Pohja: email
+#### Sähköposti
+
 HTML: ei
 
 ```
-You have one or more holds available for pickup:
+Library pick-up notice 
+<<today>>
+
+Hello [% IF ( borrower.othernames ) %] <<borrowers.othernames>>!
+[% ELSIF ( borrower.firstname ) %] <<borrowers.firstname>>!
+[% ELSE %] <<borrowers.surname>>! 
+[% END %] 
+
+Your library hold identifier is <<borrower-attribute:HOLDID>>.
+
+The following items are waiting for pick-up:
+
 ----
-Title: [% hold.biblio.title %]
-Author: [% hold.biblio.author %]
-Copy: [% hold.item.copynumber %]
-Waiting since: [% hold.waitingdate %]
-Waiting at: [% hold.branch.branchname %]
-[% hold.branch.branchaddress1 %]
-[% hold.branch.branchaddress2 %]
-[% hold.branch.branchaddress3 %]
-[% hold.branch.branchcity %] [% hold.branch.branchzip %]
+[% hold.biblio.title %] [% biblio.part_number %] [% item.enumchron %] [% hold.biblio.author %] ([% item.barcode %]) at [% hold.branch.branchname %]. The last pick-up day is [% hold.expirationdate | $KohaDates dateformat => 'dmydot' %].
+
 ----
-Thank you!
+
+Please remember to take your library card with you when picking up your reservation. 
+If you do not pick up your hold, a fee of 1,00 € will be charged.
+
+
+Best regards
+<<branches.branchname>>
+<<branches.branchaddress1>>
+<<branches.branchzip>>  <<branches.branchcity>>
+<<branches.branchphone>>
+<<branches.branchreplyto>>
+www.outikirjastot.fi
+```
+
+#### Tekstiviesti
+
+```
+Your hold identifier is <<borrower-attribute:HOLDID>>. The followin items are waiting for pick-up:
+
+----
+[% hold.biblio.title %] [% biblio.part_number %] [% item.enumchron %] [% hold.biblio.author %] ([% item.barcode %]) [% hold.branch.branchname %]sta. Viimeinen noutopäivä on [% hold.expirationdate | $KohaDates dateformat => 'dmydot' %].
+
+----
 ```
 
 ### Suomeksi
@@ -331,6 +358,11 @@ Huomioita:
 [%- USE KohaDates -%]
 NOUTOILMOITUS                                        
 <<today>>
+
+Hei [% IF ( borrower.othernames ) %] <<borrowers.othernames>>!
+[% ELSIF ( borrower.firstname ) %] <<borrowers.firstname>>!
+[% ELSE %] <<borrowers.surname>>! 
+[% END %] 
 
 Varaustunnuksesi on <<borrower-attribute:HOLDID>>.
 
