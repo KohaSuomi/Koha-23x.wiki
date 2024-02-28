@@ -320,20 +320,51 @@ Thank you!
 
 ### Suomeksi
 
-Pohja: sähköposti
+#### Sähköposti
+
+Huomioita:
+* viimeisen noutopäivän saa suomalaisessa muodossa | $KohaDates dateformat => 'dmydot' -määreellä.
+* allekirjoitukseen tulee sen kirjaston tiedot, missä viimeisin kiinni jäänyt varaus palautetaan/on noudettavissa.
+* teostietojen alapuolella kannattaa olla yksi tyhjä rivi, jotta eri teokset eivät tule ns. kiinni toisiinsa.
 
 ```
-Sinulla on useampi varaus noudettavissa:
+[%- USE KohaDates -%]
+NOUTOILMOITUS                                        
+<<today>>
+
+Varaustunnuksesi on <<borrower-attribute:HOLDID>>.
+
+Seuraavat varaamasi teokset ovat noudettavissa:
+
 ----
-Teos: [% hold.biblio.title %]
-Tekijä: [% hold.biblio.author %]
-Tullut noudettavaksi: [% hold.waitingdate %]
-Viimeinen noutopäivä: [% hold.expirationdate %]
-Noutokirjasto: [% hold.branch.branchname %]
-[% hold.branch.branchaddress1 %]
-[% hold.branch.branchzip %] [% hold.branch.branchcity %]
+[% hold.biblio.title %] [% biblio.part_number %] [% item.enumchron %] [% hold.biblio.author %] ([% item.barcode %]) [% hold.branch.branchname %]sta. Viimeinen noutopäivä on [% hold.expirationdate | $KohaDates dateformat => 'dmydot' %].
+
 ----
-Kiitos!
+
+Muistathan ottaa kirjastokortin mukaan varausta noutaessasi. Noutamattomasta varauksesta perimme yhden euron.
+
+
+Terveisin 
+<<branches.branchname>>
+<<branches.branchaddress1>>
+<<branches.branchzip>>  <<branches.branchcity>>
+<<branches.branchphone>>
+<<branches.branchreplyto>>
+www.outikirjastot.fi
+```
+
+#### Tekstiviesti
+
+Huomioita: 
+* viestistä tulee pakostakin pitkä, kun useamman varauksen tiedot ympätään yhteen viestiin.
+
+```
+Varaustunnuksellasi <<borrower-attribute:HOLDID>> on seuraavat varaamasi teokset noudettavissa:
+
+----
+[% hold.biblio.title %] [% biblio.part_number %] [% item.enumchron %] [% hold.biblio.author %] ([% item.barcode %]) [% hold.branch.branchname %]sta. Viimeinen noutopäivä on [% hold.expirationdate | $KohaDates dateformat => 'dmydot' %].
+
+----
 ```
 
 ## HOLDPLACED_PATRON
