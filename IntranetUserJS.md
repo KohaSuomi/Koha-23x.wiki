@@ -460,20 +460,23 @@ $('input:radio[value="approve"]').attr('checked', true);
 
 ```
 ///ALKU///
+
 // Käyttökieli-asiakasmääreen siirto asiakkaan identitetti -osioon sivun alkuun
 $(document).ready(function () {
-if (window.location.href.indexOf("members/[memberentry.pl](http://memberentry.pl/)") > -1) {
-var holdidlabel = $('label[for="' + "patron_attr_6" + '"]');
-var clearbutton = [holdidlabel.next](http://holdidlabel.next/)().next().next();
-clearbutton.replaceWith( '<button type="button" class="fa fa-fw fa-trash fa-lg" style="color:green; border:none;">' );
-[holdidlabel.next](http://holdidlabel.next/)().next().next().on('click', function(e){
-[holdidlabel.next](http://holdidlabel.next/)().val('');
+  if (window.location.href.indexOf("members/memberentry.pl") > -1) {
+    var holdidlabel = $('label[for="' + "patron_attr_6" + '"]');
+    var clearbutton = holdidlabel.next().next().next();
+    clearbutton.replaceWith( '<button type="button" class="fa fa-fw fa-trash fa-lg" style="color:green; border:none;">' );
+    holdidlabel.next().next().next().on('click', function(e){
+        holdidlabel.next().val('');
+    });
+    var li = holdidlabel.parent();
+    $( "#identity_lgd" ).next().append(li);
+  }
 });
-var li = holdidlabel.parent();
-$( "#identity_lgd" ).next().append(li);
-}
-});
+
 ///LOPPU///
+
 ```
 
 ## Lainaus ja palautus
