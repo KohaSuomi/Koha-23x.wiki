@@ -2,7 +2,11 @@ Pvm | Muutos
 --- | ---
 12.2.2024 | Kaikki käyty läpi, kolme toimimatonta tiketöity
 16.2.2024 | Lisätty Laita Muutospyynnöt-sivulla oletuksena valinta Hyväksy-kohtaan ja päivitetty kielten priorisointi rimpsu uudempaan. Lisätty Laita niteiden eräpoistossa täppä kohtaan "Poista tietueet. Lisätty Käyttökieli-asiakasmääreen siirto asiakkaan identitetti -osioon sivun alkuun. Hakurajausten viive -lisätty ei toimivien listalle.
-29.2.2024 | Korjattu Käyttökieli-asiakasmääreen siirto -rimpsu, koska siinä oli jonkinlainen copipaste-virhe.
+29.2.2024 | Korjattu Käyttökieli-asiakasmääreen siirto -rimpsu, koska siinä oli jonkinlainen copipaste-virhe. Lisätty "Jos jokin ei toimi" -otsikko. Lisätty Varaustunnuksen siirto -rimpsun kohdalle huomautus "Rimpsu pitää laittaa asetukseen ennen henkilötunnuksen lisäys -rimpsua, jotta määre asettuu oikeaan kohtaan näytöllä.".
+
+## Jos jokin ei toimi
+
+Jos jokin ei toimi, tarkista, ettei rivien kohdalla ole punaisia rasteja. Silloin yleensä sillä rivillä on jokin virhe. Kokeile kopioida rimpsu uudelleen, jos vaikka kopioitaessa on käynyt jotain hassua. Asetuksessa ei myöskään saa olla ns. tavallista tekstiä välissä. Jos haluaa lisätä huomautuksia yms. laita rivin alkuun ///-merkkejä. Jos nämäkään ei auta, kysäse Annelilta apua.
 
 ## Ei vielä toimi
 
@@ -207,7 +211,7 @@ $(document).ready(function () {
 
 ```
 /// ALKU ///
-// Varaustunnus-asiakasmääreen siirto asiakkaan muokkausnäytöllä asiakkaan nimen alapuolelle. Muista tarkistaa patron_atrr_-arvot vastaamaan oman kimpan tietoja
+// Varaustunnus-asiakasmääreen siirto asiakkaan muokkausnäytöllä asiakkaan nimen alapuolelle. Muista tarkistaa patron_atrr_-arvot vastaamaan oman kimpan tietoja. Rimpsu pitää laittaa asetukseen ennen henkilötunnuksen lisäys -rimpsua, jotta määre asettuu oikeaan kohtaan näytöllä.
 $(document).ready(function () {
   if (window.location.href.indexOf("members/memberentry.pl") > -1) {
     var holdidlabel = $('label[for="' + "patron_attr_2" + '"]');
