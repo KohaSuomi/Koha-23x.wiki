@@ -6,7 +6,7 @@ Pvm | Muutos
 
 ## Jos jokin ei toimi
 
-Jos jokin ei toimi, tarkista, ettei rivien kohdalla ole punaisia rasteja. Silloin yleensä sillä rivillä on jokin virhe. Kokeile kopioida rimpsu uudelleen, jos vaikka kopioitaessa on käynyt jotain hassua. Asetuksessa ei myöskään saa olla ns. tavallista tekstiä välissä. Jos haluaa lisätä huomautuksia yms. laita rivin alkuun ///-merkkejä. Jos nämäkään ei auta, kysäse Annelilta apua.
+Jos jokin ei toimi, tarkista, ettei rivien kohdalla ole punaisia rasteja. Silloin yleensä sillä rivillä on jokin virhe. Kokeile kopioida rimpsu uudelleen, jos vaikka kopioitaessa on käynyt jotain hassua. Asetuksessa ei myöskään saa olla ns. tavallista tekstiä välissä. Jos haluaa lisätä huomautuksia yms. laita rivin alkuun ///-merkkejä. Jos nämäkään ei auta, kysäse Annelilta apua. Tiketin 538 -rimpsun varoituksesta ei tarvitse välittää, asetus ei vain jostain syystä tykkää siinä käytetystä tavasta käyttää pilkkua. Se toimii silti.
 
 ## Ei vielä toimi
 
