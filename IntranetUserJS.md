@@ -2,6 +2,7 @@ Pvm | Muutos
 --- | ---
 12.2.2024 | Kaikki käyty läpi, kolme toimimatonta tiketöity
 16.2.2024 | Lisätty Laita Muutospyynnöt-sivulla oletuksena valinta Hyväksy-kohtaan ja päivitetty kielten priorisointi rimpsu uudempaan. Lisätty Laita niteiden eräpoistossa täppä kohtaan "Poista tietueet. Lisätty Käyttökieli-asiakasmääreen siirto asiakkaan identitetti -osioon sivun alkuun. Hakurajausten viive -lisätty ei toimivien listalle.
+29.2.2024 | Korjattu Käyttökieli-asiakasmääreen siirto -rimpsu, koska siinä oli jonkinlainen copipaste-virhe.
 
 ## Ei vielä toimi
 
