@@ -3,6 +3,7 @@ Pvm | Muutos
 12.2.2024 | Kaikki käyty läpi, kolme toimimatonta tiketöity
 16.2.2024 | Lisätty Laita Muutospyynnöt-sivulla oletuksena valinta Hyväksy-kohtaan ja päivitetty kielten priorisointi rimpsu uudempaan. Lisätty Laita niteiden eräpoistossa täppä kohtaan "Poista tietueet. Lisätty Käyttökieli-asiakasmääreen siirto asiakkaan identitetti -osioon sivun alkuun. Hakurajausten viive -lisätty ei toimivien listalle.
 29.2.2024 | Korjattu Käyttökieli-asiakasmääreen siirto -rimpsu, koska siinä oli jonkinlainen copipaste-virhe. Lisätty "Jos jokin ei toimi" -otsikko. Lisätty Varaustunnuksen siirto -rimpsun kohdalle huomautus "Rimpsu pitää laittaa asetukseen ennen henkilötunnuksen lisäys -rimpsua, jotta määre asettuu oikeaan kohtaan näytöllä.".
+12.3.2024 | Lisätty Varaustunnuksen generointi -rimpsu
 
 ## Jos jokin ei toimi
 
@@ -10,7 +11,6 @@ Jos jokin ei toimi, tarkista, ettei rivien kohdalla ole punaisia rasteja. Silloi
 
 ## Ei vielä toimi
 
-* [Varaustunnuksen generointi](https://github.com/KohaSuomi/Koha-23x/issues/119)
 * [Nidetaulukon siirto](https://github.com/KohaSuomi/Koha-23x/issues/118)
 * [Ylimääräisten välilyöntien poisto ei toimi 952o-kentässä](https://github.com/KohaSuomi/Koha-23x/issues/117)
 * [Hakurajausten viive](https://github.com/KohaSuomi/Koha-23x/issues/120)
@@ -289,6 +289,40 @@ $(document).ready(function () {
 
 
 
+```
+
+ //ALKU
+// Varaustunnuksen automaattinen generointi. Kentän jälkeen lisätty kolme pistettä, josta muodostus tapahtuu. Uudelle asiakkaalle varaustunnus muodostuu automaattisesti kolmea pistettä painamatta.
+// Tarkista oman tietokannan oikea payhdessätron_attr-arvo esim. selaimen Tarkista/Inspect element -toiminnolla.
+$(document).ready(function(){
+    if (window.location.pathname == '/cgi-bin/koha/members/memberentry.pl' && window.location.search.includes("?op=add&") || window.location.search.includes("?op=duplicate&")) {
+      var unixepoch = Math.round( (new Date()).getTime() / 10 ).toString();
+      var epochdashed = unixepoch.replace( /(....)/g, '$1-').replace(/-$/,'' );
+      $('textarea#patron_attr_2').val(epochdashed);
+      
+	  $( '<a class="buttonDot" href="#" id="generate_holdid" title="Luo varaustunnus" style="vertical-align: top;"> ...</a>' ).insertAfter( "#patron_attr_2");
+	  $("#generate_holdid").click(function(event) {
+        event.preventDefault();
+          unixepoch = Math.round( (new Date()).getTime() / 10 ).toString();
+          epochdashed = unixepoch.replace( /(....)/g, '$1-').replace(/-$/,'' );
+          $('textarea#patron_attr_2').val(epochdashed);
+		  $("#patron_attr_2").trigger('blur');
+      });
+    }
+
+      if (window.location.pathname == '/cgi-bin/koha/members/memberentry.pl' && window.location.search.includes("?op=modify")) {
+	  $( '<a class="buttonDot" href="#" id="generate_holdid" title="Luo varaustunnus" style="vertical-align: top;"> ...</a>' ).insertAfter( "#patron_attr_2");
+	  $("#generate_holdid").click(function(event) {
+        event.preventDefault();
+          unixepoch = Math.round( (new Date()).getTime() / 10 ).toString();
+          epochdashed = unixepoch.replace( /(....)/g, '$1-').replace(/-$/,'' );
+          $('textarea#patron_attr_2').val(epochdashed);
+		  $("#patron_attr_2").trigger('blur');
+      });
+    }
+});
+//LOPPU
+```
 ```
 /// ALKU ///
 
