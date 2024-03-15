@@ -3,7 +3,8 @@ Pvm | Muutos
 12.2.2024 | Kaikki käyty läpi, kolme toimimatonta tiketöity
 16.2.2024 | Lisätty Laita Muutospyynnöt-sivulla oletuksena valinta Hyväksy-kohtaan ja päivitetty kielten priorisointi rimpsu uudempaan. Lisätty Laita niteiden eräpoistossa täppä kohtaan "Poista tietueet. Lisätty Käyttökieli-asiakasmääreen siirto asiakkaan identitetti -osioon sivun alkuun. Hakurajausten viive -lisätty ei toimivien listalle.
 29.2.2024 | Korjattu Käyttökieli-asiakasmääreen siirto -rimpsu, koska siinä oli jonkinlainen copipaste-virhe. Lisätty "Jos jokin ei toimi" -otsikko. Lisätty Varaustunnuksen siirto -rimpsun kohdalle huomautus "Rimpsu pitää laittaa asetukseen ennen henkilötunnuksen lisäys -rimpsua, jotta määre asettuu oikeaan kohtaan näytöllä.".
-12.3.2024 | Lisätty Varaustunnuksen generointi -rimpsu
+12.3.2024 | Lisätty Varaustunnuksen generointi -rimpsu.
+15.3.2024 | Lisätty Nidelistauksen siirto -rimpsu Tiedonhaun vapaaehtoisiin.
 
 ## Jos jokin ei toimi
 
@@ -11,7 +12,6 @@ Jos jokin ei toimi, tarkista, ettei rivien kohdalla ole punaisia rasteja. Silloi
 
 ## Ei vielä toimi
 
-* [Nidetaulukon siirto](https://github.com/KohaSuomi/Koha-23x/issues/118)
 * [Ylimääräisten välilyöntien poisto ei toimi 952o-kentässä](https://github.com/KohaSuomi/Koha-23x/issues/117)
 * [Hakurajausten viive](https://github.com/KohaSuomi/Koha-23x/issues/120)
 
@@ -930,5 +930,20 @@ $(document).ready(function() {
   });
 //END
 
+/// LOPPU ///
+```
+
+Muuttunut versioon 23.11
+```
+/// ALKU ///
+/* Niteen muokkauksessa nidelistan siirto niteen muokkauksen alapuolelle */
+$( document ).ready(function() {
+  if (window.location.pathname == '/cgi-bin/koha/cataloguing/additem.pl') {
+    $( '#cat_additem #cataloguing_additem_itemlist' ).after( $( '#cat_additem #cataloguing_additem_itemlist #itemst_wrapper' ).parents( 'div' ).html() );
+    $( '#cat_additem #cataloguing_additem_itemlist #itemst_wrapper' ).parent( 'div' ).hide();
+    $( '#cat_additem #cataloguing_additem_itemlist' ).prepend( $( '#cat_additem #cataloguing_additem_itemlist>.row' ) );
+    $(window).scrollTop(0);
+  }
+});
 /// LOPPU ///
 ```
