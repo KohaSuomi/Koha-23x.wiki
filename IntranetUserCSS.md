@@ -618,6 +618,7 @@ Muutettu JS-rimpsusta CSS-rimpsuksi versiossa 23.11.
 ```
 /* Piilota Uusi/Renew-vaihtoehto yläpalkista */
 a.keep_text[href="#renew_search"] { display: none; }
+```
 
 ## Ei enää tarpeen
 
