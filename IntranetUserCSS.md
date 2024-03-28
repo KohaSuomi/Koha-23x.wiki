@@ -7,6 +7,7 @@ Pvm | Tieto
 25.3.2024 | Lisätty Muita-osioon Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet'
 28.3.2024 | Lisätty Muita-osioon Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' -rimpsuista versiot, jotka toimivat vanhemmilla Firefox-versioillta (vanhempi kuin 121).
 28.3.2024 | Lisätty Muita-osioon Piilota Uusi/Renew-vaihtoehto yläpalkista. JS-versio muutettu CSS-versioksi eli poista vastaava IntranetUserJS-asetuksesta, jos olet jo ehtinyt lisätä sellaisen.
+28.3.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Perheen lainat -välilehti -rimpsu. JS-versio muutettu CSS-versioksi eli poista vastaava IntranetUserJS-asetuksesta, jos olet jo ehtinyt lisätä sellaisen.
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -204,8 +205,11 @@ body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
 body#pat_memberentrygen.pat fieldset#memberentry_patron_attributes.rows { display:none; }
 ```
 
-
-
+Muutettu JS-rimpsusta CSS-rimpsuksi versiossa 23.11.
+```
+/* Piilota Perheen lainat -välilehti */
+#relatives-issues-tab { display: none; }
+```
 
 ## Maksut
 
