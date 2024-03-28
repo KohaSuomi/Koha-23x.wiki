@@ -6,6 +6,7 @@ Pvm | Tieto
 15.2.2024 | Lisätty varauksen palautuksessa Älä huomioi -napin piilotukseen liittyvän rimpsun jälkeen lisäys, joka kannattaa lisätä, jos käytössä on nidepaketit
 25.3.2024 | Lisätty Muita-osioon Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet'
 28.3.2024 | Lisätty Muita-osioon Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' -rimpsuista versiot, jotka toimivat vanhemmilla Firefox-versioillta (vanhempi kuin 121).
+28.3.2024 | Lisätty Piilota Uusi/Renew-vaihtoehto yläpalkista. JS-versio muutettu CSS-versioksi eli poista vastaava IntranetUserJS-asetuksesta, jos olet jo ehtinyt lisätä sellaisen.
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -608,6 +609,11 @@ Tämä toimii vain Firefox-versiosta 121 alkaen.
 fieldset:has(select#exclude_from_local_holds_priority),
 fieldset:has(select#mark_items_returned) { display: none; }
 ```
+
+Muutettu JS-rimpsusta CSS-rimpsuksi versiossa 23.11.
+```
+/* Piilota Uusi/Renew-vaihtoehto yläpalkista */
+a.keep_text[href="#renew_search"] { display: none; }
 
 ## Ei enää tarpeen
 
