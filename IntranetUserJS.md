@@ -6,6 +6,7 @@ Pvm | Muutos
 12.3.2024 | Lisätty Varaustunnuksen generointi -rimpsu.
 15.3.2024 | Lisätty Nidelistauksen siirto -rimpsu Tiedonhaun vapaaehtoisiin.
 26.3.2024 | Poistettu Ceepos-maksunapin rimpsu, koska se oli virheellinen ja se on siirretty osaksi Ceepos-liitännäistä.
+28.3.2024 | Poistettu Piilota Perheen lainat -välilehti ja Piilota Uusi/Renew-vaihtoehto yläpalkista. Ne on muutettu CSS-versioiksi ja uudet versiot löytyvät IntranetUserCSS-wikistä.
 
 ## Jos jokin ei toimi
 
@@ -354,17 +355,6 @@ $(document).ready(function() {
 /// LOPPU //
 ```
 
-Muuttunut versioon 23.11:
-```
-/// ALKU ///
-
-/* Piilota Perheen lainat -välilehti */
-$(document).ready(function() {
- $("a#relatives-issues-tab").parent().hide(); });
-
-/// LOPPU ///
-```
-
 ```
 /// ALKU ///
 /// Siirretään asiakkaan lainaus- ja tiedot-sivuille odottavat varaukset valikon alle ///
@@ -536,17 +526,6 @@ $(document).ready(function(){
     });
   }
 });
-/// LOPPU ///
-```
-
-Muuttunut versiossa 23.11:
-```
-/// ALKU ///
-/* Piilota Uusi/Renew-vaihtoehto yläpalkista. Uusinnan pystyy tekemään tällä ilman kirjastokorttia, pelkällä nidenumerolla. Joissain kimpoissa tämä on kiellettyä. */
-$(document).ready(function () {
-  $( "a[aria-controls='renew_search']" ).hide();
-});
-
 /// LOPPU ///
 ```
 
