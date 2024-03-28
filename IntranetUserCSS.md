@@ -5,6 +5,7 @@ Pvm | Tieto
 7.2.2024 | Lisätty Muita-kohtaan taulukon rivien värimuutosrimpsu ja Varaukset-kohtaan monivarauksessa ensimmäisen sarakkeen piilotus sekä Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpteutunut -välilehti. Lisätty Piilota Muut määreet ja tunnukset -kohta asiakkaan muokkauksesta -rimpsu Asiakkaat-osioon vapaaehtoisiin.
 15.2.2024 | Lisätty varauksen palautuksessa Älä huomioi -napin piilotukseen liittyvän rimpsun jälkeen lisäys, joka kannattaa lisätä, jos käytössä on nidepaketit
 25.3.2024 | Lisätty Muita-osioon Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet'
+28.3.2024 | Lisätty Muita-osioon Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' -rimpsuista versiot, jotka toimivat vanhemmilla Firefox-versioillta (vanhempi kuin 121).
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -201,6 +202,9 @@ body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
 /* Piilota Muut määreet ja tunnukset -kohta asiakkaan muokkauksesta. Voi olla tarpeen, jos kaikki määreet on siirretty toiseen kohtaan lomakkeella. */
 body#pat_memberentrygen.pat fieldset#memberentry_patron_attributes.rows { display:none; }
 ```
+
+
+
 
 ## Maksut
 
@@ -589,12 +593,21 @@ body#rep_guided_reports_start.rep button#format + ul li:nth-child(3){display: no
 }
 ```
 
+Tämä toimii vanhemmilla Firefox-versiolla kuin 121. Käytä tätä, jos et ole varma, että kaikilla käyttäjillä on uudempi versio.
+```
+/* Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Palauta niteet' */
+body#tools_batchMod-edit div#cataloguing_additem_newitem
+fieldset.rows:nth-child(4),
+body#tools_batchMod-edit div#cataloguing_additem_newitem
+fieldset.rows:nth-child(5) { display:none; }
+```
+
+Tämä toimii vain Firefox-versiosta 121 alkaen.
 ```
 /* Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' */
 fieldset:has(select#exclude_from_local_holds_priority),
 fieldset:has(select#mark_items_returned) { display: none; }
 ```
-
 
 ## Ei enää tarpeen
 
