@@ -8,6 +8,7 @@ Pvm | Tieto
 28.3.2024 | Lisätty Muita-osioon Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' -rimpsuista versiot, jotka toimivat vanhemmilla Firefox-versioillta (vanhempi kuin 121).
 28.3.2024 | Lisätty Muita-osioon Piilota Uusi/Renew-vaihtoehto yläpalkista. JS-versio muutettu CSS-versioksi eli poista vastaava IntranetUserJS-asetuksesta, jos olet jo ehtinyt lisätä sellaisen.
 28.3.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Perheen lainat -välilehti -rimpsu. JS-versio muutettu CSS-versioksi eli poista vastaava IntranetUserJS-asetuksesta, jos olet jo ehtinyt lisätä sellaisen.
+3.4.2024 | Korjattu Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' -rimpsun has-versio. Se piilotti myös asiakastyypin muokkauksesta tietoja. Nyt tarkempi versio, joka aktivoituu vain niteiden erämuokkauksessa.
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -610,8 +611,8 @@ fieldset.rows:nth-child(5) { display:none; }
 Tämä toimii vain Firefox-versiosta 121 alkaen.
 ```
 /* Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' */
-fieldset:has(select#exclude_from_local_holds_priority),
-fieldset:has(select#mark_items_returned) { display: none; }
+body#tools_batchMod-edit fieldset:has(select#exclude_from_local_holds_priority),
+body#tools_batchMod-edit fieldset:has(select#mark_items_returned) { display: none; }
 ```
 
 Muutettu JS-rimpsusta CSS-rimpsuksi versiossa 23.11.
