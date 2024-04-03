@@ -8,6 +8,7 @@ Pvm | Muutos
 26.3.2024 | Poistettu Ceepos-maksunapin rimpsu, koska se oli virheellinen ja se on siirretty osaksi Ceepos-liitännäistä.
 28.3.2024 | Poistettu Piilota Perheen lainat -välilehti ja Piilota Uusi/Renew-vaihtoehto yläpalkista. Ne on muutettu CSS-versioiksi ja uudet versiot löytyvät IntranetUserCSS-wikistä.
 3.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilottaa 'Other names' kentän valituille asiakastyypeille -rimpsu
+3.4.2024 | Siirretty Hakurajausten viive ei-toimivista ei-tarvittaviin
 
 ## Jos jokin ei toimi
 
@@ -16,7 +17,10 @@ Jos jokin ei toimi, tarkista, ettei rivien kohdalla ole punaisia rasteja. Silloi
 ## Ei vielä toimi
 
 * [Ylimääräisten välilyöntien poisto ei toimi 952o-kentässä](https://github.com/KohaSuomi/Koha-23x/issues/117)
-* [Hakurajausten viive](https://github.com/KohaSuomi/Koha-23x/issues/120)
+
+## Ei tarvita enää
+
+* [Hakurajausten viive](https://github.com/KohaSuomi/Koha-23x/issues/120) - rimpsu on plugarisoitu, eikä sitä laiteta enää IntranetUserJS:ään.
 
 ## Asiakkaat
 
