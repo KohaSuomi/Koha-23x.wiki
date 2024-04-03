@@ -7,6 +7,7 @@ Pvm | Muutos
 15.3.2024 | Lisätty Nidelistauksen siirto -rimpsu Tiedonhaun vapaaehtoisiin.
 26.3.2024 | Poistettu Ceepos-maksunapin rimpsu, koska se oli virheellinen ja se on siirretty osaksi Ceepos-liitännäistä.
 28.3.2024 | Poistettu Piilota Perheen lainat -välilehti ja Piilota Uusi/Renew-vaihtoehto yläpalkista. Ne on muutettu CSS-versioiksi ja uudet versiot löytyvät IntranetUserCSS-wikistä.
+3.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilottaa 'Other names' kentän valituille asiakastyypeille -rimpsu
 
 ## Jos jokin ei toimi
 
@@ -507,6 +508,23 @@ $(document).ready(function () {
 
 ///LOPPU///
 
+```
+
+```
+///ALKU///
+
+// Piilottaa 'Other names' kentän valituille asiakastyypeille (categorycode) muokkauslomakkeilla (add, modify, duplicate)
+$(document).ready(function () {
+if ( window.location.pathname == '/cgi-bin/koha/members/memberentry.pl' ) {
+var categories = ["YHTEISO", "KAUKOLAINA", "AUTOM", "EITILASTO", "VIRKAILIJA", "API"];
+if ( ( window.location.search.includes('?op=add') && categories.some(cat => window.location.search.includes(cat)) ) || ( ( window.location.search.includes('?op=modify') || window.location.search.includes('?op=duplicate') ) && categories.some(cat => $('.patroncategory')[0].innerHTML.includes(cat)) ) ) {
+$('#othernames').attr('disabled', 'disabled');
+// Piilottaa li-elementin, jonka sisällä on label ja input
+$('#othernames').parent().hide();
+}
+}
+});
+///LOPPU///
 ```
 
 ## Lainaus ja palautus
