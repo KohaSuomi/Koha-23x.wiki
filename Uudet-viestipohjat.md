@@ -4,6 +4,7 @@ Pvm | Testattu viestipohja
 --- | ---
 28.2.2024 | HOLDDGST
 
+[Yhteisön wiki eri viestipohjista versiossa 23.11](https://wiki.koha-community.org/wiki/Notices_and_Slips_-_Koha_23.11_defaults)
 
 ## CART
 
