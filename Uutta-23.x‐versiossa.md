@@ -527,7 +527,7 @@ Taustatöissä Elasticsearchin uudelleenindeksoinnissa raportti-osioon tulee jat
 
 Kohaan on lisätty uusi Preservation eli Käsittelyerät -toiminti, jolla voi seurata nidejoukkoja erilaisissa käsittelytapahtumissa kuten esim. sitomoon vienneissä, digitoitavana olevista, muovitettavista yms.
 
-Nidejoukko viedään ensin odotuslistalle, josta ne lisätään käsittelyerään, jolloin niille tulee määritetty notforloan-arvo. Kun erä on "valmis", "lähetetään" se kohteeseensa. Kun erän niteet ovat saaneet käsittelynsä, "vastaanotetaan" ne taas ja notforloan-arvo poistuu.
+Nidejoukko viedään ensin odotuslistalle, josta ne lisätään käsittelyerään, jolloin niille tulee määritetty notforloan-arvo. Kun erä on "valmis", "lähetetään" se kohteeseensa. Kun erän niteet ovat saaneet käsittelynsä, "vastaanotetaan" ne taas. Niteen notforloan-arvo ei poistu, vaan se kannattaa määrittää poistumaan palautuksessa UpdateNotForLoanStatusOnCheckin -järjestelmäasetuksella.
 
 Käsittelyeristä voi tulostaa myös halutessaan kuitteja.
 
