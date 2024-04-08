@@ -10,6 +10,7 @@ Pvm | Tieto
 28.3.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Perheen lainat -välilehti -rimpsu. JS-versio muutettu CSS-versioksi eli poista vastaava IntranetUserJS-asetuksesta, jos olet jo ehtinyt lisätä sellaisen.
 3.4.2024 | Korjattu Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' -rimpsun has-versio. Se piilotti myös asiakastyypin muokkauksesta tietoja. Nyt tarkempi versio, joka aktivoituu vain niteiden erämuokkauksessa.
 8.4.2024 | Lisätty Piilota Nidetyyppi-sarake korissa -rimpsu Tiedonhaun vapaaehtoisiin.
+8.4.2024 | Lisätty Ei tarvittaviin Automatic renewal / Automaattinen uusinta -checkboxi piiloon ja Muihin vapaaehtoisiin Musta yläpalkki leveämmäksi
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -606,6 +607,16 @@ body#rep_guided_reports_start.rep button#format + ul li:nth-child(3){display: no
 }
 ```
 
+Jos logo ei mahdu yläpalkkiin, voi sitä leventää tällä. Huomioitava, että samalla levenee myös alapalkki.
+```
+/* Musta yläpalkki leveämmäksi */
+.navbar {
+height: 50px;
+background-color: #383838;
+}
+```
+
+
 Tämä toimii vanhemmilla Firefox-versiolla kuin 121. Käytä tätä, jos et ole varma, että kaikilla käyttäjillä on uudempi versio.
 ```
 /* Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Palauta niteet' */
@@ -655,4 +666,10 @@ body#ser_serials-edit.ser fieldset.rows ol li label {float: left; font-weight: 7
 /* Piilota raporttien kaavio-napit */
 body#rep_guided_reports_start div#toolbar a[data-target="#chartModal"] {display: none;}
 body#rep_guided_reports_start div#toolbar a[data-target="#chartModal"] + a {display: none;}
+```
+
+Menee piiloon BorrowerUnwantedField-järjestelmäasetuksella laittamalla rastin kohtaan autorenew_checkouts
+```
+/* Automatic renewal / Automaattinen uusinta -checkboxi piiloon */
+body#circ_circulation #set-automatic-renewal { display: none; }
 ```
