@@ -9,6 +9,7 @@ Pvm | Tieto
 28.3.2024 | Lisätty Muita-osioon Piilota Uusi/Renew-vaihtoehto yläpalkista. JS-versio muutettu CSS-versioksi eli poista vastaava IntranetUserJS-asetuksesta, jos olet jo ehtinyt lisätä sellaisen.
 28.3.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Perheen lainat -välilehti -rimpsu. JS-versio muutettu CSS-versioksi eli poista vastaava IntranetUserJS-asetuksesta, jos olet jo ehtinyt lisätä sellaisen.
 3.4.2024 | Korjattu Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' -rimpsun has-versio. Se piilotti myös asiakastyypin muokkauksesta tietoja. Nyt tarkempi versio, joka aktivoituu vain niteiden erämuokkauksessa.
+8.4.2024 | Lisätty Piilota Nidetyyppi-sarake korissa -rimpsu Tiedonhaun vapaaehtoisiin.
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -471,6 +472,12 @@ body#catalog_itemsearch.catalog th#item_inventoryno { display: none; }
 /* Poista kansikuvasarakkeen tekstit hakutuloksista */
 body#catalog_results.catalog div.no-image {display: none;}
 body#catalog_results.catalog td.bookcoverimg div.hint {display:none;}
+```
+
+```
+/* Piilota Nidetyyppi-sarake korissa */
+#cart_basket th:nth-child(3),
+#cart_basket td:nth-child(3) { display: none; }
 ```
 
 ### Epäselvät
