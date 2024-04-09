@@ -7,8 +7,9 @@ Pääkäyttäjien muistilista asioista, mitä pitää muistaa tehdä
 
 ## Versionvaihdon jälkeen
 
-Asiakastiedon muokkauksessa asiakastiedon poistamisen esto -täppä käyttöön esim.
-- Automaattutunnukset
+Asiakastiedon muokkauksessa voi laittaa asiakastiedon poistamisen esto -täpän käyttöön esim.
+- Automaattitunnukset
 - API-tunnukset
 - lainojen, varausten anonymisointiin liittyvä asiakastieto 
 - muita?
+
