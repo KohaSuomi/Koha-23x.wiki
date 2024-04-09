@@ -7,8 +7,9 @@ Pvm | Muutos
 15.3.2024 | Lisätty Nidelistauksen siirto -rimpsu Tiedonhaun vapaaehtoisiin.
 26.3.2024 | Poistettu Ceepos-maksunapin rimpsu, koska se oli virheellinen ja se on siirretty osaksi Ceepos-liitännäistä.
 28.3.2024 | Poistettu Piilota Perheen lainat -välilehti ja Piilota Uusi/Renew-vaihtoehto yläpalkista. Ne on muutettu CSS-versioiksi ja uudet versiot löytyvät IntranetUserCSS-wikistä.
-3.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilottaa 'Other names' kentän valituille asiakastyypeille -rimpsu
-3.4.2024 | Siirretty Hakurajausten viive ei-toimivista ei-tarvittaviin
+3.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilottaa 'Other names' kentän valituille asiakastyypeille -rimpsu.
+3.4.2024 | Siirretty Hakurajausten viive ei-toimivista ei-tarvittaviin.
+9.4.2024 | Lisätty Indeksointi-työryhmän päättämät muutokset -kohtaan tiedonhaussa uusi lisäys [tiketin #663](https://github.com/KohaSuomi/Koha/issues/663) mukaisesti.
 
 ## Jos jokin ei toimi
 
@@ -646,6 +647,12 @@ $(document).ready(function() {
   
   $("#searchterms select option[value='location,wrdl']").val('loc'); /* Muuttaa location-arvon loc-arvoksi "Hakusanat"-valikossa */
   });
+
+$(document).ready(function () {
+  if (window.location.href.indexOf("catalogue/search.pl?advsearch=1&edit_search=1") > -1) {
+      $("#searchterms select option[value='location']").val('loc'); /* Muuttaa location-arvon loc-arvoksi "Hakusanat"-valikossa, kun hakua mennään muokkaamaan*/     
+  }
+});
   /// LOPPU ///
 ```
 
