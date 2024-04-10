@@ -14,7 +14,7 @@ Asiakastiedon muokkauksessa voi laittaa asiakastiedon poistamisen esto -täpän 
 - muita?
 
 
-Nidehaku-toiminnossa on mahdollisuus rajata saatavuuden mukaan, joten tarpeettomina
+Nidehaku-toiminnossa on uutena ominaisuutena mahdollisuus rajata hakua saatavuuden mukaan, joten tarpeettomina
 Ylläpito/Nidehakukentät
 - mahdollinen käytössä oleva Damaged-kenttä pois
 - mahdollinen käytössä oleva Lost-kenttä pois
