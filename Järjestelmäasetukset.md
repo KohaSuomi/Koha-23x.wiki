@@ -283,7 +283,7 @@ Suositus: Ei rajoitusta eli jätä tyhjäksi
 
 #### TrackLastPatronActivityTriggers
 
-Asetuksella valitaa, mitkä tapahtumat päivittävät asiakkaan lastseen-arvon. Aina kun valitut tapahtuu, päivitetään asiakkaan lastseen-arvo sen hetkisellä päivämäärällä ja kellonajalla.
+Asetuksella valitaan, mitkä tapahtumat päivittävät asiakkaan lastseen-arvon. Aina kun valitut tapahtuu, päivitetään asiakkaan lastseen-arvo sen hetkisellä päivämäärällä ja kellonajalla.
 
 Suositus: Kaikki muut paitsi Artikkelipyyntöä tehdessä
 
