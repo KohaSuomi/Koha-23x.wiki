@@ -13,3 +13,10 @@ Asiakastiedon muokkauksessa voi laittaa asiakastiedon poistamisen esto -täpän 
 - lainojen, varausten anonymisointiin liittyvä asiakastieto 
 - muita?
 
+
+Nidehaku-toiminnossa on mahdollisuus rajata saatavuuden mukaan, joten tarpeettomina
+Ylläpito/Nidehakukentät
+- mahdollinen käytössä oleva Damaged-kenttä pois
+- mahdollinen käytössä oleva Lost-kenttä pois
+- mahdollinen käytössä oleva Withdrawn-kenttä pois
+
