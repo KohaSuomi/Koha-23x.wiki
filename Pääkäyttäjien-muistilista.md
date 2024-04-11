@@ -21,6 +21,6 @@ Nidehaku-toiminnossa on uutena ominaisuutena mahdollisuus rajata hakua saatavuud
 - mahdollinen käytössä oleva Withdrawn-kenttä pois
 
 Ylläpito/Maksutyypit
-Arvoissa uusi valittava arvo: Estää lainauksen? 
+Arvoissa on uusi valittava arvo: Estää lainauksen? 
 Liittyen tähän: Lasketaan mukaan noissuecharge-asetukseen?
 
