@@ -23,3 +23,5 @@ Nidehaku-toiminnossa on uutena ominaisuutena mahdollisuus rajata hakua saatavuud
 Ylläpito/Maksutyypit
 - Arvoissa on uusi valittava arvo: Estää lainauksen? Liittyen tähän: Lasketaan mukaan noissuecharge-asetukseen?
 
+Asiakastiedot
+- testaa hetuarvon lisäys ja syntymäajan muodostuminen hetusta
