@@ -10,7 +10,7 @@ Pvm | Muutos
 3.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilottaa 'Other names' kentän valituille asiakastyypeille -rimpsu.
 3.4.2024 | Siirretty Hakurajausten viive ei-toimivista ei-tarvittaviin.
 9.4.2024 | Lisätty Indeksointi-työryhmän päättämät muutokset -kohtaan tiedonhaussa uusi lisäys [tiketin #663](https://github.com/KohaSuomi/Koha/issues/663) mukaisesti.
-
+12.4.2024 | Päivitetty Muuttaa vastaanotettavien kuljetusten varaustietokentän (transferstoreceive) muotoon kyllä/ei -rimpsu oikeaan muotoon. Jostain tullut mukaan vanhempi versio. Uusi poimittu [tiketistä #687](https://github.com/KohaSuomi/Koha/issues/687).
 ## Jos jokin ei toimi
 
 Jos jokin ei toimi, tarkista, ettei rivien kohdalla ole punaisia rasteja. Silloin yleensä sillä rivillä on jokin virhe. Kokeile kopioida rimpsu uudelleen, jos vaikka kopioitaessa on käynyt jotain hassua. Asetuksessa ei myöskään saa olla ns. tavallista tekstiä välissä. Jos haluaa lisätä huomautuksia yms. laita rivin alkuun ///-merkkejä. Jos nämäkään ei auta, kysäse Annelilta apua. Tiketin 538 -rimpsun varoituksesta ei tarvitse välittää, asetus ei vain jostain syystä tykkää siinä käytetystä tavasta käyttää pilkkua. Se toimii silti.
@@ -566,19 +566,18 @@ $(document).ready(function () {
 
 ```
 /// ALKU ///
-// Muuttaa vastaanotettavien kuljetusten varaustietokentän (transferstoreceive) muotoon kyllä/ei, eli piilotetaan asiakastiedot.
+// Muuttaa vastaanotettavien kuljetusten varaustietokentän (transferstoreceive) muotoon kyllä/ei
 $(document).ready(function () {
   if ( window.location.pathname == '/cgi-bin/koha/circ/transferstoreceive.pl' ) {
 
-    $("th:contains('On hold for')").append(" patron");
-    $("th:contains('Reserverad för')").append(" patron");
+    $("th:contains('On hold for'), th:contains('Reserverad för')").append(" patron");
 
     $("td > p").filter(function() {
-      // Exact match
-      return $(this).text() === "None" || "Ei mitään";
+      // Matches exact string   
+      return $(this).text() === "None" || $(this).text() === "Ei mitään";
     }).empty();
 
-    $("td:has(a[href*='/cgi-bin/koha/members/moremember.pl?borrowernumber='])").empty().append("<span style='font-size:150%'>&check;</span>");
+    $("td:has(a[href*='/cgi-bin/koha/members/moremember.pl?borrowernumber='])").addClass('text-center').empty().append("<span style='font-size:150%'>&check;</span>");
   }
 });
 ///LOPPU///
