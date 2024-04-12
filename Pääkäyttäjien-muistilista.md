@@ -14,6 +14,9 @@ Asiakastiedon muokkauksessa voi laittaa asiakastiedon poistamisen esto -täpän 
 - lainojen, varausten anonymisointiin liittyvä asiakastieto 
 - muita?
 
+Asiakastiedot
+- testaa hetuarvon lisäys ja syntymäajan muodostuminen hetusta
+
 Ylläpito/Nidehakukentät
 Nidehaku-toiminnossa on uutena ominaisuutena mahdollisuus rajata hakua saatavuuden mukaan, joten tarpeettomina
 - mahdollinen käytössä oleva Damaged-kenttä pois
@@ -23,5 +26,4 @@ Nidehaku-toiminnossa on uutena ominaisuutena mahdollisuus rajata hakua saatavuud
 Ylläpito/Maksutyypit
 - Arvoissa on uusi valittava arvo: Estää lainauksen? Liittyen tähän: Lasketaan mukaan noissuecharge-asetukseen?
 
-Asiakastiedot
-- testaa hetuarvon lisäys ja syntymäajan muodostuminen hetusta
+
