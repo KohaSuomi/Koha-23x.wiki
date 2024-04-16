@@ -11,6 +11,8 @@ Pvm | Muutos
 3.4.2024 | Siirretty Hakurajausten viive ei-toimivista ei-tarvittaviin.
 9.4.2024 | Lisätty Indeksointi-työryhmän päättämät muutokset -kohtaan tiedonhaussa uusi lisäys [tiketin #663](https://github.com/KohaSuomi/Koha/issues/663) mukaisesti.
 12.4.2024 | Päivitetty Muuttaa vastaanotettavien kuljetusten varaustietokentän (transferstoreceive) muotoon kyllä/ei -rimpsu oikeaan muotoon. Jostain tullut mukaan vanhempi versio. Uusi poimittu [tiketistä #687](https://github.com/KohaSuomi/Koha/issues/687).
+16.4.2024 | Muutettu Indeksointi-työryhmän päättämät muutokset -rimpsu sellaiseksi, että location-indeksiä ei enää muuteta muotoon loc, koska haku toimii ilman muutostakin nykyään. Päätetty pääkäyttäjien palaverissa 16.4.2024
+
 ## Jos jokin ei toimi
 
 Jos jokin ei toimi, tarkista, ettei rivien kohdalla ole punaisia rasteja. Silloin yleensä sillä rivillä on jokin virhe. Kokeile kopioida rimpsu uudelleen, jos vaikka kopioitaessa on käynyt jotain hassua. Asetuksessa ei myöskään saa olla ns. tavallista tekstiä välissä. Jos haluaa lisätä huomautuksia yms. laita rivin alkuun ///-merkkejä. Jos nämäkään ei auta, kysäse Annelilta apua. Tiketin 538 -rimpsun varoituksesta ei tarvitse välittää, asetus ei vain jostain syystä tykkää siinä käytetystä tavasta käyttää pilkkua. Se toimii silti.
@@ -643,16 +645,7 @@ $(document).ready(function() {
     $("#subtype select option[value='mus:i'").parent().append(new Option('Integrating resource', 'bib-level:i'));
     $("#subtype select option[value='mus:i'").parent().append(new Option('Serial', 'bib-level:s'));
   }
-  
-  $("#searchterms select option[value='location,wrdl']").val('loc'); /* Muuttaa location-arvon loc-arvoksi "Hakusanat"-valikossa */
-  });
-
-$(document).ready(function () {
-  if (window.location.href.indexOf("catalogue/search.pl?advsearch=1&edit_search=1") > -1) {
-      $("#searchterms select option[value='location']").val('loc'); /* Muuttaa location-arvon loc-arvoksi "Hakusanat"-valikossa, kun hakua mennään muokkaamaan*/     
-  }
-});
-  /// LOPPU ///
+/// LOPPU ///
 ```
 
 
@@ -839,17 +832,18 @@ $("#del_records").attr('checked', true);
 ### Vapaaehtoiset
 
 ```
-/// ALKU ///
-
-/* Tarkka-haku ja Sanahaku-oletustermit korvataan Nimeke, Tekijä, Asiasana. Halutessa ylimmän voi ottaa pois, jolloin haetaan kw-haulla. Silloin kannattaa muuttaa esim. (1)-kohtaan ti ja (2)-kohtaan au. */
+// Tarkan haun Sanahaku-oletustermit korvataan Nimeke, Tekijä, Asiasana sivulla /cgi-bin/koha/catalogue/search.pl
 $(document).ready(function() {
-  var elems = $("body#catalog_advsearch select[name='idx']");
-  elems.eq(0).val('ti');
-  elems.eq(1).val('au');
-  elems.eq(2).val('su');
+  let params = (new URL(document.location)).searchParams;
+  let edit = params.get("edit_search");
+  if (window.location.pathname == '/cgi-bin/koha/catalogue/search.pl' && !edit) {
+    var elems = $("body#catalog_advsearch select[name='idx']");
+    elems.eq(0).val('ti');
+    elems.eq(1).val('au');
+    elems.eq(2).val('su');
+  }
 });
-
-/// LOPPU ///
+//LOPPU
 ```
 
 ```
