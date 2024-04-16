@@ -12,6 +12,7 @@ Pvm | Muutos
 9.4.2024 | Lisätty Indeksointi-työryhmän päättämät muutokset -kohtaan tiedonhaussa uusi lisäys [tiketin #663](https://github.com/KohaSuomi/Koha/issues/663) mukaisesti.
 12.4.2024 | Päivitetty Muuttaa vastaanotettavien kuljetusten varaustietokentän (transferstoreceive) muotoon kyllä/ei -rimpsu oikeaan muotoon. Jostain tullut mukaan vanhempi versio. Uusi poimittu [tiketistä #687](https://github.com/KohaSuomi/Koha/issues/687).
 16.4.2024 | Muutettu Indeksointi-työryhmän päättämät muutokset -rimpsu sellaiseksi, että location-indeksiä ei enää muuteta muotoon loc, koska haku toimii ilman muutostakin nykyään. Päätetty pääkäyttäjien palaverissa 16.4.2024
+16.4.2024 | Lisätty Tiedonhaku-osioon suositeltaviin ylimääräisten välilyöntien poistorimpsut niteen muokkauksessa, kausijulkaisuniteen vastaanotossa ja hankinnassa (x2). Välilyöntien poisto ei toimi kentässä 952o, koska signum-liitännäinen estää sen toiminnan, mutta rimpsut voi jo laittaa paikoilleen. Liitännäiseen on tulossa korjaus jossain vaiheessa.
 
 ## Jos jokin ei toimi
 
@@ -20,6 +21,7 @@ Jos jokin ei toimi, tarkista, ettei rivien kohdalla ole punaisia rasteja. Silloi
 ## Ei vielä toimi
 
 * [Ylimääräisten välilyöntien poisto ei toimi 952o-kentässä](https://github.com/KohaSuomi/Koha-23x/issues/117)
+  * Tämä on lisätty rimpsuihin, mutta ne eivät toimi vielä 952o-kentän osalta. Korjaus tulossa Signum-liitännäiseen, joka estää rimpsun toiminnan.
 
 ## Ei tarvita enää
 
@@ -828,7 +830,58 @@ $("#del_records").attr('checked', true);
 
 ```
 
+Nämä eivät toimi oikein 952o-kentässä, koska niihin liitetty signum-liitännäinen estää rimpsun toiminnan. Liitännäiseen on tulossa korjaus, jolloin rimpsu toimii myös kyseisessä kentässä. Rimpsun voi jo lisätä asetukseen.
+```
+/* Poista niteen muokkausnäytön kentistä välilyönnit alusta, lopusta ja useammat peräkkäiset välilyönnit välistä*/
+$(document).ready(function() {
+  $('body#cat_additem.cat input').blur(function() {
+     var tmp = $(this).val();
+     tmp = tmp.replace(/^ +/, '');
+     tmp = tmp.replace(/ +$/, '');
+     tmp = tmp.replace(/  */g, ' ');
+     $(this).val(tmp);
+  });
+});
 
+/* Poista kausijulkaisun vastaanottonäytön kentistä välilyönnit alusta, lopusta ja useammat peräkkäiset välilyönnit välistä*/
+$(document).ready(function() {
+  $('body#ser_serials-edit.ser input').blur(function() {
+     var tmp = $(this).val();
+     tmp = tmp.replace(/^ +/, '');
+     tmp = tmp.replace(/ +$/, '');
+     tmp = tmp.replace(/  */g, ' ');
+     tmp = tmp.replace(/(^[1-2][0-9]{3}) *: */, '$1 : ');
+     $(this).val(tmp);
+  });
+});
+
+/// ALKU ///
+/* Poista hankinnassa uuden tilauksen niteen muokkausnäytön kentistä välilyönnit alusta, lopusta ja useammat peräkkäiset välilyönnit välistä */
+/* Tämä ei toimi? */
+$(document).ready(function() {
+  $('body#acq_neworderempty.acq').on("blur", "input", function() {
+     var tmp = $(this).val();
+     tmp = tmp.replace(/^ +/, '');
+     tmp = tmp.replace(/ +$/, '');
+     tmp = tmp.replace(/  */g, ' ');
+     $(this).val(tmp);
+  });
+});
+
+/* Poista hankinnassa uuden tilauksen niteen muokkausnäytön kentistä välilyönnit alusta, lopusta ja useammat peräkkäiset välilyönnit välistä */ 
+/* Tämä ei toimi? */
+$(document).ready(function() {
+  $('body#acq_neworderempty.acq').on("blur", "textarea", function() {
+     var tmp = $(this).val();
+     tmp = tmp.replace(/^ +/, '');
+     tmp = tmp.replace(/ +$/, '');
+     tmp = tmp.replace(/  */g, ' ');
+     $(this).val(tmp);
+  });
+});
+
+/// LOPPU ///
+```
 ### Vapaaehtoiset
 
 ```
