@@ -14,6 +14,9 @@
 * Resetoidaan mäppäykset ja ajetaan uudelleenindeksoinnit.
 * Tarkistetaan tuotantojen `staffClientBaseURL` asetus ja vaihdetaan niihin oikeat osoitteet jos tarve
 
+# Pluginit
+* Vaihdetaan tuotantoon pluginien haaraksi 23.xx (jos sellainen löytyy).
+* Päivitetään pluginit.
 
 # Ratkaistavat ongelmat
 
