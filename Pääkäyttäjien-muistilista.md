@@ -7,23 +7,29 @@ Pääkäyttäjien muistilista asioista, mitä pitää muistaa tehdä
 
 ## Versionvaihdon jälkeen
 
-Asiakastiedot
-Asiakastiedon muokkauksessa voi laittaa asiakastiedon poistamisen esto -täpän käyttöön esim.
-- Automaattitunnukset
-- API-tunnukset
-- lainojen, varausten anonymisointiin liittyvä asiakastieto 
-- muita?
+### Asiakastiedot
 
-Asiakastiedot
+* Asiakastiedon muokkauksessa voi laittaa asiakastiedon poistamisen esto -täpän käyttöön (asiakastiedon suojaus) esim.
+  - Automaattitunnukset
+  - API-tunnukset
+  - lainojen, varausten anonymisointiin liittyvä asiakastieto 
+  - muita?
+
+* Hetun lisäyksen testaus
 - testaa hetuarvon lisäys ja syntymäajan muodostuminen hetusta
 
-Ylläpito/Nidehakukentät
-Nidehaku-toiminnossa on uutena ominaisuutena mahdollisuus rajata hakua saatavuuden mukaan, joten tarpeettomina
-- mahdollinen käytössä oleva Damaged-kenttä pois
-- mahdollinen käytössä oleva Lost-kenttä pois
-- mahdollinen käytössä oleva Withdrawn-kenttä pois
+### Ylläpito/Nidehakukentät
 
-Ylläpito/Maksutyypit
+* Nidehaku-toiminnossa on uutena ominaisuutena mahdollisuus rajata hakua saatavuuden mukaan, joten tarpeettomina
+  - mahdollinen käytössä oleva Damaged-kenttä pois
+  - mahdollinen käytössä oleva Lost-kenttä pois
+  - mahdollinen käytössä oleva Withdrawn-kenttä pois
+
+### Ylläpito/Maksutyypit
 - Arvoissa on uusi valittava arvo: Estää lainauksen? Liittyen tähän: Lasketaan mukaan noissuecharge-asetukseen?
 
+### Asiakasmääreet
+- Tarkista asiakasmääreiden haettavuus ja laita tarvittaessa täppä kohtaan _Hae oletuksena_, jolloin kyseistä asiakasmäärettä voidaan hakea asiakashaun perushaussa. Jos täppää ei laita, pitää asiakasmäärettä hakea valitsemalla alasvetovalikosta kyseinen asiakasmääre.
 
+### Aineistotyyppi-fasetin sijainti
+- muuta tarvittaessa uuden aineistotyyppi-fasetin sijainti Ylläpito -> Hakukoneen asetukset -> Nimeketietueet -välilehti -> Fasettien järjestys ihan alareunassa. Järjestystä voi muuttaa vetämällä hiirellä fasetin haluttuun kohtaan listalla ja tallentamalla asetukset..
