@@ -16,7 +16,7 @@ Pääkäyttäjien muistilista asioista, mitä pitää muistaa tehdä
   - muita?
 
 * Hetun lisäyksen testaus
-- testaa hetuarvon lisäys ja syntymäajan muodostuminen hetusta
+  - testaa hetuarvon lisäys ja syntymäajan muodostuminen hetusta
 
 ### Ylläpito/Nidehakukentät
 
@@ -26,10 +26,10 @@ Pääkäyttäjien muistilista asioista, mitä pitää muistaa tehdä
   - mahdollinen käytössä oleva Withdrawn-kenttä pois
 
 ### Ylläpito/Maksutyypit
-- Arvoissa on uusi valittava arvo: Estää lainauksen? Liittyen tähän: Lasketaan mukaan noissuecharge-asetukseen?
+* Arvoissa on uusi valittava arvo: Estää lainauksen? Liittyen tähän: Lasketaan mukaan noissuecharge-asetukseen?
 
 ### Asiakasmääreet
-- Tarkista asiakasmääreiden haettavuus ja laita tarvittaessa täppä kohtaan _Hae oletuksena_, jolloin kyseistä asiakasmäärettä voidaan hakea asiakashaun perushaussa. Jos täppää ei laita, pitää asiakasmäärettä hakea valitsemalla alasvetovalikosta kyseinen asiakasmääre.
+* Tarkista asiakasmääreiden haettavuus ja laita tarvittaessa täppä kohtaan _Hae oletuksena_, jolloin kyseistä asiakasmäärettä voidaan hakea asiakashaun perushaussa. Jos täppää ei laita, pitää asiakasmäärettä hakea valitsemalla alasvetovalikosta kyseinen asiakasmääre.
 
 ### Aineistotyyppi-fasetin sijainti
-- muuta tarvittaessa uuden aineistotyyppi-fasetin sijainti Ylläpito -> Hakukoneen asetukset -> Nimeketietueet -välilehti -> Fasettien järjestys ihan alareunassa. Järjestystä voi muuttaa vetämällä hiirellä fasetin haluttuun kohtaan listalla ja tallentamalla asetukset..
+* muuta tarvittaessa uuden aineistotyyppi-fasetin sijainti Ylläpito -> Hakukoneen asetukset -> Nimeketietueet -välilehti -> Fasettien järjestys ihan alareunassa. Järjestystä voi muuttaa vetämällä hiirellä fasetin haluttuun kohtaan listalla ja tallentamalla asetukset..
