@@ -11,6 +11,7 @@ Pvm | Tieto
 3.4.2024 | Korjattu Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' -rimpsun has-versio. Se piilotti myös asiakastyypin muokkauksesta tietoja. Nyt tarkempi versio, joka aktivoituu vain niteiden erämuokkauksessa.
 8.4.2024 | Lisätty Piilota Nidetyyppi-sarake korissa -rimpsu Tiedonhaun vapaaehtoisiin.
 8.4.2024 | Lisätty Ei tarvittaviin Automatic renewal / Automaattinen uusinta -checkboxi piiloon ja Muihin vapaaehtoisiin Musta yläpalkki leveämmäksi
+16.4.2024 | Lisätty Muita-osioon suositeltuihin Piilota Työkalut-sivulta linkit JS-liitännäisiin Työkaluliitännäiset-osiosta.
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -580,6 +581,12 @@ body#circ_waitingreserves.circ a#holdsover-tab { display: none; }
 ```
 /* Muuta kaikissa taulukoissa rivin taustaväri, kun hiiri viedään rivin kohdalle. */
 tr:hover td { background-color:#f8fcf6 !important; }
+```
+
+```
+/* Piilota Työkalut-sivulta linkit JS-liitännäisiin Työkaluliitännäiset-osiosta. Rimpsut piilottavat tietyn rivin, joten kun liitännäisiä tulee lisää, kopioi yksi riveistä ja muuta nth-child(1)-kohtaan sopiva rivinumemero. JS-liitännäiset pitäisi tulla peräkkäin, mutta testaamalla löytyy oikea numero. */
+body#tools_tools-home.tools div.col-sm-6 li:nth-child(1) { display: none; }
+body#tools_tools-home.tools div.col-sm-6 li:nth-child(2) { display: none; }
 ```
 
 ### Vapaaehtoiset
