@@ -32,4 +32,4 @@ Pääkäyttäjien muistilista asioista, mitä pitää muistaa tehdä
 * Tarkista asiakasmääreiden haettavuus ja laita tarvittaessa täppä kohtaan _Hae oletuksena_, jolloin kyseistä asiakasmäärettä voidaan hakea asiakashaun perushaussa. Jos täppää ei laita, pitää asiakasmäärettä hakea valitsemalla alasvetovalikosta kyseinen asiakasmääre.
 
 ### Aineistotyyppi-fasetin sijainti
-* muuta tarvittaessa uuden aineistotyyppi-fasetin sijainti Ylläpito -> Hakukoneen asetukset -> Nimeketietueet -välilehti -> Fasettien järjestys ihan alareunassa. Järjestystä voi muuttaa vetämällä hiirellä fasetin haluttuun kohtaan listalla ja tallentamalla asetukset..
+* Muuta tarvittaessa uuden aineistotyyppi-fasetin sijainti Ylläpito -> Hakukoneen asetukset -> Nimeketietueet -välilehti -> Fasettien järjestys ihan alareunassa. Järjestystä voi muuttaa vetämällä hiirellä fasetin haluttuun kohtaan listalla ja tallentamalla asetukset.
