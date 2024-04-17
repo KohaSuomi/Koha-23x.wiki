@@ -13,6 +13,7 @@ Pvm | Tieto
 8.4.2024 | Lisätty Ei tarvittaviin Automatic renewal / Automaattinen uusinta -checkboxi piiloon ja Muihin vapaaehtoisiin Musta yläpalkki leveämmäksi
 16.4.2024 | Lisätty Muita-osioon suositeltuihin Piilota Työkalut-sivulta linkit JS-liitännäisiin Työkaluliitännäiset-osiosta.
 17.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Taattavien maksut -välilehti ja Piilota taattavien maksut asiakassivun taattavat-listasta. Liittyy tikettiin Koha-23 #128.
+
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
 
