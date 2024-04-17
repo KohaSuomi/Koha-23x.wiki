@@ -14,6 +14,7 @@ Pvm | Muutos
 16.4.2024 | Muutettu Indeksointi-työryhmän päättämät muutokset -rimpsu sellaiseksi, että location-indeksiä ei enää muuteta muotoon loc, koska haku toimii ilman muutostakin nykyään. Päätetty pääkäyttäjien palaverissa 16.4.2024
 16.4.2024 | Lisätty Tiedonhaku-osioon suositeltaviin ylimääräisten välilyöntien poistorimpsut niteen muokkauksessa, kausijulkaisuniteen vastaanotossa ja hankinnassa (x2). Välilyöntien poisto ei toimi kentässä 952o, koska signum-liitännäinen estää sen toiminnan, mutta rimpsut voi jo laittaa paikoilleen. Liitännäiseen on tulossa korjaus jossain vaiheessa.
 17.4.2024 | Indeksointityöryhmän rimpsusta puuttui lopusta  });. Se on nyt lisätty.
+17.4.2024 | Puuttuvien ALKU ja LOPPU -kommenttien lisäyksiä.
 
 ## Jos jokin ei toimi
 
@@ -834,6 +835,7 @@ $("#del_records").attr('checked', true);
 
 Nämä eivät toimi oikein 952o-kentässä, koska niihin liitetty signum-liitännäinen estää rimpsun toiminnan. Liitännäiseen on tulossa korjaus, jolloin rimpsu toimii myös kyseisessä kentässä. Rimpsun voi jo lisätä asetukseen.
 ```
+/// ALKU ///
 /* Poista niteen muokkausnäytön kentistä välilyönnit alusta, lopusta ja useammat peräkkäiset välilyönnit välistä*/
 $(document).ready(function() {
   $('body#cat_additem.cat input').blur(function() {
@@ -845,6 +847,9 @@ $(document).ready(function() {
   });
 });
 
+/// LOPPU ///
+
+/// ALKU ///
 /* Poista kausijulkaisun vastaanottonäytön kentistä välilyönnit alusta, lopusta ja useammat peräkkäiset välilyönnit välistä*/
 $(document).ready(function() {
   $('body#ser_serials-edit.ser input').blur(function() {
@@ -856,6 +861,7 @@ $(document).ready(function() {
      $(this).val(tmp);
   });
 });
+/// LOPPU ///
 
 /// ALKU ///
 /* Poista hankinnassa uuden tilauksen niteen muokkausnäytön kentistä välilyönnit alusta, lopusta ja useammat peräkkäiset välilyönnit välistä */
@@ -869,7 +875,9 @@ $(document).ready(function() {
      $(this).val(tmp);
   });
 });
+/// LOPPU ///
 
+/// ALKU ///
 /* Poista hankinnassa uuden tilauksen niteen muokkausnäytön kentistä välilyönnit alusta, lopusta ja useammat peräkkäiset välilyönnit välistä */ 
 /* Tämä ei toimi? */
 $(document).ready(function() {
@@ -881,12 +889,12 @@ $(document).ready(function() {
      $(this).val(tmp);
   });
 });
-
 /// LOPPU ///
 ```
 ### Vapaaehtoiset
 
 ```
+/// ALKU ///
 // Tarkan haun Sanahaku-oletustermit korvataan Nimeke, Tekijä, Asiasana sivulla /cgi-bin/koha/catalogue/search.pl
 $(document).ready(function() {
   let params = (new URL(document.location)).searchParams;
