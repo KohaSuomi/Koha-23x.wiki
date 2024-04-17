@@ -13,6 +13,7 @@ Pvm | Muutos
 12.4.2024 | Päivitetty Muuttaa vastaanotettavien kuljetusten varaustietokentän (transferstoreceive) muotoon kyllä/ei -rimpsu oikeaan muotoon. Jostain tullut mukaan vanhempi versio. Uusi poimittu [tiketistä #687](https://github.com/KohaSuomi/Koha/issues/687).
 16.4.2024 | Muutettu Indeksointi-työryhmän päättämät muutokset -rimpsu sellaiseksi, että location-indeksiä ei enää muuteta muotoon loc, koska haku toimii ilman muutostakin nykyään. Päätetty pääkäyttäjien palaverissa 16.4.2024
 16.4.2024 | Lisätty Tiedonhaku-osioon suositeltaviin ylimääräisten välilyöntien poistorimpsut niteen muokkauksessa, kausijulkaisuniteen vastaanotossa ja hankinnassa (x2). Välilyöntien poisto ei toimi kentässä 952o, koska signum-liitännäinen estää sen toiminnan, mutta rimpsut voi jo laittaa paikoilleen. Liitännäiseen on tulossa korjaus jossain vaiheessa.
+17.4.2024 | Indeksointityöryhmän rimpsusta puuttui lopusta  });. Se on nyt lisätty.
 
 ## Jos jokin ei toimi
 
@@ -647,6 +648,7 @@ $(document).ready(function() {
     $("#subtype select option[value='mus:i'").parent().append(new Option('Integrating resource', 'bib-level:i'));
     $("#subtype select option[value='mus:i'").parent().append(new Option('Serial', 'bib-level:s'));
   }
+ });
 /// LOPPU ///
 ```
 
