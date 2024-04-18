@@ -15,7 +15,9 @@ Uudet auktorisoitujen arvojen kategoriat
 * ERM_USER_ROLES (replacing ERM_AGREEMENT_USER_ROLES)
 * ILL_STATUS_ALIAS (replacing ILLSTATUS)
 * VENDOR_INTERFACE_TYPE
+  * Toimittajan liittymätyypit
 * VENDOR_TYPE
+  * Toimittajatyypit
 
 ## 23.11
 
@@ -25,3 +27,4 @@ Uudet auktorisoitujen arvojen kategoriat
 * ERM_TITLE_REPORTS_METRICS
 * ERM_ITEM_REPORTS_METRICS
 * VENDOR_ISSUE_TYPE
+  * Toimittajan ongelmatyypit
