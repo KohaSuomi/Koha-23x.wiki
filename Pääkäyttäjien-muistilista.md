@@ -33,3 +33,7 @@ Pääkäyttäjien muistilista asioista, mitä pitää muistaa tehdä
 
 ### Aineistotyyppi-fasetin sijainti
 * Muuta tarvittaessa uuden aineistotyyppi-fasetin sijainti Ylläpito -> Hakukoneen asetukset -> Nimeketietueet -välilehti -> Fasettien järjestys ihan alareunassa. Järjestystä voi muuttaa vetämällä hiirellä fasetin haluttuun kohtaan listalla ja tallentamalla asetukset.
+
+### Työkalut
+Ilmoitukset ja kuitit
+* Palautuskuitille tieto, jos asiakkaan lainahistoria anonymisoidaan.
