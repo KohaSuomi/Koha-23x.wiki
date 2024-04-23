@@ -50,7 +50,7 @@ Tietokantaan ei enää hyväksytä laina- ja maksusääntöjä, joissa korvaussu
 `Upgrade to 23.06.00.010 [15:09:16]: Bug 33028 - Fix wrongly formatted values for monetary values in circulation rules`
 `ERROR - {UNKNOWN}: Circulation rules contain invalid monetary value`s
 
-***
+## Huomioitavaa tietokannoissa (korjattava ennen versionvaihtoa)
 
 Taulujen biblioitems ja deletedbiblioitems indeksin _publishercode_ (korjataan joko lisäämällä nolla-branch tai sitten lisätään oma korjaus).
 
@@ -68,7 +68,7 @@ Muutokseen liittyvien asetusten poistaminen epäonnistuu. Yritetään joko korja
 `ERROR - {UNKNOWN}: DBI Exception: DBD::mysql::st execute failed: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')' at line 1 at /home/koha/Koha/C4/Installer.pm line 781`
 
 
-## Huomioitavaa tietokannoissa (korjattava ennen versionvaihtoa)
+
 
 ## Muuta huomioitavaa
 
