@@ -19,6 +19,13 @@
 * Vaihdetaan tuotantoon pluginien haaraksi 23.xx (jos sellainen löytyy).
 * Päivitetään pluginit.
 
+# Cronit
+
+* pysäytetään viestiliikenne ma-iltana
+* ajetaan ODUE:t, PREDUEDGST ja DUEDGST viestijonoon valmiiksi tiistaina -> lähetys sitten kun viestiliikenne taas käynnistetään
+* ajetaan maksut
+* muistetaan tarkistaa että pluginien ym. cronjobit on linkitettu oikein cronjobs-hakemistoon
+
 # Ratkaistavat ongelmat
 
 * .po-filut pois Koha-hakemiston alta
