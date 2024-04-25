@@ -13,6 +13,7 @@ Pvm | Tieto
 8.4.2024 | Lisätty Ei tarvittaviin Automatic renewal / Automaattinen uusinta -checkboxi piiloon ja Muihin vapaaehtoisiin Musta yläpalkki leveämmäksi
 16.4.2024 | Lisätty Muita-osioon suositeltuihin Piilota Työkalut-sivulta linkit JS-liitännäisiin Työkaluliitännäiset-osiosta.
 17.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Taattavien maksut -välilehti ja Piilota taattavien maksut asiakassivun taattavat-listasta. Liittyy tikettiin Koha-23 #128.
+25.4.2024 | Lisätty Asiakkaat-osion suositeltuihin Piilota kooste-sarake Kohan viestiasetustaulusta. Liittyy [tikettiin 126](https://github.com/KohaSuomi/Koha-23x/issues/126).
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -107,6 +108,17 @@ Suositeltava, koska näistä ei saa tulla lainakieltoa:
 ```
 /* Piilota Käyttäjätilin huomautukset asiakaslomakkeelta (Tarkista osoite ja Kadonnut kortti) */ 
 #pat_memberentrygen #memberentry_account_flags { display:none; }
+```
+
+Liittyy [tikettiin 126](https://github.com/KohaSuomi/Koha-23x/issues/126). Jos on käytössä sitten muita sarakkeita (esim. suomi.fi), niin muuta sulkeissa olevaa lukua sen mukaan. Yo. piilottaa 5. sarakkeen.
+```
+/* Piilota kooste-sarake Kohan viestiasetustaulusta */
+fieldset#memberentry_messaging_prefs th:nth-child(5),
+fieldset#memberentry_messaging_prefs td:nth-child(5),
+div#patron-messaging-prefs th:nth-child(5),
+div#patron-messaging-prefs td:nth-child(5) {
+  display:none;
+}
 ```
 
 ### Vapaaehtoiset
