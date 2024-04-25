@@ -14,6 +14,7 @@ Pvm | Tieto
 16.4.2024 | Lisätty Muita-osioon suositeltuihin Piilota Työkalut-sivulta linkit JS-liitännäisiin Työkaluliitännäiset-osiosta.
 17.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Taattavien maksut -välilehti ja Piilota taattavien maksut asiakassivun taattavat-listasta. Liittyy tikettiin Koha-23 #128.
 25.4.2024 | Lisätty Asiakkaat-osion suositeltuihin Piilota kooste-sarake Kohan viestiasetustaulusta. Liittyy [tikettiin 126](https://github.com/KohaSuomi/Koha-23x/issues/126).
+25.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Reklamaatiot-välilehti asiakkaan Tiedot-sivulta. Liittyy [tikettiin 142](https://github.com/KohaSuomi/Koha-23x/issues/142).
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -237,6 +238,13 @@ Muutettu JS-rimpsusta CSS-rimpsuksi versiossa 23.11.
 /* Piilota taattavien maksut asiakassivun taattavat-listasta */
 #pat_moremember li.guarantees-fines { display: none; }
 ```
+
+Kun nidepakettiasetukset laittaa päälle, tulee Nextillä näkyviin turhaan kaikille asiakkaille reklamaatiot-välilehdehti. Liittyy [tikettiin 142](https://github.com/KohaSuomi/Koha-23x/issues/142).
+```
+/* Piilota Reklamaatiot-välilehti asiakkaan Tiedot-sivulta*/
+a#return-claims-tab { display:none; }
+```
+
 
 ## Maksut
 
