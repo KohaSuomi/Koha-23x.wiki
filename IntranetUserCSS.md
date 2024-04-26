@@ -17,6 +17,7 @@ Pvm | Tieto
 25.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Reklamaatiot-välilehti asiakkaan Tiedot-sivulta. Liittyy [tikettiin 142](https://github.com/KohaSuomi/Koha-23x/issues/142).
 26.4.2024 | Lisätty vaihtoehtoiset Piilota Sija jonossa -kohta Niteet-sivulla ja Piilota Ennakkovarattavissa -kohta Niteet-sivulla lisätty Tiedonhaun vapaaehtoisiin. Liittyy [tikettiin 137](https://github.com/KohaSuomi/Koha-23x/issues/137).
 26.4.2024 | Lisätty Tiedonhaun vapaaehtoisiin Säädä perustiedot-näytön kansikuva tietyn kokoiseksi.
+26.4.2024 | Lisätty Tiedonhaun vapaaehtoisiin Säädä hakutuloslistan kansikuva tietyn kokoiseksi.
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -527,36 +528,17 @@ Tai jos haluaa piilottaa vain Ennakkovarattavissa-kohdan, niin voi käyttää t�
 body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) li:nth-child(2) { display: none; }
 ```
 
+```
 /* Säädä perustiedot-näytön kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */ 
 body#catalog_detail.catalog div#custom-coverimg.cover-image { height: 380px; width: 300px; }
 body#catalog_detail.catalog div#biblio-cover-slider.cover-slider.cover-slides { height: 380px; width: 300px; }
 body#catalog_detail.catalog img#custom-img { height: 90%; max-width: 180% }
+```
 
-### Epäselvät
-
-En saa kansikuvan kokoa säätymään.
-
-Säädä kansikuvan kokoa
-
-Alla on kolme versiota, joilla voi säätää kansikuvien kokoa. Ensimmäinen versio vaikuttaa sekä hakutuloslista-sivulle että perustiedot-sivulle. Toinen vaikuttaa vain hakutulostilsta-sivulle ja kolmas perustiedot-näytölle.
-
-Tarpeellisuus: Suositeltava
-Versio 22.11
-
-Hakutuloslistalle ja perustiedot-näytölle:
-
-/* Säädä hakutuloslistan ja perustiedot-näytön kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */
-.bookcoverimg {
-  width: 150px;
-}
-
-Vain hakutuloslistalle:
-
-/* Säädä hakutuloslistan kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */
-body#catalog_results.catalog .bookcoverimg {
-  width: 150px;
-}
-
+```
+/* Säädä hakutuloslistan kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */ 
+body#catalog_results.catalog img { max-width: 200px; }
+```
 
 
 ## Varaukset
