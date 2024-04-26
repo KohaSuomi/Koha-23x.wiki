@@ -15,6 +15,7 @@ Pvm | Tieto
 17.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Taattavien maksut -välilehti ja Piilota taattavien maksut asiakassivun taattavat-listasta. Liittyy tikettiin Koha-23 #128.
 25.4.2024 | Lisätty Asiakkaat-osion suositeltuihin Piilota kooste-sarake Kohan viestiasetustaulusta. Liittyy [tikettiin 126](https://github.com/KohaSuomi/Koha-23x/issues/126).
 25.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Reklamaatiot-välilehti asiakkaan Tiedot-sivulta. Liittyy [tikettiin 142](https://github.com/KohaSuomi/Koha-23x/issues/142).
+26.4.2024 | Lisätty vaihtoehtoiset Piilota Sija jonossa -kohta Niteet-sivulla ja Piilota Ennakkovarattavissa -kohta Niteet-sivulla lisätty Tiedonhaun vapaaehtoisiin.
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -512,6 +513,19 @@ body#catalog_results.catalog td.bookcoverimg div.hint {display:none;}
 #cart_basket th:nth-child(3),
 #cart_basket td:nth-child(3) { display: none; }
 ```
+
+Tämä piilottaa Niteet-sivulta koko Piilota Sija jonossa -kohdan eli piiloon menee Jätä pois paikallistan varausten jonosta ja Ennakkovarattavissa -kohdat. Alla vaihtoehto.
+```
+/* Piilota Sija jonossa -kohta Niteet-sivulla */
+body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) { display: none; }
+```
+
+Tai jos haluaa piilottaa vain Ennakkovarattavissa-kohdan, niin voi käyttää tätä:
+```
+/* Piilota Ennakkovarattavissa -kohta Niteet-sivulla */
+body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) li:nth-child(2) { display: none; }
+```
+
 
 ### Epäselvät
 
