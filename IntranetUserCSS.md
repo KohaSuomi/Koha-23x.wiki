@@ -15,7 +15,7 @@ Pvm | Tieto
 17.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Taattavien maksut -välilehti ja Piilota taattavien maksut asiakassivun taattavat-listasta. Liittyy tikettiin Koha-23 #128.
 25.4.2024 | Lisätty Asiakkaat-osion suositeltuihin Piilota kooste-sarake Kohan viestiasetustaulusta. Liittyy [tikettiin 126](https://github.com/KohaSuomi/Koha-23x/issues/126).
 25.4.2024 | Lisätty Asiakkaat-osion vapaaehtoisiin Piilota Reklamaatiot-välilehti asiakkaan Tiedot-sivulta. Liittyy [tikettiin 142](https://github.com/KohaSuomi/Koha-23x/issues/142).
-26.4.2024 | Lisätty vaihtoehtoiset Piilota Sija jonossa -kohta Niteet-sivulla ja Piilota Ennakkovarattavissa -kohta Niteet-sivulla lisätty Tiedonhaun vapaaehtoisiin.
+26.4.2024 | Lisätty vaihtoehtoiset Piilota Sija jonossa -kohta Niteet-sivulla ja Piilota Ennakkovarattavissa -kohta Niteet-sivulla lisätty Tiedonhaun vapaaehtoisiin. Liittyy [tikettiin 137](https://github.com/KohaSuomi/Koha-23x/issues/137).
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
