@@ -37,3 +37,4 @@ Pääkäyttäjien muistilista asioista, mitä pitää muistaa tehdä
 ### Työkalut
 Ilmoitukset ja kuitit
 * Palautuskuitille tieto, jos asiakkaan lainahistoria anonymisoidaan.
+* Ilmoitusten ja kuittien sisältöjä ei tuoda nexteiltä tuotantoon, joten mahdolliset muutokset on tehtävä suoraan tuotantoon.
