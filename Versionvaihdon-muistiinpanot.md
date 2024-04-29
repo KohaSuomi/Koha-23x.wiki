@@ -17,7 +17,10 @@
 
 # Pluginit
 * Vaihdetaan tuotantoon pluginien haaraksi 23.xx (jos sellainen löytyy).
-  * Finna-plugin, Sotuteekki
+  * Finna-plugin 
+  * Sotuteekki
+  * OKM
+  * Raportteri
 * Päivitetään pluginit.
 
 # Cronit
