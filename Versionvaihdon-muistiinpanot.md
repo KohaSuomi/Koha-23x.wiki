@@ -11,6 +11,7 @@
 * Varmistetaan, että käännökset tulevat oikeasta haarasta
 * Varmistetaan, että konfissa on asetus <bcrypt_setting> sekä <encryption_key>
   * jos ei, luodaan avain htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/' ja lisätään konfiin <bcrypt_setting>/<encryption_key>
+* Varmistetaan, että konfissa on päivitetyt Elasticsearch-konfiguraatiotiedostolinkitykset ennen indeksointia.
 * Resetoidaan mäppäykset ja ajetaan uudelleenindeksoinnit.
 * Kopioidaan järjestelmäasetukset nexteiltä tuotantoon.
 * Tarkistetaan tuotantojen `staffClientBaseURL` asetus ja vaihdetaan niihin oikeat osoitteet jos tarve.
@@ -76,6 +77,8 @@ Taulujen biblioitems ja deletedbiblioitems indeksin _publishercode_ (korjataan j
 `ERROR - {UNKNOWN}: DBI Exception: DBD::mysql::db do failed: BLOB/TEXT column 'publishercode' used in key specification without a key length at /home/koha/Koha/C4/Installer.pm line 781`
 
 ## Muuta huomioitavaa
+
+* Elasticsearch-konfiguraatiomuutokset koha-conf.xml:issä.
 
 * Varmistetaan etteivät timestampit päivity tauluissa
   * deleteditems
