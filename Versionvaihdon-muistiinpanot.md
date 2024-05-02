@@ -28,6 +28,7 @@
 
 * pysäytetään viestiliikenne su-iltana
 * ajetaan ODUE:t, PREDUEDGST ja DUEDGST viestijonoon valmiiksi maanantaina -> lähetys sitten kun viestiliikenne taas käynnistetään
+* Kimppojen [asiakasviestien käynnistäminen](https://github.com/KohaSuomi/Koha-23x/issues?q=is%3Aissue+is%3Aopen+asiakasviestinn%C3%A4n+k%C3%A4ynnist%C3%A4minen+) -tiketit
 * ajetaan maksut
 * muistetaan tarkistaa että pluginien ym. cronjobit on linkitettu oikein cronjobs-hakemistoon
 
