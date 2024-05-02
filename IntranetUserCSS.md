@@ -18,6 +18,7 @@ Pvm | Tieto
 26.4.2024 | Lisätty vaihtoehtoiset Piilota Sija jonossa -kohta Niteet-sivulla ja Piilota Ennakkovarattavissa -kohta Niteet-sivulla lisätty Tiedonhaun vapaaehtoisiin. Liittyy [tikettiin 137](https://github.com/KohaSuomi/Koha-23x/issues/137).
 26.4.2024 | Lisätty Tiedonhaun vapaaehtoisiin Säädä perustiedot-näytön kansikuva tietyn kokoiseksi.
 26.4.2024 | Lisätty Tiedonhaun vapaaehtoisiin Säädä hakutuloslistan kansikuva tietyn kokoiseksi.
+2.5.2024 | Lisätty Lainaus ja palautus -osion suositeltuihin Piilota Älä lainaa ja tulosta kuitti -nappula
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -357,6 +358,11 @@ Jos käytössä on nidepaketit, kannattaa edelliseen rimpsuun lisätä vielä lo
 body#circ_returns.circ.modal-open div#[bundle-needsconfirmation-modal.modal.fade.audio-alert-action.block.in](http://bundle-needsconfirmation-modal.modal.fade.audio-alert-action.block.in/) button.btn.btn-default { display: initial; } /* Tuo näkyville nidepaketin palautuksessa Vahvista palautus ja Merkkaa puuttuvat niteet kadonneiksi -napin. Se piilottuu ensimmäisen rimpsun vuoksi */
 ```
 
+```
+/* Piilota Älä lainaa ja tulosta kuitti -nappula */
+body#circ_circulation.circ button.print { display: none; }
+```
+
 ### Vapaaehtoiset
 
 ```
@@ -389,29 +395,6 @@ display: none;
 /* Piilota Overdues/Myöhässä-otsikko Lainaus ja palautus -sivulta */
 body#circ_circulation-home.circ div.col-sm-5.col-md-4 h3:nth-of-type(2) { display: none; }
 ```
-
-### Epäselvät
-
-Piilota "Älä lainaa ja tulosta kuitti" -nappula lainauksessa
-
-Jos lainattavaan teokseen on varaus, antaa Koha ilmoituksen, jossa ilmoitetaan varauksesta ja pitää päättää, mitä tehdään. Yksi vaihtoehto on "Älä lainaa ja tulosta", joka tulostaa varauksen infokuitin (hold_slip). Varaus ei kuitenkaan jää kiinni eikä nide mene kuljetustilaan, joten kuitti on turha ja aiheuttaa ennemminkin hämmennystä, kun siihen tulostuu asiakkaan tiedot ja varauksen viimeinen voimassaolopäivä (yleensä parin vuoden päässä). Alla olevalla rimpsulla saa napin piiloon.
-
-Versio 22.11
-Tarpeellisuus: Vapaaehtoinen
-
-/* Piilota Älä lainaa ja tulosta kuitti -nappula */
-body#circ_circulation.circ button.print { display: none; }
-
-Versiossa 23.11:
-
-Jos varaus on lainauskirjastossa, 
-* tulostuu infokuitti, mutta ilman viimeistä noutopäivää
-* niteen sijaintikirjasto ei päivity
-
-Jos varaus ei ole lainauskirjastossa
-* tulostuu kuljetuskuitti
-* varaus menee kuljetettavaksi noutokirjastoon
-* nide ei mene kuljetettavaksi noutokirjastoon
 
 ## Asiakashaku
 
