@@ -15,6 +15,7 @@ Pvm | Muutos
 16.4.2024 | Lisätty Tiedonhaku-osioon suositeltaviin ylimääräisten välilyöntien poistorimpsut niteen muokkauksessa, kausijulkaisuniteen vastaanotossa ja hankinnassa (x2). Välilyöntien poisto ei toimi kentässä 952o, koska signum-liitännäinen estää sen toiminnan, mutta rimpsut voi jo laittaa paikoilleen. Liitännäiseen on tulossa korjaus jossain vaiheessa.
 17.4.2024 | Indeksointityöryhmän rimpsusta puuttui lopusta  });. Se on nyt lisätty.
 17.4.2024 | Puuttuvien ALKU ja LOPPU -kommenttien lisäyksiä.
+3.5.2024 | Siirretty hetun lisäämiseen ja sotu-avaimen siirtoon liittyvät rimpsu "Ei enää tarvita" -osioon, koska rimpsut on siirretty osaksi Sotusiilo-liitännäistä.
 
 ## Jos jokin ei toimi
 
@@ -242,64 +243,6 @@ $(document).ready(function () {
 /// LOPPU ///
 ```
 
-```
-/// ALKU ///
-/// Lisätään asiakkaan lisäys/muokkausnäytölle hetun lisäysmahdollisuus. Rimpsu muodostaa myös syntymäaika-kenttään tiedon henkilötunnuksen perusteella ///
-$(document).ready(function() {
-		$("#entryform #memberentry_identity ol").before('<ol><li><label>Lisää hetu:</label><input type="text" id="ssnvalue"></input> <button id="addSSNbtn" onclick="addSSN(event)">Tallenna</button></li></ol><hr/>');
-	});
-	function addSSN(event) {
-		event.preventDefault();
-		$.ajax({
-			url: "/api/v1/contrib/kohasuomi/ssn/add",
-			type: "POST",
-			dataType: "json",
-			contentType: "application/json; charset=utf-8",
-			data: JSON.stringify({ token: 'yS390RiiReRhd2qXBmEIkD', ssn: $("#ssnvalue").val() }),
-			success: function (result) {
-				alert(result.msg);
-				var entry = $("#ssnvalue").val().trim();
-				var dateofbirth = ( (entry.substr(6, 1) == "-" ? "19" : "20") + entry.substr(4, 2) + "-" + entry.substr(2, 2) + "-" + entry.substr(0, 2) );
-				var fp = document.querySelector("#dateofbirth")._flatpickr;
-				fp.setDate(dateofbirth);
-				$("#patron_attr_3").val(result.ssnkey); //Tämä id on katsottava järjestelmäkohtaisesti
-			},
-			error: function (err) {
-				var message = JSON.parse(err.responseText).message;
-				if ($.isNumeric(message)) {
-				  if (window.confirm('Asiakas on jo olemassa! Paina OK siirtyäksesi tietoihin.')) 
-				   {
-                   window.open('/cgi-bin/koha/members/moremember.pl?borrowernumber=' + message, '_blank');
-				   }
-				} else {
-			      alert(message);
-                }
-			}
-		});
-	}
-
-
-/// LOPPU ///
-
-/// ALKU ///
-
-// Sotuavain-asiakasmääreen siirto. Muista tarkistaa patron_atrr_-arvot vastaamaan oman kimpan tietoja.
-$(document).ready(function () {
-  if (window.location.href.indexOf("members/memberentry.pl") > -1) {
-    var sotuavainlabel = $('label[for="' + "patron_attr_3" + '"]');
-    var clearbutton = sotuavainlabel.next().next().next();
-    clearbutton.replaceWith( '<button type="button" class="fa fa-fw fa-trash fa-lg" style="color:green; border:none;">' );
-    sotuavainlabel.next().next().next().on('click', function(e){
-        sotuavainlabel.next().val('');
-    });
-    var li = sotuavainlabel.parent();
-    var ssnfield = $( '#ssnvalue' );
-    ssnfield.parent().append(li);
-  }
-});
-
-/// LOPPU ///
-```
 
 
 
@@ -937,5 +880,67 @@ $( document ).ready(function() {
     $(window).scrollTop(0);
   }
 });
+/// LOPPU ///
+```
+
+## Ei enää tarvita
+
+Siirtynyt Sotusiilo-liitännäiseen
+```
+/// ALKU ///
+/// Lisätään asiakkaan lisäys/muokkausnäytölle hetun lisäysmahdollisuus. Rimpsu muodostaa myös syntymäaika-kenttään tiedon henkilötunnuksen perusteella ///
+$(document).ready(function() {
+		$("#entryform #memberentry_identity ol").before('<ol><li><label>Lisää hetu:</label><input type="text" id="ssnvalue"></input> <button id="addSSNbtn" onclick="addSSN(event)">Tallenna</button></li></ol><hr/>');
+	});
+	function addSSN(event) {
+		event.preventDefault();
+		$.ajax({
+			url: "/api/v1/contrib/kohasuomi/ssn/add",
+			type: "POST",
+			dataType: "json",
+			contentType: "application/json; charset=utf-8",
+			data: JSON.stringify({ token: 'yS390RiiReRhd2qXBmEIkD', ssn: $("#ssnvalue").val() }),
+			success: function (result) {
+				alert(result.msg);
+				var entry = $("#ssnvalue").val().trim();
+				var dateofbirth = ( (entry.substr(6, 1) == "-" ? "19" : "20") + entry.substr(4, 2) + "-" + entry.substr(2, 2) + "-" + entry.substr(0, 2) );
+				var fp = document.querySelector("#dateofbirth")._flatpickr;
+				fp.setDate(dateofbirth);
+				$("#patron_attr_3").val(result.ssnkey); //Tämä id on katsottava järjestelmäkohtaisesti
+			},
+			error: function (err) {
+				var message = JSON.parse(err.responseText).message;
+				if ($.isNumeric(message)) {
+				  if (window.confirm('Asiakas on jo olemassa! Paina OK siirtyäksesi tietoihin.')) 
+				   {
+                   window.open('/cgi-bin/koha/members/moremember.pl?borrowernumber=' + message, '_blank');
+				   }
+				} else {
+			      alert(message);
+                }
+			}
+		});
+	}
+
+
+/// LOPPU ///
+
+/// ALKU ///
+
+// Sotuavain-asiakasmääreen siirto. Muista tarkistaa patron_atrr_-arvot vastaamaan oman kimpan tietoja.
+$(document).ready(function () {
+  if (window.location.href.indexOf("members/memberentry.pl") > -1) {
+    var sotuavainlabel = $('label[for="' + "patron_attr_3" + '"]');
+    var clearbutton = sotuavainlabel.next().next().next();
+    clearbutton.replaceWith( '<button type="button" class="fa fa-fw fa-trash fa-lg" style="color:green; border:none;">' );
+    sotuavainlabel.next().next().next().on('click', function(e){
+        sotuavainlabel.next().val('');
+    });
+    var li = sotuavainlabel.parent();
+    var ssnfield = $( '#ssnvalue' );
+    ssnfield.parent().append(li);
+  }
+});
+
 /// LOPPU ///
 ```
