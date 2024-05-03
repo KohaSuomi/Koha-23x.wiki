@@ -28,6 +28,9 @@ Pääkäyttäjien muistilista asioista, mitä pitää muistaa tehdä
 ### Ylläpito/Maksutyypit
 * Arvoissa on uusi valittava arvo: Estää lainauksen? Liittyen tähän: Lasketaan mukaan noissuecharge-asetukseen?
 
+### Ylläpito/Lisäkentät
+* Lisäkentät esim. hankinnan uudesta tyhjästä tietueesta -tilaukseen.
+
 ### Asiakasmääreet
 * Tarkista asiakasmääreiden haettavuus ja laita tarvittaessa täppä kohtaan _Hae oletuksena_, jolloin kyseistä asiakasmäärettä voidaan hakea asiakashaun perushaussa. Jos täppää ei laita, pitää asiakasmäärettä hakea valitsemalla alasvetovalikosta kyseinen asiakasmääre.
 
