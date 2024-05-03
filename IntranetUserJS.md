@@ -16,7 +16,7 @@ Pvm | Muutos
 17.4.2024 | Indeksointityöryhmän rimpsusta puuttui lopusta  });. Se on nyt lisätty.
 17.4.2024 | Puuttuvien ALKU ja LOPPU -kommenttien lisäyksiä.
 3.5.2024 | Siirretty hetun lisäämiseen ja sotu-avaimen siirtoon liittyvät rimpsu "Ei enää tarvita" -osioon, koska rimpsut on siirretty osaksi Sotusiilo-liitännäistä.
-
+3.5.2024 | Poistettu Lainaus ja palautus -osion vapaaehtoisista othernames-kentän piilotus, koska sama on jo toisessa osiossa.
 ## Jos jokin ei toimi
 
 Jos jokin ei toimi, tarkista, ettei rivien kohdalla ole punaisia rasteja. Silloin yleensä sillä rivillä on jokin virhe. Kokeile kopioida rimpsu uudelleen, jos vaikka kopioitaessa on käynyt jotain hassua. Asetuksessa ei myöskään saa olla ns. tavallista tekstiä välissä. Jos haluaa lisätä huomautuksia yms. laita rivin alkuun ///-merkkejä. Jos nämäkään ei auta, kysäse Annelilta apua. Tiketin 538 -rimpsun varoituksesta ei tarvitse välittää, asetus ei vain jostain syystä tykkää siinä käytetystä tavasta käyttää pilkkua. Se toimii silti.
@@ -531,26 +531,6 @@ $(document).ready(function () {
 });
 ///LOPPU///
 ```
-
-
-### Vapaaehtoiset
-
-```
-///ALKU///
-// Piilottaa 'Other names' kentän valituille asiakastyypeille (categorycode) muokkauslomakkeilla (add, modify, duplicate)
-$(document).ready(function () {
-  if ( window.location.pathname == '/cgi-bin/koha/members/memberentry.pl' ) {
-    var categories = ["YHTEISO", "KAUKOLAINA"];
-    if ( ( window.location.search.includes('?op=add') && categories.some(cat => window.location.search.includes(cat)) ) || ( ( window.location.search.includes('?op=modify') || window.location.search.includes('?op=duplicate') ) && categories.some(cat => $('.patroncategory')[0].innerHTML.includes(cat)) ) ) {
-      $('#othernames').attr('disabled', 'disabled');
-      // Piilottaa li-elementin, jonka sisällä on label ja input
-      $('#othernames').parent().hide();
-    }
-  }
-});
-///LOPPU///
-```
-
 
 ## Tiedonhaku
 
