@@ -7,13 +7,14 @@
 * Nimetään vanha koha-prod rootfs uudelleen esimerkiksi koha-prod.22x
 * Nimetään koha-prod-next koha-prod:iksi
 * Nostetaan prod-kontit
-* Päivitetään tietokanta ajamalla `koha-suomi-utility/migration/updatedatabase22x_23x.pl`
-* Varmistetaan, että käännökset tulevat oikeasta haarasta
 * Varmistetaan, että konfissa on asetus <bcrypt_setting> sekä <encryption_key>
   * jos ei, luodaan avain htpasswd -bnBC 10 "" password | tr -d ':\n' | sed 's/y/a/' ja lisätään konfiin <bcrypt_setting>/<encryption_key>
+* Päivitetään tietokanta ajamalla `koha-suomi-utility/migration/updatedatabase22x_23x.pl`
+* Varmistetaan, että käännökset tulevat oikeasta haarasta
 * Varmistetaan, että konfissa on päivitetyt Elasticsearch-konfiguraatiotiedostolinkitykset ennen indeksointia.
 * Resetoidaan mäppäykset ja ajetaan uudelleenindeksoinnit.
 * Kopioidaan järjestelmäasetukset nexteiltä tuotantoon.
+* Päivitetään KOHA_MASTER asetus enviin.
 * Tarkistetaan tuotantojen `staffClientBaseURL` asetus ja vaihdetaan niihin oikeat osoitteet jos tarve.
 
 # Pluginit
