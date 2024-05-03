@@ -4,7 +4,7 @@ Pääkäyttäjien muistilista asioista, mitä pitää muistaa tehdä
 
 * Muista vaihtaa nexteissä staffClientBaseURL-asetukseen oikea virkailijaliittymän polku. Muuten kielen vaihtaminen heittää etusivulle tuotannossa versionvaihdon jälkeen.
 * tarkista vielä kerran ennen h-hetkeä, että IntranetUserJS ja IntranetUserCSS -wikeihin ei ole tullut muutoksia viimeisimmän tarkistuksen jälkeen
-* Ota kirjautuminen pois käytöstä Finnasta.
+* Ota kirjautuminen pois käytöstä Finnasta. Onnistuu hallintaliittymässä tunnistautuminen kirjastokortilla -kohdasta. Rasti pois oman kimpan kohdalta.
 
 ## Versionvaihdon jälkeen
 
