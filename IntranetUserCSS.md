@@ -19,6 +19,7 @@ Pvm | Tieto
 26.4.2024 | Lisätty Tiedonhaun vapaaehtoisiin Säädä perustiedot-näytön kansikuva tietyn kokoiseksi.
 26.4.2024 | Lisätty Tiedonhaun vapaaehtoisiin Säädä hakutuloslistan kansikuva tietyn kokoiseksi.
 2.5.2024 | Lisätty Lainaus ja palautus -osion suositeltuihin Piilota Älä lainaa ja tulosta kuitti -nappula
+6.5.2024 | Lisätty Lainaus ja palautus -osion vapaaehtoisiin Asiakaslistat välilehden piilotus Lainaus- ja Tiedot-välilehdillä.
 
 Kun käyt läpi näitä rimpsuja, kannattaa IntranetUserCSS-asetus tyhjentää nextillä kokonaan ja lisätä uudelleen tarvittavat tältä sivulta. Vanha sisältö kannattaa kuitenkin ottaa talteen vaikka muistioon ja vielä verrata uuteen sisältöön, että kaikki tarpeellinen löytyy. Jos jokin puuttuu, ilmoittele Annelille.
 
@@ -394,6 +395,11 @@ display: none;
 ```
 /* Piilota Overdues/Myöhässä-otsikko Lainaus ja palautus -sivulta */
 body#circ_circulation-home.circ div.col-sm-5.col-md-4 h3:nth-of-type(2) { display: none; }
+```
+
+```
+/* Asiakaslistat välilehden piilotus Lainaus- ja Tiedot-välilehdillä. */
+a#pat_lists-tab { display:none; }
 ```
 
 ## Asiakashaku
