@@ -27,7 +27,7 @@ Pääkäyttäjien muistilista asioista, mitä pitää muistaa tehdä
   - mahdollinen käytössä oleva Withdrawn-kenttä pois
 
 ### Ylläpito/Maksutyypit
-* Arvoissa on uusi valittava arvo: Estää lainauksen? Liittyen tähän: Lasketaan mukaan noissuecharge-asetukseen?
+* Arvoissa on uusi valittava arvo: Estää lainauksen? Liittyen tähän: Lasketaan mukaan noissuescharge-asetukseen?
 
 ### Ylläpito/Lisäkentät
 * Lisäkentät esim. hankinnan uudesta tyhjästä tietueesta -tilaukseen.
