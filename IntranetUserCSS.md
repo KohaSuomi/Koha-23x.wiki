@@ -269,7 +269,7 @@ body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
   display: none;}
 ```
 
-
+x
 ```
 /* Piilota alennus, peruuta veloitus, luo hyvitys ja mitätöi maksutapahtuma -napit asiakkaan tilitapahtumat sivulta */
 body#pat_borraccount button.discount-action { display: none; }
@@ -289,16 +289,19 @@ body#pat_maninvoice.pat option[value='NEW_CARD'] { display:none; }
 body#pat_maninvoice.pat option[value='LOST'] { display:none; }
 ```
 
+x
 ```
 /* Maksun tietojen tulostus-napin piilotus Tapahtumat-välilehdeltä */
 body#pat_borraccount a.btn.btn-default.btn-xs.invoice-print-action { display: none; }
 ```
 
+x
 ```
 /* Maksutapahtuman tai maksun poiston kuitin tulostuksen piilotus Tapahtumat-välilehdeltä */
 body#pat_borraccount a.btn.btn-default.btn-xs.receipt-print-action { display: none; }
 ```
 
+x
 ```
 /* Maksa-napin piilotus Tapahtumat-välilehdeltä */
 body#pat_borraccount a.btn.btn-default.btn-xs.pay-action { display: none; }
@@ -476,6 +479,7 @@ body#pat_member.pat select#searchfieldstype_filter option[value='sort2'] { displ
 
 ### Suositeltavat
 
+x
 ```
 /* Rivien otsikot boldilla perustiedot-näytöllä. Selkeyttää näkymää. */
 .results_summary .label { color: #333; font-weight: bold }
@@ -484,27 +488,32 @@ body#catalog_detail.catalog h5.author { font-weight: bold }
 
 ### Vapaaehtoiset
 
+x
 ```
 /* Piilota perustiedot-näytöltä kentät 336-338 */
 body#catalog_detail #content_type.results_summary { display: none; }
 ```
 
+x
 ```
 /* Piilota perustiedot-näytöltä Osakohteet ja Näytä osakohteet -kohta kuvailutietojen osiosta. */
 body#catalog_detail span.results_summary.analytics.analytic_monograph { display: none; }
 body#catalog_detail span.results_summary.analytics.analytic_undefined { display: none; }
 ```
 
+x
 ```
 /* Piilota Toimenpide-huomautus 583-kenttä perustiedot-näytöltä */
 span.results_summary.actionnote { display: none; }
 ```
 
+x
 ```
 /* Tarkan haun Lisärajaukset-laatikon piilotus */ /* Toimii 17.2.2023 MLI */ /* Jos tämän laittaa päälle, menettää valikoihin lisätyt hakuehdot */
 #catalog_advsearch #subtype { display:none; }
 ```
 
+x
 ```
 /* Piilota inventaarionumero-sarake nidehaun tuloksissa */
 body#catalog_itemsearch.catalog td:nth-child(13) { display: none; }
@@ -517,6 +526,7 @@ body#catalog_results.catalog div.no-image {display: none;}
 body#catalog_results.catalog td.bookcoverimg div.hint {display:none;}
 ```
 
+x
 ```
 /* Piilota Nidetyyppi-sarake korissa */
 #cart_basket th:nth-child(3),
@@ -535,6 +545,8 @@ Tai jos haluaa piilottaa vain Ennakkovarattavissa-kohdan, niin voi käyttää t�
 body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) li:nth-child(2) { display: none; }
 ```
 
+x
+Muuttunut versioon 23.11
 ```
 /* Säädä perustiedot-näytön kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */ 
 body#catalog_detail.catalog div#custom-coverimg.cover-image { height: 380px; width: 300px; }
@@ -542,6 +554,8 @@ body#catalog_detail.catalog div#biblio-cover-slider.cover-slider.cover-slides { 
 body#catalog_detail.catalog img#custom-img { height: 90%; max-width: 180% }
 ```
 
+x
+Muuttunut versioon 23.11
 ```
 /* Säädä hakutuloslistan kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */ 
 body#catalog_results.catalog img { max-width: 200px; }
@@ -552,11 +566,13 @@ body#catalog_results.catalog img { max-width: 200px; }
 
 ### Suositeltavat
 
+x
 ```
 /* Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan */
 body#circ_request.catalog div.browse { display: none; }
 ```
 
+x
 Muuttunut versiossa 23.11:
 ```
 /* Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi. */
@@ -565,6 +581,7 @@ body#circ_request.catalog input#always_show_holds { display:none; }
 body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
 ```
 
+x
 ```
 /* Säädetään sitä, kuinka leveä näytön pitää olla, että taulukoista piilotetaan siirtyminen sivulta toiselle sivunumeroiden perusteella esim. varaustenteko-sivulla. Eli piilotetaan numerolinkit. */
 @media only screen and (min-width: 1000px) {
@@ -581,6 +598,7 @@ body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
 }
 ```
 
+x
 ```
 /* Piilota valintaruudut (1. sarake) monivarauksessa (request.pl) */
 #requesttitles th:first-child,
@@ -588,6 +606,8 @@ body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
 ```
 ### Vapaaehtoiset
 
+x
+Muuttunut versioon 23.11
 ```
 /* Lisää varauksenteko-sivulle huomautus valita noutokirjasto niteen kohdalta, jos tehdään nidevaraus. */
 body#circ_request.catalog div#requestspecific_filter:after {
@@ -596,6 +616,7 @@ body#circ_request.catalog div#requestspecific_filter:after {
 }
 ```
 
+x
 ```
 /* Varausten keskeytyksen korostus punaikseksi tietueen varaukset-sivulla */ 
 #circ_request.catalog button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
@@ -611,6 +632,7 @@ body#circ_waitingreserves.circ a#holdsover-tab { display: none; }
 
 ### Suositeltavat
 
+x
 ```
 /* Muuta kaikissa taulukoissa rivin taustaväri, kun hiiri viedään rivin kohdalle. */
 tr:hover td { background-color:#f8fcf6 !important; }
@@ -624,11 +646,13 @@ body#tools_tools-home.tools div.col-sm-6 li:nth-child(2) { display: none; }
 
 ### Vapaaehtoiset
 
+x
 ```
 /* OpenDocumentin piilotus raporteista */ /* Toimii 16.5.2022 MLI */
 body#rep_guided_reports_start.rep button#format + ul li:nth-child(3){display: none;}
 ```
 
+x
 ```
 /* Kimpan logo näkyviin yläreunaan */
 /* Logon lisääminen base64-muodossa vasempaan reunaan yläpalkkiin ja Koha-logon piilotus. Logon saa muutettua base64-muotoon verkosta löytyvillä työkaluilla, hae hakukoneella image to base64 ja valitse jokin työkalu ja muunna kimpan logokuva sillä koodiksi. Kopioi koodi ja vaihda se tässä olevan koodin tilalle. */
@@ -647,12 +671,12 @@ body#rep_guided_reports_start.rep button#format + ul li:nth-child(3){display: no
 }
 ```
 
+x
 Jos logo ei mahdu yläpalkkiin, voi sitä leventää tällä. Huomioitava, että samalla levenee myös alapalkki.
 ```
 /* Musta yläpalkki leveämmäksi */
 .navbar {
 height: 50px;
-background-color: #383838;
 }
 ```
 
@@ -681,6 +705,7 @@ a.keep_text[href="#renew_search"] { display: none; }
 
 ## Ei enää tarpeen
 
+x
 ```
 /* Tasaa otsikko ja tieto perustiedot-näytöllä samalle tasolle */
 .label { vertical-align: inherit; }
