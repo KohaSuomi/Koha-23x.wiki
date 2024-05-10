@@ -118,6 +118,7 @@ Suositeltava, koska näistä ei saa tulla lainakieltoa:
 #pat_memberentrygen #memberentry_account_flags { display:none; }
 ```
 
+x
 Liittyy [tikettiin 126](https://github.com/KohaSuomi/Koha-23x/issues/126). Jos on käytössä sitten muita sarakkeita (esim. suomi.fi), niin muuta sulkeissa olevaa lukua sen mukaan. Yo. piilottaa 5. sarakkeen.
 ```
 /* Piilota kooste-sarake Kohan viestiasetustaulusta */
@@ -131,7 +132,7 @@ div#patron-messaging-prefs td:nth-child(5) {
 
 ### Vapaaehtoiset
 
-
+x
 ```
 /* Piilota Näytä takaajalle lainat ja Näytä takaajalle maksut -tiedot asiakkaan Tiedot-sivulta */
 #patron-privacyguarantor + li { display: none; }
@@ -207,21 +208,25 @@ body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value
  [value='21'], [value='22'], [value='23'], [value='24'], [value='25'], [value='26'], [value='27'], [value='28'], [value='29'], [value='30']) { display:none; }
 ```
 
+x
 ```
 /* Piilota asiakastietojen Muita toimintoja -valikosta Päivitä lapsi aikuiseksi */ 
 body#pat_moremember.pat a#updatechild { display: none; }
 ```
 
+x
 ```
 /* Piilota Verkkokirjasto-vaihtoehto Viestin lisäys-popupista */
 div#add_message_form #message_type option[value='B'] { display:none; }
 ```
 
+x
 ```
 /* Piilota Tekstiviesti numeroon -kenttä Asiakkaan viestiasetuksista asiakkaan muokkauksessa */
 body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
 ```
 
+x
 ```
 /* Varaustunnisteen ja sotuavaimen kenttien korkeus yhdeksi riviksi. Tarkista, että attribuuttien arvot vastaavat oman kimpan arvoja. */
 #patron_attr_4 { height: 2em; }
@@ -234,22 +239,26 @@ x
 body#pat_memberentrygen.pat fieldset#memberentry_patron_attributes.rows { display:none; }
 ```
 
+x
 Muutettu JS-rimpsusta CSS-rimpsuksi versiossa 23.11.
 ```
 /* Piilota Perheen lainat -välilehti */
 #relatives-issues-tab { display: none; }
 ```
 
+x
 ```
 /* Piilota Taattavien maksut -välilehti */
 #guarantees_finesandcharges-tab { display: none; }
 ```
 
+x
 ```
 /* Piilota taattavien maksut asiakassivun taattavat-listasta */
 #pat_moremember li.guarantees-fines { display: none; }
 ```
 
+x
 Kun nidepakettiasetukset laittaa päälle, tulee Nextillä näkyviin turhaan kaikille asiakkaille reklamaatiot-välilehdehti. Liittyy [tikettiin 142](https://github.com/KohaSuomi/Koha-23x/issues/142).
 ```
 /* Piilota Reklamaatiot-välilehti asiakkaan Tiedot-sivulta*/
@@ -349,6 +358,7 @@ body#circ_returns.circ li.patroncity { display: none; }
 body#circ_returns.circ a#boremail { display: none; }
 ```
 
+x
 ```
 /* Piilota varauksen popparista asiakkaan yhteystiedot, kun varausten automaattinen kiinni jääminen ei ole päällä. */
 body#circ_returns.circ.modal-open ul li:nth-child(4) { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
@@ -390,6 +400,7 @@ x
 p.problem.ret_nflupdate { font-weight: 500; font-size: 22px; }
 ```
 
+x
 Uusi versioon 23.11. Jos Palauta-sarake on piilossa, kannattaa myös Palauta valitut niteet -nappula piilottaa.
 ```
 /* Piilota Palauta valitut niteet -nappula asiakkaan lainat -taulussa */
@@ -397,6 +408,7 @@ body#circ_circulation.circ button#CheckinChecked.btn.btn-default { display: none
 body#pat_moremember.pat button#CheckinChecked.btn.btn-default { display: none; }
 ```
 
+x
 ```
 /* Piilota Myöhässä -raportti Lainaus ja palautus -sivulta */
 body#circ_circulation-home.circ a[href*="/cgi-bin/koha/circ/overdue.pl"] {
@@ -404,6 +416,7 @@ display: none;
 }
 ```
 
+x
 ```
 /* Piilota Myöhässä ja maksuja -raportti Lainaus ja palautus -sivulta */
 body#circ_circulation-home.circ a[href*="/cgi-bin/koha/circ/branchoverdues.pl"] {
@@ -411,11 +424,13 @@ display: none;
 }
 ```
 
+x
 ```
 /* Piilota Overdues/Myöhässä-otsikko Lainaus ja palautus -sivulta */
 body#circ_circulation-home.circ div.col-sm-5.col-md-4 h3:nth-of-type(2) { display: none; }
 ```
 
+x
 ```
 /* Asiakaslistat välilehden piilotus Lainaus- ja Tiedot-välilehdillä. */
 a#pat_lists-tab { display:none; }
@@ -520,6 +535,7 @@ body#catalog_itemsearch.catalog td:nth-child(13) { display: none; }
 body#catalog_itemsearch.catalog th#item_inventoryno { display: none; }
 ```
 
+x
 ```
 /* Poista kansikuvasarakkeen tekstit hakutuloksista */
 body#catalog_results.catalog div.no-image {display: none;}
@@ -533,12 +549,14 @@ x
 #cart_basket td:nth-child(3) { display: none; }
 ```
 
+x
 Tämä piilottaa Niteet-sivulta koko Piilota Sija jonossa -kohdan eli piiloon menee Jätä pois paikallistan varausten jonosta ja Ennakkovarattavissa -kohdat. Alla vaihtoehto.
 ```
 /* Piilota Sija jonossa -kohta Niteet-sivulla */
 body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) { display: none; }
 ```
 
+x
 Tai jos haluaa piilottaa vain Ennakkovarattavissa-kohdan, niin voi käyttää tätä:
 ```
 /* Piilota Ennakkovarattavissa -kohta Niteet-sivulla */
@@ -622,6 +640,7 @@ x
 #circ_request.catalog button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
 ```
 
+x
 Muuttunut versioon 23.11
 ```
 /* Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpteutunut -välilehti */
@@ -638,6 +657,7 @@ x
 tr:hover td { background-color:#f8fcf6 !important; }
 ```
 
+x
 ```
 /* Piilota Työkalut-sivulta linkit JS-liitännäisiin Työkaluliitännäiset-osiosta. Rimpsut piilottavat tietyn rivin, joten kun liitännäisiä tulee lisää, kopioi yksi riveistä ja muuta nth-child(1)-kohtaan sopiva rivinumemero. JS-liitännäiset pitäisi tulla peräkkäin, mutta testaamalla löytyy oikea numero. */
 body#tools_tools-home.tools div.col-sm-6 li:nth-child(1) { display: none; }
@@ -681,6 +701,7 @@ height: 50px;
 ```
 
 
+x
 Tämä toimii vanhemmilla Firefox-versiolla kuin 121. Käytä tätä, jos et ole varma, että kaikilla käyttäjillä on uudempi versio.
 ```
 /* Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Palauta niteet' */
@@ -690,6 +711,7 @@ body#tools_batchMod-edit div#cataloguing_additem_newitem
 fieldset.rows:nth-child(5) { display:none; }
 ```
 
+x
 Tämä toimii vain Firefox-versiosta 121 alkaen.
 ```
 /* Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' */
@@ -697,6 +719,7 @@ body#tools_batchMod-edit fieldset:has(select#exclude_from_local_holds_priority),
 body#tools_batchMod-edit fieldset:has(select#mark_items_returned) { display: none; }
 ```
 
+x
 Muutettu JS-rimpsusta CSS-rimpsuksi versiossa 23.11.
 ```
 /* Piilota Uusi/Renew-vaihtoehto yläpalkista */
