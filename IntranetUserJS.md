@@ -245,7 +245,7 @@ $(document).ready(function () {
 
 
 
-
+x
 ```
 
  //ALKU
@@ -280,6 +280,8 @@ $(document).ready(function(){
 });
 //LOPPU
 ```
+
+x
 ```
 /// ALKU ///
 
@@ -485,6 +487,7 @@ $('#othernames').parent().hide();
 
 ### Suositeltavat
 
+x
 Muuttunut versioon 23.11:
 ```
 /// ALKU ///
