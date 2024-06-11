@@ -34,6 +34,7 @@ Jos jokin ei toimi, tarkista, ettei rivien kohdalla ole punaisia rasteja. Silloi
 
 ### Suositeltavat
 
+x
 ```
 /// ALKU ///
 /* Puhelinnumeron muodon tarkistus (suomalaiset numerot) ja email/sms-viestitäpät*/
@@ -224,6 +225,7 @@ $(document).ready(function () {
 /// LOPPU ///
 ```
 
+x
 ```
 /// ALKU ///
 // Varaustunnus-asiakasmääreen siirto asiakkaan muokkausnäytöllä asiakkaan nimen alapuolelle. Muista tarkistaa patron_atrr_-arvot vastaamaan oman kimpan tietoja. Rimpsu pitää laittaa asetukseen ennen henkilötunnuksen lisäys -rimpsua, jotta määre asettuu oikeaan kohtaan näytöllä.
@@ -390,6 +392,7 @@ $(document).ready(function() {
 /// LOPPU ///
 ```
 
+x
 ```
 /// ALKU ///
 //Asiakkaalle lähtevien ilmoitusten oletuskielivalinta suomeksi
@@ -699,6 +702,7 @@ $(document).ready(function () {
 ```
 
 
+x
 ```
 /// ALKU ///
 //Kielten aakkostaminen ja priorisointi tarkassa haussa
