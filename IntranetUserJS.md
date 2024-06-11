@@ -17,6 +17,7 @@ Pvm | Muutos
 17.4.2024 | Puuttuvien ALKU ja LOPPU -kommenttien lisäyksiä.
 3.5.2024 | Siirretty hetun lisäämiseen ja sotu-avaimen siirtoon liittyvät rimpsu "Ei enää tarvita" -osioon, koska rimpsut on siirretty osaksi Sotusiilo-liitännäistä.
 3.5.2024 | Poistettu Lainaus ja palautus -osion vapaaehtoisista othernames-kentän piilotus, koska sama on jo toisessa osiossa.
+
 ## Jos jokin ei toimi
 
 Jos jokin ei toimi, tarkista, ettei rivien kohdalla ole punaisia rasteja. Silloin yleensä sillä rivillä on jokin virhe. Kokeile kopioida rimpsu uudelleen, jos vaikka kopioitaessa on käynyt jotain hassua. Asetuksessa ei myöskään saa olla ns. tavallista tekstiä välissä. Jos haluaa lisätä huomautuksia yms. laita rivin alkuun ///-merkkejä. Jos nämäkään ei auta, kysäse Annelilta apua. Tiketin 538 -rimpsun varoituksesta ei tarvitse välittää, asetus ei vain jostain syystä tykkää siinä käytetystä tavasta käyttää pilkkua. Se toimii silti.
@@ -174,6 +175,7 @@ for (var i = 0; i < result.length; i ++) {
 ///LOPPU///
 ```
 
+x
 ```
 /// ALKU  ///
 /// Tällä muutetaan tässä mainituille asiakastyypeille salasanan generointi nelinumeroiseksi. Ilman tätä, asiakkaille tulee aakkosnumeerisia salasanoja ///
@@ -314,6 +316,7 @@ $(document).ready(function() {
 /// LOPPU //
 ```
 
+x
 ```
 /// ALKU ///
 /// Siirretään asiakkaan lainaus- ja tiedot-sivuille odottavat varaukset valikon alle ///
@@ -360,6 +363,7 @@ $( document ).ready(function() {
 /// LOPPU ///
 ```
 
+x
 ```
 /// ALKU ///
 /* Lisää huollettava monivalintanappi. Asiakastyyppien tunnisteet pitää tarkistaa ja muuttaa tarvittaessa kimpassa käytettäviin. */
@@ -425,6 +429,7 @@ $(document).ready(function () {
 /// LOPPU ///
 ```
 
+x
 ```
 /// ALKU ///
 
@@ -469,6 +474,7 @@ $(document).ready(function () {
 
 ```
 
+x
 ```
 ///ALKU///
 
@@ -652,6 +658,7 @@ function addItemsToPrintQueue(e, element) {
 /// LOPPU ///
 ```
 
+x
 ```
 /// ALKU ///
 /// Lisää tietueen perustiedot-näytölle valikkoriville loppuun Avaa Finnassa -nappula. Muista vaihtaa osoitteisiin oman kimpan tunnisteet OUTIn tunnisteiden sijaan. ///
@@ -673,6 +680,7 @@ if (window.location.pathname == '/cgi-bin/koha/catalogue/detail.pl') {
 /// LOPPU ///
 ```
 
+x
 ```
 /// ALKU ///
 // Finna-verkkokirjastolinkkien lisääminen ostoskoriin. Muista vaihtaa kimppakohtainen URL oikeaksi.
@@ -823,6 +831,7 @@ $(document).ready(function() {
 ```
 ### Vapaaehtoiset
 
+x
 ```
 /// ALKU ///
 // Tarkan haun Sanahaku-oletustermit korvataan Nimeke, Tekijä, Asiasana sivulla /cgi-bin/koha/catalogue/search.pl
