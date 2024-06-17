@@ -414,6 +414,7 @@ $(document).ready(function () {
 
 ### Vapaaehtoiset
 
+x
 ```
 /// ALKU ///
 
@@ -524,7 +525,7 @@ $(document).ready(function () {
 /// LOPPU ///
 ```
 
-
+x
 ```
 /// ALKU ///
 // Muuttaa vastaanotettavien kuljetusten varaustietokentän (transferstoreceive) muotoon kyllä/ei
@@ -548,6 +549,7 @@ $(document).ready(function () {
 
 ### Suositeltavat
 
+x
 Muuttunut versioon 23.11:
 ```
 /// ALKU ///
@@ -588,7 +590,7 @@ $(document).ready(function() {
 /// LOPPU ///
 ```
 
-
+x
 ```
 /// ALKU ///
 /// Niteiden lisäys tarratulostusjonoon. Ilman näitä niteitä ei saa vietyä niteiden muokkauksesta ja perustiedot-näytöltä omaan tulostusjonoon. ///
@@ -761,6 +763,7 @@ $(document).ready(function () {
 /// LOPPU ///
 ```
 
+x
 ```
 /// ALKU ///
 /* Laita niteiden eräpoistossa täppä kohtaan "Poista tietueet, jos kaikki niteet poistettu". Tällä varmistetaan, että tietokantaan ei jää niteettömiä tietueita. */
@@ -771,6 +774,7 @@ $("#del_records").attr('checked', true);
 
 ```
 
+x
 Nämä eivät toimi oikein 952o-kentässä, koska niihin liitetty signum-liitännäinen estää rimpsun toiminnan. Liitännäiseen on tulossa korjaus, jolloin rimpsu toimii myös kyseisessä kentässä. Rimpsun voi jo lisätä asetukseen.
 ```
 /// ALKU ///
@@ -801,6 +805,7 @@ $(document).ready(function() {
 });
 /// LOPPU ///
 
+x
 /// ALKU ///
 /* Poista hankinnassa uuden tilauksen niteen muokkausnäytön kentistä välilyönnit alusta, lopusta ja useammat peräkkäiset välilyönnit välistä */
 /* Tämä ei toimi? */
@@ -815,6 +820,7 @@ $(document).ready(function() {
 });
 /// LOPPU ///
 
+x
 /// ALKU ///
 /* Poista hankinnassa uuden tilauksen niteen muokkausnäytön kentistä välilyönnit alusta, lopusta ja useammat peräkkäiset välilyönnit välistä */ 
 /* Tämä ei toimi? */
@@ -829,6 +835,7 @@ $(document).ready(function() {
 });
 /// LOPPU ///
 ```
+
 ### Vapaaehtoiset
 
 x
@@ -848,6 +855,7 @@ $(document).ready(function() {
 //LOPPU
 ```
 
+x
 ```
 /// ALKU ///
 
@@ -864,6 +872,7 @@ $(document).ready(function() {
 /// LOPPU ///
 ```
 
+x
 Muuttunut versioon 23.11
 ```
 /// ALKU ///
