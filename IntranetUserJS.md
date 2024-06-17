@@ -444,6 +444,7 @@ $("#messages .circ-hlt").each(function( index ){
 /// LOPPU ///
 ```
 
+x
 ```
 /// ALKU ///
 // Laita Muutospyynnöt-sivulla oletuksena valinta Hyväksy-kohtaan.
@@ -454,6 +455,7 @@ $('input:radio[value="approve"]').attr('checked', true);
 /// LOPPU ///
 ```
 
+x
 ```
 ///ALKU///
 
@@ -514,6 +516,7 @@ $(document).ready(function(){
 /// LOPPU ///
 ```
 
+x
 ```
 /// ALKU ///
 
